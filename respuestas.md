@@ -493,7 +493,7 @@ Autopsy recupera 366 búsquedas, aunque la mayoría son las sugerencias de autoc
 
 ## 5. Hallazgos de otra posible conducta delictiva
 
-**Herramienta**: Autopsy 4.23.1 (*Data Artifacts → Installed Programs, Run Programs, USB Device Attached*; papelera `RECYCLER`; *File Types → Archives*; *Encryption Detection*). **Horas en UTC.** Los hechos se atribuyen a **cuentas de usuario**, no a personas.
+**Herramienta**: Autopsy 4.23.1 (*Data Artifacts → Installed Programs, Run Programs, USB Device Attached, Web History, Web Search, Recent Documents*; papelera `RECYCLER`; *File Types → Archives*; *Encryption Detection*). **Horas en UTC.** Los hechos se atribuyen a **cuentas de usuario**, no a personas.
 
 Durante el análisis del delito investigado (tráfico de drogas) aparecieron **indicios de un posible delito distinto**: tenencia y posible difusión de **material de abuso sexual infantil (MASI)**, vinculados a la cuenta **Ian**. Se trata de un **hallazgo casual**.
 
@@ -504,7 +504,10 @@ Durante el análisis del delito investigado (tráfico de drogas) aparecieron **i
 - **Fichero cifrado `pedofilia.zip`** (186 imágenes), con **dos copias idénticas** (mismo MD5 `a54529c01bf3a24963ded1fa74579de5`, ficha [H37](anexo-hallazgos.md#h37)):
   - `C:\Documents and Settings\Ian\My Documents\My Pictures\pedofilia.zip`.
   - `C:\Program Files\eMule\Incoming\pedofilia.zip`, creada 18 s después. `Incoming` es la carpeta que eMule (según `preferences.ini`) **comparte por defecto** en la red P2P: es un **indicio de posible distribución**, no una prueba.
+- **Copia del listado en el USB**: entre las 02:10 y las 02:14 del 2013-04-23, la cuenta Ian abrió `Emule Known.met.xls` tanto en `C:\Program Files\eMule\config\` como en `F:\UOC\agaur\` (historial de Internet Explorer de Ian y accesos directos LNK). Existe, por tanto, otra copia del listado fuera del equipo. La memoria conectada en ese momento es una Kingston DataTraveler 2.0, número de serie `5B8802000100` (USB Device Attached, 2013-04-23 02:07:08).
+- **Búsquedas en Internet**: el 2013-04-23 entre las 02:15 y las 02:16, la cuenta Ian hizo en Google varias búsquedas con términos explícitos de MASI, y el 2013-04-24 hacia las 01:58 buscó foros sobre el tema y visitó un hilo de un foro con un título relacionado (detalle y ajuste horario en la [4.7](#47-actividad-de-navegación-por-internet); los términos no se reproducen). Indican una búsqueda activa de ese contenido, no solo su tenencia.
 - **La cuenta Jessy** borró el acceso directo de eMule del escritorio común (ficha [H38](anexo-hallazgos.md#h38)) el 2013-04-23 02:18:33, 4 minutos después de que Ian lo usara.
+- **Secuencia del 2013-04-25**: la última ejecución de eMule por la cuenta Ian (02:07:26) es 35 segundos anterior a la apertura del panel Fecha y hora desde esa misma cuenta (02:08:01), con el que se atrasó el reloj (ver 3.3). Se deja constancia del orden de los hechos, sin atribuirle una intención.
 
 ### 5.2 Localización
 
@@ -514,11 +517,13 @@ Durante el análisis del delito investigado (tráfico de drogas) aparecieron **i
 | `pedofilia.zip` (copia 2) | `C:\Program Files\eMule\Incoming\` | [H37](anexo-hallazgos.md#h37) |
 | `Dc1.xls` (listado `Emule Known.met.xls`) | Papelera de Ian (`RECYCLER\...-1004`) | [H36](anexo-hallazgos.md#h36) |
 | Instalación de eMule | `C:\Program Files\eMule\` | — |
+| Copia de `Emule Known.met.xls` fuera del equipo | `F:\UOC\agaur\` (memoria Kingston DataTraveler 2.0, serie `5B8802000100`) | — |
+| Búsquedas web | `index.dat` del perfil de Ian (Internet Explorer) | — |
 
 ### 5.3 Actuaciones propuestas
 
 1. **Detener el análisis de ese material**: no descomprimir, no visualizar y no intentar descifrar `pedofilia.zip`. La autorización judicial cubre el delito de tráfico de drogas; esto es un hallazgo casual de un posible delito distinto (art. 189 CP).
 2. **Comunicarlo de inmediato al juzgado instructor** para que amplíe la autorización o abra diligencias separadas.
 3. **Preservar y documentar** ubicación, tamaño y hash (MD5/SHA-256) de `pedofilia.zip` y del listado `Dc1.xls`, sin acceder a su contenido.
-4. **Con la debida autorización**: cotejar los hashes ed2k/MD5 con las bases de datos policiales de MASI; analizar la configuración de eMule (`known.met`, `preferences.ini`, carpetas compartidas) para determinar si **compartía** (distribución) o solo descargaba; y localizar el USB `F:\UOC\agaur`.
+4. **Con la debida autorización**: cotejar los hashes ed2k/MD5 con las bases de datos policiales de MASI; analizar la configuración de eMule (`known.met`, `preferences.ini`, carpetas compartidas) para determinar si **compartía** (distribución) o solo descargaba; y localizar y analizar la memoria USB Kingston DataTraveler 2.0 con número de serie `5B8802000100`, que contenía `F:\UOC\agaur\` (instalador de eMule y una copia del listado).
 5. **Atribución**: los hechos se vinculan a la **cuenta Ian**, no a una persona. En un domicilio compartido y con las tres cuentas como administradoras, cualquiera con acceso al equipo podría haber usado otra cuenta.
