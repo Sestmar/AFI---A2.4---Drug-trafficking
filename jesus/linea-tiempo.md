@@ -20,6 +20,8 @@ Las fechas "Modificado" de los ficheros copiados se conservan del soporte de ori
 | 27/03/2013 (tarde, hora del Pacífico) | (origen externo) | Se imprimen desde el navegador a PDF las páginas de fabricación de metanfetamina, química de los enteógenos y anfetaminas (cabecera de impresión 27/03/13) | Texto de los PDF |
 | 28/03/2013 04:07:40 | (origen externo) | Se modifica `Contactes.xls`. Es una fecha heredada: su marca de cambio en la MFT sigue en la copia del 23/04 y los segundos pares con .000 son típicos de FAT, así que no es una acción en la franja del reloj atrasado | NTFS M y E |
 | 28/03/2013 04:54:58 | (origen externo) | Se modifica `manufacturing amfetas.link` (fecha heredada, por el mismo motivo) | NTFS M y E |
+| 28/03/2013 04:07 | (origen externo) | Se modifica `Contactes.xls` (fecha heredada; ver nota de la fase 5) | NTFS M |
+| 28/03/2013 04:54 | (origen externo) | Se modifica `manufacturing amfetas.link` (fecha heredada) | NTFS M |
 | 29/03/2013 13:00 | (móvil) | Fotos `20130329_1400xx.jpg` con un Samsung GT-I8190 (hora española, UTC+1) | EXIF |
 | 04/04/2013 08:27 | (móvil) | Fotos `20130404_1027xx.jpg` con el mismo Samsung; una con GPS en Mataró (41.532609, 2.437281) | EXIF |
 | 17/04/2013 17:22-17:24 | (origen externo) | Se modifican `manufacturing.link` y `providers.ico` (lista de proveedores) | NTFS M |
