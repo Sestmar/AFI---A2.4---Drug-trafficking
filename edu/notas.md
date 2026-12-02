@@ -75,6 +75,18 @@ Papelera de Windows XP (`C:\RECYCLER\<SID>\INFO2`). Contenido recuperable ínteg
 
 Pendiente en Autopsy: ficheros borrados fuera de la papelera (vista *Deleted Files*) y `Thumbs.db` (miniaturas de imágenes que ya no existen).
 
+### 4.1 bis · Borrado definitivo justo antes del apagado (MFT)
+
+Leyendo la `$MFT` directamente (`scripts/mft_times.py`) aparecen **20 entradas borradas fuera de la papelera** (MFT 15706-15725), todas JPEG:
+- Marcas $SI: **C = A = E = 2013-06-19 02:11:24 UTC** y M de 2013-03-27. Se **copiaron** al disco en ese segundo, dentro de una carpeta (entrada MFT 15704, secuencia 3).
+- La entrada 15704 se **reutilizó** (secuencia 4) para un fichero de Restaurar sistema (`RP3\A0000295.ini`), creado según $FILE_NAME a las **02:11:42.687**. Por tanto, la carpeta y las fotos se borraron **entre 02:11:24 y 02:11:42**. El equipo se apagó a las **02:11:46** (`ShutdownTime`).
+- La única cuenta con actividad en ese momento es **John** (UserAssist, 02:11:06-02:11:22).
+- **Recuperadas 19 de 20** siguiendo sus *data runs* (`scripts/recover_deleted.py`). `proceso final.jpg` tiene los clusters sobrescritos. Las que también existen en `My Pictures` dan **el mismo MD5**, lo que demuestra que la recuperación es íntegra.
+- **8 fotografías solo existen gracias a la recuperación**: `Almacen mataro` (1, 2, 3), `Almacen terrassa` (1, 3, 4), `Mercancia terrassa` (bolsa con polvo blanco y billetes de euro) y `fiesta Jorge`.
+- Interpretación (hipótesis): copiar, borrar y apagar en 22 segundos es compatible con un intento de **eliminar pruebas**. La carpeta original no se puede determinar.
+
+Fichas completas en el anexo común: [`../anexo-hallazgos.md`](../anexo-hallazgos.md) (H28-H35).
+
 ## 4.2 Documentos y fotografías (cuenta John)
 
 **Escritorio** (`C:\Documents and Settings\John\Desktop\`):
