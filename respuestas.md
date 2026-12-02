@@ -428,6 +428,32 @@ Autopsy recupera 366 búsquedas, aunque la mayoría son las sugerencias de autoc
 
 ## 5. Hallazgos de otra posible conducta delictiva
 
-- **Descripción**:
-- **Localización**:
-- **Actuaciones propuestas**:
+**Herramienta**: Autopsy 4.23.1 (*Data Artifacts → Installed Programs, Run Programs, USB Device Attached*; papelera `RECYCLER`; *File Types → Archives*; *Encryption Detection*). **Horas en UTC.** Los hechos se atribuyen a **cuentas de usuario**, no a personas.
+
+Durante el análisis del delito investigado (tráfico de drogas) aparecieron **indicios de un posible delito distinto**: tenencia y posible difusión de **material de abuso sexual infantil (MASI)**, vinculados a la cuenta **Ian**. Se trata de un **hallazgo casual**.
+
+### 5.1 Descripción (datos observados)
+
+- **eMule instalado desde un USB**: la cuenta Ian instaló el programa de intercambio P2P **eMule** el 2013-04-23 02:07:44 desde `F:\UOC\agaur\` (unidad extraíble) y lo ejecutó por última vez el 2013-04-25 02:07:26.
+- **Listado de descargas borrado**: en la papelera de Ian está `Dc1.xls` (nombre original `Emule Known.met.xls`, ficha [H36](anexo-hallazgos.md#h36)), un listado de 1 058 ficheros de eMule. **Al menos 39 nombres** contienen términos usados para identificar MASI. *(Los nombres no se reproducen en el informe.)*
+- **Fichero cifrado `pedofilia.zip`** (186 imágenes), con **dos copias idénticas** (mismo MD5 `a54529c01bf3a24963ded1fa74579de5`, ficha [H37](anexo-hallazgos.md#h37)):
+  - `C:\Documents and Settings\Ian\My Documents\My Pictures\pedofilia.zip`.
+  - `C:\Program Files\eMule\Incoming\pedofilia.zip`, creada 18 s después. `Incoming` es la carpeta que eMule (según `preferences.ini`) **comparte por defecto** en la red P2P: es un **indicio de posible distribución**, no una prueba.
+- **La cuenta Jessy** borró el acceso directo de eMule del escritorio común (ficha [H38](anexo-hallazgos.md#h38)) el 2013-04-23 02:18:33, 4 minutos después de que Ian lo usara.
+
+### 5.2 Localización
+
+| Elemento | Ruta | Ficha |
+|----------|------|-------|
+| `pedofilia.zip` (copia 1) | `C:\Documents and Settings\Ian\My Documents\My Pictures\` | [H37](anexo-hallazgos.md#h37) |
+| `pedofilia.zip` (copia 2) | `C:\Program Files\eMule\Incoming\` | [H37](anexo-hallazgos.md#h37) |
+| `Dc1.xls` (listado `Emule Known.met.xls`) | Papelera de Ian (`RECYCLER\...-1004`) | [H36](anexo-hallazgos.md#h36) |
+| Instalación de eMule | `C:\Program Files\eMule\` | — |
+
+### 5.3 Actuaciones propuestas
+
+1. **Detener el análisis de ese material**: no descomprimir, no visualizar y no intentar descifrar `pedofilia.zip`. La autorización judicial cubre el delito de tráfico de drogas; esto es un hallazgo casual de un posible delito distinto (art. 189 CP).
+2. **Comunicarlo de inmediato al juzgado instructor** para que amplíe la autorización o abra diligencias separadas.
+3. **Preservar y documentar** ubicación, tamaño y hash (MD5/SHA-256) de `pedofilia.zip` y del listado `Dc1.xls`, sin acceder a su contenido.
+4. **Con la debida autorización**: cotejar los hashes ed2k/MD5 con las bases de datos policiales de MASI; analizar la configuración de eMule (`known.met`, `preferences.ini`, carpetas compartidas) para determinar si **compartía** (distribución) o solo descargaba; y localizar el USB `F:\UOC\agaur`.
+5. **Atribución**: los hechos se vinculan a la **cuenta Ian**, no a una persona. En un domicilio compartido y con las tres cuentas como administradoras, cualquiera con acceso al equipo podría haber usado otra cuenta.
