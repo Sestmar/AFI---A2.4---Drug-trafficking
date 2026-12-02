@@ -119,7 +119,7 @@ Permiten: identificar el **modelo de móvil** con el que se tomaron (dispositivo
 ## 4.4 Hojas de cálculo
 
 - `...\John\My Documents\contrasenyas.xls` (24.064 B, hoja "contrasenyas"): listado de **cuentas y contraseñas**: dos correos de Hotmail (`Jhon69@hotmail.com`, `mercanciajp@hotmail.com`), una cuenta de eBay y una de un foro de motor, con contraseñas del tipo `*_pastis` / `negoci_pastis`. El nombre "mercancia" del correo coincide con el de las fotos.
-- `...\John\Desktop\Contactes.xls` (14.848 B): **cifrada** (ver 4.6). Por el nombre, posible agenda de contactos (clientes o proveedores). *Pendiente: probar las contraseñas de contrasenyas.xls para abrirla.*
+- `...\John\Desktop\Contactes.xls` (14.848 B): **cifrada** (ver 4.6). Por el nombre, posible agenda de contactos (clientes o proveedores). Sergio probó las tres contraseñas de `contrasenyas.xls` y **ninguna la abre** (ver 4.6).
 - `RECYCLER\…-1004\Dc1.xls` = `Emule Known.met.xls` (Ian, borrada): exportación del fichero `known.met` de eMule, con 1.058 filas (nombre, hash ed2k, tamaño y fechas de los ficheros descargados o compartidos). Ver punto 5.
 
 ## 4.5 Ficheros comprimidos
@@ -161,6 +161,8 @@ Letras asignadas a extraíbles: E: y F:. eMule se instaló desde `F:\UOC\agaur\e
 - Envió a la papelera `Emule Known.met.xls`: un listado de 1.058 ficheros de eMule. Al menos **39 nombres** contienen términos que se usan para identificar **material de abuso sexual infantil** (MASI). En el informe no se reproducen los nombres.
 - En `My Pictures` tiene `pedofilia.zip`, cifrado y con 186 imágenes.
 - La cuenta Jessy borró el acceso directo de eMule del escritorio común (2013-04-23 02:18:33 UTC), 4 minutos después de que Ian lo usara.
+
+- **Segunda copia de `pedofilia.zip`** en `C:\Program Files\eMule\Incoming\` (MFT 12521), con el mismo MD5 `a54529c01bf3a24963ded1fa74579de5`, creada el 2013-04-23 02:08:54 UTC, 18 s después de la de `My Pictures`. `Incoming` es la carpeta de descargas de eMule (`preferences.ini`: `IncomingDir=C:\Program Files\eMule\Incoming`), que eMule comparte por defecto en la red P2P: es un **indicio de posible distribución**, no una prueba.
 
 **Actuaciones propuestas**
 1. **Detener el análisis de ese material**: no descomprimir, no visualizar y no intentar descifrar `pedofilia.zip`. La autorización judicial es para el delito de tráfico de drogas; esto es un **hallazgo casual** de un delito distinto (art. 189 CP).
