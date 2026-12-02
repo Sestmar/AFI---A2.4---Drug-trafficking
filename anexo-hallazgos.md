@@ -110,9 +110,9 @@ _Texto extraído por Autopsy: artículo científico "Plantas de coca en Colombia
 
 ![H02 · manufacturing amfetas.link](capturas/anexo/H02.png)
 
-_Captura del contenido en Autopsy (pendiente: `capturas/anexo/H02.png`)._
+_Texto extraído por Autopsy (el fichero se abre como PDF, 3 páginas): impresión del hilo de foro "FABRICACION DE METANFETAMINA EN CASA" de `tor4.foroactivo.com`, con fecha de impresión 27/03/13 en la cabecera. Describe los efectos de la metanfetamina e incluye una lista de precursores químicos y material de laboratorio para fabricarla (no se reproduce)._
 
-**Relevancia**: Su extensión es .link, pero la firma interna (`%PDF-1.4`) es de PDF. Por el nombre, trata de la fabricación de anfetaminas. Cambiar la extensión dificulta encontrarlo y abrirlo.
+**Relevancia**: Su extensión es .link, pero la firma interna (`%PDF-1.4`) es de PDF. Su contenido trata de la fabricación casera de **metanfetamina**. Cambiar la extensión dificulta encontrarlo y abrirlo.
 
 ---
 
