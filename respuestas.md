@@ -292,6 +292,8 @@ Los nombres y teléfonos completos se recogen en el anexo, no en este documento.
 - **Otras fotografías recuperadas**: almacenes de Mataró y Terrassa, `Mercancia terrassa` y `fiesta Jorge` (`$OrphanFiles`, 4.1 b) y las fotos y el plano de `terrassa store` (papelera de John, 4.1 a).
 - **Interpretación (hipótesis):** las imágenes muestran producto (polvo blanco, pastillas), fases de elaboración de cocaína y lugares de almacenamiento. Sus nombres («mercancia», «Almacen», «negocio Jorge») sugieren un uso comercial. Por sí solas no permiten identificar a las personas que aparecen ni asegurar que las fotos las tomara el usuario de la cuenta: varias son imágenes genéricas descargadas.
 
+- **Documentos recientes de John** (`John\Recent`): accesos directos creados el 2013-04-23 entre 00:50:34 y 00:58:13 UTC: `drv PC.lnk` y `URL download.lnk` (00:50:34), `20130329_140035.jpg.lnk` (00:58:10), `store plane.gif.lnk` y `terrassa store.lnk` (00:58:13). Prueban que desde la cuenta John **se abrieron** la carpeta `terrassa store` y su plano y una de sus fotos, minutos después de copiarlos al equipo.
+
 #### e) Cuentas Ian y Jessy
 
 Se revisaron el escritorio, *Mis documentos* y *Mis imágenes* de las otras dos cuentas:
@@ -310,6 +312,7 @@ Se revisaron el escritorio, *Mis documentos* y *Mis imágenes* de las otras dos 
 - [`p4-2-my-documents-john-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-john-moha.png), [`p4-2-my-pictures-tabla-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-tabla-moha.png) y [`p4-2-my-pictures-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-miniaturas-moha.png): `My Documents` y `My Pictures` de John.
 - [`p4-2-mataro-store-tabla-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-tabla-moha.png) y [`p4-2-mataro-store-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-miniaturas-moha.png): carpeta `mataro store`.
 - [`p4-2-escritorio-ian-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-ian-moha.png), [`p4-2-my-documents-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-ian-moha.png), [`p4-2-my-pictures-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-ian-moha.png), [`p4-2-escritorio-jessy-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-jessy-moha.png) y [`p4-2-my-pictures-jessy-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-jessy-moha.png): cuentas Ian y Jessy.
+- [`p4-2-recent-john-moha.png`](capturas/p4-hallazgos/p4-2-recent-john-moha.png): documentos recientes de John.
 - [`p4-2-coca-pdf-titulo-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-titulo-moha.png): primera página de `coca.pdf` (exportado y abierto en el navegador).
 
 ### 4.3 Metadatos de las fotografías
