@@ -1,0 +1,16 @@
+# Evidencias y datos del caso: no se suben nunca al repositorio
+*.E0*
+*.e0*
+*.zip
+*.dd
+*.raw
+*.img
+*.ad1
+caso/
+export/
+extraidos/
+
+# Ficheros del sistema
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,32 @@
+# A2.4 · Drug trafficking
+
+Análisis forense de la imagen de un ordenador decomisado en una investigación por un presunto delito de tráfico de sustancias estupefacientes.
+
+- **Módulo**: Análisis Forense Informático · UD2 Windows Forensics
+- **Centro**: IES Rafael Alberti (Cádiz)
+- **Fecha**: 02/12/2026 (cierre a las 12:30)
+
+## Grupo
+
+| Integrante | Parte asignada |
+|------------|----------------|
+| Sergio Estudillo | |
+| | |
+| | |
+
+## Entregables
+
+| Fichero | Contenido |
+|---------|-----------|
+| [cadena-custodia.md](cadena-custodia.md) | Identificación de la evidencia, verificación de los hashes y registro de acciones |
+| [respuestas.md](respuestas.md) | Parte 1: respuestas a las preguntas, con herramientas y capturas |
+| [informe-pericial.md](informe-pericial.md) | Parte 2: informe pericial (5 páginas como máximo) |
+| [anexo-hallazgos.md](anexo-hallazgos.md) | Índice y fichas de los hallazgos (anexo del informe) |
+| [capturas/](capturas/) | Capturas organizadas por pregunta |
+
+## Convenciones
+
+- Todas las horas se expresan en **UTC+1 (Europe/Madrid)**, salvo que se indique otra zona. En cada dato hay que indicar la zona.
+- Las capturas se nombran así: `pX-Y-descripcion.png` (por ejemplo, `p2-1-tamano-particion.png`).
+- Las evidencias (E01, zip, exportaciones y el caso de Autopsy) **no se suben** al repositorio (ver `.gitignore`).
+- Los commits siguen el formato de *conventional commits* (`docs: ...`, `feat: ...`).
