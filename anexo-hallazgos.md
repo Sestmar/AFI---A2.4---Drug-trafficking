@@ -168,7 +168,7 @@ _Texto extraído por Autopsy (pestaña Text → Extracted Text; el fichero se ab
 
 _Autopsy, Extension Mismatch Detected > Text > Extracted Text: documento "Proveedores productos" con el MIME real `application/msword`._
 
-Texto extraído (lleva incrustado el documento `_1427699432.doc`, con el mismo contenido):
+Texto extraído. El documento principal no tiene texto propio: la lista está en el documento Word que lleva incrustado (`ObjectPool/_1427699432`), comprobado leyendo sus flujos OLE con `olefile` (Python) sobre la copia exportada:
 
 | Producto | Contacto | Punto de encuentro |
 |---|---|---|

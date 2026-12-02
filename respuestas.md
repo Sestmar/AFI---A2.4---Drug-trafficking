@@ -269,9 +269,9 @@ Todos menos `providers.ico` tienen *Changed* 2013-04-23 00:58 UTC, momento de un
 | Pasta base | Alias + teléfono móvil | Punto de encuentro: un bar en Badia |
 | MDA | Usuario «Ian34» en el foro *motor.net* | — |
 | Metilanfetamina | Usuario «roxy2332» en eBay | — |
-| Dietilamina | Usuario «Merkel69» en el foro *motor.net* | Solo aparece en la imagen incrustada, no en la lectura normal del documento |
+| Dietilamina | Usuario «Merkel69» en el foro *motor.net* | — |
 
-Los nombres y teléfonos completos se recogen en el anexo, no en este documento.
+Los nombres y teléfonos completos se recogen en el anexo, no en este documento. El documento principal no tiene texto propio: toda la lista está en el Word incrustado (`ObjectPool/_1427699432`), según la lectura de sus flujos OLE con `olefile` (ficha [H04](anexo-hallazgos.md#h04)).
 
 **Interpretación (hipótesis).** Es una agenda de suministro de sustancias (precursores, base y drogas de síntesis) con canales de contacto y puntos de entrega. Dos proveedores se contactan por el mismo foro, *motor.net*, del que `contrasenyas.xls` guarda credenciales (4.4). «Ian34» es un alias de foro: **no permite relacionarlo con la cuenta Ian del equipo**.
 
