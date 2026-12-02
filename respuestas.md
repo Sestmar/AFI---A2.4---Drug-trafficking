@@ -144,6 +144,7 @@ La diferencia se comprueba a nivel de byte, sin depender de la interpretación d
 - [`p4-3-7-hex-sin-exif-jfif.png`](capturas/p4-hallazgos/p4-3-7-hex-sin-exif-jfif.png): vista *Hex* de esa misma foto: cabecera `FF D8 FF E0` + `JFIF`, sin EXIF.
 - [`p4-3-8-hex-con-exif.png`](capturas/p4-hallazgos/p4-3-8-hex-con-exif.png): vista *Hex* de `20130404_102715.jpg`: cabecera `FF D8 FF E1` + `Exif`; en los bytes en bruto se lee la fecha, `SAMSUNG`, `GT-I8190` y el firmware.
 - [`p4-1-borradas-antes-del-apagado.png`](capturas/p4-hallazgos/p4-1-borradas-antes-del-apagado.png): las 20 fotos borradas definitivamente (`$OrphanFiles`, estado *Unallocated*), creadas y borradas el 2013-06-19 a las 02:11:24 UTC. Ninguna de ellas tiene EXIF (comprobado con `exif_min.py` sobre las 19 recuperadas). Es la misma captura que sirve para el 4.1.
+- [`p4-1-foto-recuperada-almacen-mataro.png`](capturas/p4-hallazgos/p4-1-foto-recuperada-almacen-mataro.png): contenido de `Almacen mataro.jpg`, una de las fotos borradas y recuperadas (paquetes prensados marcados con letras). La pestaña *Analysis Results* está desactivada: no tiene EXIF.
 
 ### 4.4 Hojas de cálculo
 
