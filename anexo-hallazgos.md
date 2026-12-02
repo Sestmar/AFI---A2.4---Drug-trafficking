@@ -138,9 +138,9 @@ _Texto extraído por Autopsy (el fichero se abre como PDF, 3 páginas): impresi�
 
 ![H03 · manufacturing.link](capturas/anexo/H03.png)
 
-_Captura del contenido en Autopsy (pendiente: `capturas/anexo/H03.png`)._
+_Texto extraído por Autopsy (pestaña Text → Extracted Text; el fichero se abre como PDF, 22 páginas): impresión de la página web "La química de los enteógenos indólicos" (`rauldelpino.tripod.com/quimicaindol.htm`), con fecha de impresión 27/03/13 en la cabecera. Índice: aminas fisiológicamente activas, química de los enteógenos indólicos, alcaloides, otros conceptos bioquímicos y algunas fórmulas. El primer apartado describe la anfetamina, la MDA y la MDMA (éxtasis), su estructura química común y sus efectos._
 
-**Relevancia**: Extensión .link, pero es un PDF (`%PDF-1.4`). Por el nombre, trata de un proceso de fabricación.
+**Relevancia**: Extensión .link, pero es un PDF (`%PDF-1.4`). El nombre ("manufacturing") sugiere un proceso de fabricación; el contenido es un texto de química sobre anfetaminas, MDMA y otras sustancias psicoactivas, con fórmulas. Se imprimió el 27/03/13, el mismo día que `manufacturing amfetas.link` (H02) y `Dc1.link` (H23). Cambiar la extensión dificulta encontrarlo y abrirlo.
 
 ---
 
