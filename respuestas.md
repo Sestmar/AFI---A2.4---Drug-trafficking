@@ -245,6 +245,52 @@ La ruta exacta de recuperación y los hashes de cada fichero están en el [anexo
 
 ### 4.2 Documentos y fotografías relacionados con las conductas delictivas
 
+**Herramientas**: Autopsy 4.23.1 (árbol *Data Sources*, *Extension Mismatch Detector*, *Encryption Detection*, *Embedded File Extractor*; pestañas *Text → Strings / Extracted Text*, *Thumbnail*). **Horas en UTC.** Todos los ficheros están en la cuenta **John** (`C:\Documents and Settings\John\`).
+
+#### a) Escritorio de John (`John\Desktop`)
+
+| Fichero | Aviso de Autopsy | Modified (UTC) | Qué es realmente |
+|---------|------------------|----------------|------------------|
+| `providers.ico` | Extensión falsa | 2013-04-17 17:24:42 | **Documento de Word** disfrazado de icono, con una imagen incrustada. Lista de **proveedores** (ver b) |
+| `manufacturing amfetas.link` | Extensión falsa | 2013-03-28 04:54:58 | **PDF** con extensión cambiada |
+| `manufacturing.link` | Extensión falsa | 2013-04-17 17:22:42 | **PDF** con extensión cambiada |
+| `coca.pdf` | — | 2013-03-27 05:46:30 | PDF con 5 imágenes incrustadas de microscopía de tejido vegetal (ver c) |
+| `Contactes.xls` | Cifrado | 2013-03-28 04:07:40 | Hoja de cálculo protegida con contraseña (se trata en 4.4 y 4.6) |
+
+Todos tienen *Changed* 2013-04-23 00:58 UTC, momento de una copia en bloque al equipo. Cambiar la extensión es una forma de **ocultación**: Windows no los abre con el programa correcto y no aparecen al buscar por tipo de documento.
+
+#### b) `providers.ico`: agenda de proveedores
+
+**Dato observado.** El *Embedded File Extractor* saca de `providers.ico` la imagen incrustada `image_0.emf`, cuyo texto (*Extracted Text*) es una lista titulada **«Proveedores productos»**:
+
+| Sustancia | Contacto | Datos asociados |
+|-----------|----------|-----------------|
+| Hoja de coca | Nombre y apellido + teléfono móvil | «Llamar solo los lunes tarde». Punto de encuentro: gasolinera en la A-2 (Zaragoza) |
+| Pasta base | Alias + teléfono móvil | Punto de encuentro: un bar en Badia |
+| MDA | Usuario «Ian34» en el foro *motor.net* | — |
+| Metilanfetamina | Usuario «roxy2332» en eBay | — |
+| Dietilamina | Usuario «Merkel69» en el foro *motor.net* | Solo aparece en la imagen incrustada, no en la lectura normal del documento |
+
+Los nombres y teléfonos completos se recogen en el anexo, no en este documento.
+
+**Interpretación (hipótesis).** Es una agenda de suministro de sustancias (precursores, base y drogas de síntesis) con canales de contacto y puntos de entrega. Dos proveedores se contactan por el mismo foro, *motor.net*, del que `contrasenyas.xls` guarda credenciales (4.4). «Ian34» es un alias de foro: **no permite relacionarlo con la cuenta Ian del equipo**.
+
+#### c) Documentos PDF
+
+- `Dc1.link` (papelera, antes `manufacturing amfetas at home.link`): artículo «Las anfetaminas» de Monografías.com. Ver 4.1.
+- `coca.pdf`: contiene 5 imágenes incrustadas (`image0.png` a `image4.jpg`) de microscopía de tejido vegetal, compatibles con un documento técnico sobre la planta de coca.
+
+#### d) Otros rastros
+
+- **`contactes.txt` borrado del escritorio de John**: según el análisis del grupo, su nombre aparece en la MFT, el `$LogFile`, el `NTUSER.DAT` de John y de Ian y el espacio sin asignar, pero su contenido no se puede recuperar.
+- **Fotografías**: las de los almacenes, el producto y el consumo se recuperan en `$OrphanFiles` (4.1 b); las de `terrassa store`, en la papelera de John (4.1 a).
+
+**Capturas** (`capturas/p4-hallazgos/`):
+- [`p4-2-escritorio-john-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-john-moha.png): escritorio de John con los avisos de extensión falsa y cifrado.
+- [`p4-2-providers-strings-moha.png`](capturas/p4-hallazgos/p4-2-providers-strings-moha.png): `providers.ico` es un Word (`EMBED Word.Document.8`).
+- [`p4-2-providers-emf-incrustado-moha.png`](capturas/p4-hallazgos/p4-2-providers-emf-incrustado-moha.png): lista de proveedores en la imagen incrustada.
+- [`p4-2-coca-pdf-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-imagenes-moha.png): imágenes incrustadas en `coca.pdf`.
+
 ### 4.3 Metadatos de las fotografías
 
 _Responsable: Edu. Horas en UTC salvo que se indique otra cosa._
