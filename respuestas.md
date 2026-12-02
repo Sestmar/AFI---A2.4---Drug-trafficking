@@ -5,12 +5,7 @@
 
 ## 1. Entorno de trabajo
 
-- Equipo anfitrión: _(SO, CPU, RAM, disco donde se trabaja)_
-- Herramientas y versiones: Autopsy 4.23.1, FTK Imager _(versión)_, md5sum (Git Bash), _(otras)_
-- Ubicación de la evidencia y del caso: _(disco y carpeta de trabajo)_
-- Zona horaria configurada en las herramientas: Europe/Madrid (UTC+1)
-
-**Captura**:
+Cada integrante trabajó en su propio equipo, con la misma imagen verificada por hash. Abajo se detalla el entorno de cada uno (equipo, herramientas con su versión, ubicación de la evidencia y zona horaria). La herramienta común es **Autopsy 4.23.1** y todas las horas del trabajo se expresan en **UTC**.
 
 ### Entorno de Moha
 

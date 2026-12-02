@@ -168,7 +168,19 @@ _Texto extraído por Autopsy (pestaña Text → Extracted Text; el fichero se ab
 
 _Autopsy, Extension Mismatch Detected > Text > Extracted Text: documento "Proveedores productos" con el MIME real `application/msword`._
 
-**Relevancia**: Extensión .ico (icono), pero es un documento Word 97-2003 (firma OLE `D0CF11E0`, flujo `WordDocument`) que lleva otro documento Word incrustado. El nombre ("proveedores") sugiere un listado de proveedores.
+Texto extraído (lleva incrustado el documento `_1427699432.doc`, con el mismo contenido):
+
+| Producto | Contacto | Punto de encuentro |
+|---|---|---|
+| Hoja de coca | Mikel Ezberria, 666556655 ("llamar solo los lunes tarde") | Zaragoza, gasolinera "La Pausa", A2 km 40 |
+| Pasta base | Luisma (Badia), 666112211 | Badia, c/ Oporto, bar "Pep" |
+| MDA | foro motor.net, contacto "Ian34" | — |
+| Metilanfetamina | eBay, contacto "roxy2332" | — |
+| Dietilamina | foro motor.net, contacto "Merkel69" | — |
+
+Metadatos de Office que muestra Autopsy: autor y último autor `cfouz`, creado y modificado el 2013-04-17 08:24:00 UTC, revisión 1, 1 página.
+
+**Relevancia**: Extensión .ico (icono), pero es un documento Word 97-2003 (firma OLE `D0CF11E0`, flujo `WordDocument`) que lleva otro documento Word incrustado. Es un **listado de proveedores de drogas y precursores**, con nombres, teléfonos y lugares de entrega. El autor de Office `cfouz` es el mismo que el de `contrasenyas.xls` y `Emule Known.met.xls`: los tres documentos se crearon fuera del equipo con la misma cuenta de Office. Los contactos "foro motor.net" coinciden con las credenciales de `contrasenyas.xls` y con las búsquedas de John en `foromotor.foroactivo.com` (4.7). El alias "Ian34" no basta para relacionarlo con la cuenta Ian del equipo.
 
 ---
 
