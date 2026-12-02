@@ -82,7 +82,7 @@
 
 ![H01 · coca.pdf](capturas/anexo/H01.png)
 
-_Captura del contenido en Autopsy (pendiente: `capturas/anexo/H01.png`)._
+_Imágenes incrustadas en el PDF, extraídas por Autopsy (módulo Embedded File Extractor): micrografías electrónicas de cristales con el pie "Universidad Nacional de Colombia". Es un documento académico sobre la cocaína._
 
 **Relevancia**: Documento sobre la cocaína guardado en el escritorio de la cuenta John.
 
