@@ -5,7 +5,14 @@
 **Solicitante**: Juzgado instructor del procedimiento _(en el supuesto de la actividad)_.
 **Fecha**: 2 de diciembre de 2026.
 
-> Estructura: la vista en clase (UD2, «Contenido de un informe»). El cuerpo (apartados 1 a 9) tiene 5 páginas como máximo y está escrito para un lector **sin conocimientos técnicos**. El detalle técnico está en las [respuestas de la parte 1](respuestas.md) y las fichas de cada hallazgo, en el [anexo de hallazgos](anexo-hallazgos.md).
+> **Estructura.** Parte de la vista en clase (UD2, «Contenido de un informe») y se adapta al caso:
+> - **5.2 Destinatario (añadido)**: el informe va a un juzgado, un lector sin conocimientos técnicos; decirlo de entrada justifica el lenguaje del resto.
+> - **Índice de figuras (reducido a una remisión)**: el cuerpo no lleva figuras; las capturas que prueban cada hallazgo están en el anexo de hallazgos.
+> - **7.2.3 Línea temporal (añadida)**: el caso depende del orden de los hechos y de un reloj manipulado, así que se resume aquí con la fuente de cada dato.
+> - **7.2.4 Otros hallazgos (añadido)**: apareció un posible delito distinto que el juzgado debe conocer.
+> - **Anexo 3 con glosario**: para los términos técnicos que no se pueden evitar.
+>
+> El cuerpo (apartados 1 a 9) tiene 5 páginas como máximo. El detalle técnico está en las [respuestas de la parte 1](respuestas.md) y las fichas de cada hallazgo, en el [anexo de hallazgos](anexo-hallazgos.md).
 
 ## 1. Juramento. Declaración de abstención y tacha
 
