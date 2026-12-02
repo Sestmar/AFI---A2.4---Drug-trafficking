@@ -278,18 +278,39 @@ Los nombres y teléfonos completos se recogen en el anexo, no en este documento.
 #### c) Documentos PDF
 
 - `Dc1.link` (papelera, antes `manufacturing amfetas at home.link`): artículo «Las anfetaminas» de Monografías.com. Ver 4.1.
-- `coca.pdf`: contiene 5 imágenes incrustadas (`image0.png` a `image4.jpg`) de microscopía de tejido vegetal, compatibles con un documento técnico sobre la planta de coca.
+- `manufacturing amfetas.link` → PDF de 3 páginas, impreso el 27/03/13 desde un foro (`tor4.foroactivo.com`): hilo **«Fabricación de metanfetamina en casa»**. Tras una parte divulgativa sobre efectos y riesgos, el autor del hilo incluye una **lista de precursores químicos y material de laboratorio para fabricar la droga en casa**. Por su naturaleza, ese contenido no se reproduce en esta respuesta; queda referenciado por su ubicación y hash.
+- `manufacturing.link` → PDF de 22 páginas, impreso el 27/03/13 desde `rauldelpino.tripod.com`: **«La química de los enteógenos indólicos»**, con fórmulas y estructuras de anfetamina, MDA, MDMA (éxtasis), mescalina y otros compuestos, y comentarios orientados a quien quiere sintetizarlos.
+- **Interpretación (hipótesis):** a diferencia de `Dc1.link` y `coca.pdf`, estos dos documentos sí tratan la **fabricación** de drogas de síntesis. Junto con la lista de proveedores, que incluye precursores (dietilamina) y drogas de síntesis (MDA, metilanfetamina), son compatibles con un interés por **producir** estas sustancias, no solo por consumirlas. Se guardaron con extensión falsa (`.link`), lo que dificulta encontrarlos por tipo.
+- `coca.pdf` (10 páginas): artículo científico de botánica **«Plantas de coca en Colombia. Discusión crítica sobre la taxonomía de las especies cultivadas del género *Erythroxylum*»** (Galindo Bonilla y Fernández-Alonso, *Rev. Acad. Colomb. Cienc.* 34, 2010). Las 5 imágenes incrustadas son las figuras del artículo: flores, cristales y polen de la planta al microscopio.
+  - **Interpretación (hipótesis):** es un documento público y académico, no un manual de producción. Indica **interés por la planta de coca y sus variedades**, coherente con el resto de hallazgos («hoja de coca» en la lista de proveedores y las fotos `fabricando coca`), pero por sí solo no prueba ninguna actividad delictiva.
 
 #### d) Otros rastros
 
 - **`contactes.txt` borrado del escritorio de John**: según el análisis del grupo, su nombre aparece en la MFT, el `$LogFile`, el `NTUSER.DAT` de John y de Ian y el espacio sin asignar, pero su contenido no se puede recuperar.
-- **Fotografías**: las de los almacenes, el producto y el consumo se recuperan en `$OrphanFiles` (4.1 b); las de `terrassa store`, en la papelera de John (4.1 a).
+- **Fotografías en `John\My Documents\My Pictures`** (activas): `coca.jpg`, `fabricando coca` (1-4: hojas de coca secándose, esquema del proceso, tabla y recipiente con líquido), `mercancia` (1, 2: polvo blanco y pastillas), `pastillas.jpg`, `kasius` (1, 2) y `Maria en negocio Jorge.jpg` (personas consumiendo) y un diagrama de proceso. *Modified* de marzo de 2013 y *Changed* 2013-04-23 00:59 UTC: se copiaron en bloque con los documentos del escritorio. `fiesta Jorge.jpg` aparece sin contenido: es la entrada borrada; su imagen se recupera en `$OrphanFiles` (4.1 b).
+- **Carpeta `John\My Documents\mataro store`** (activa): 3 fotos de la fachada y la puerta de un local tomadas con segundos de diferencia (`20130404_102700/702/715.jpg`, *Modified* 2013-04-04 17:27 UTC) y el plano de un local (`store plane.jpg`). Copiadas el 2013-04-23 00:58 UTC. Es la misma estructura que `terrassa store` (4.1 a): fotos del exterior y plano de un local, una carpeta para Mataró y otra para Terrassa. Los metadatos EXIF (modelo de móvil y GPS) se tratan en 4.3.
+- **Otras fotografías recuperadas**: almacenes de Mataró y Terrassa, `Mercancia terrassa` y `fiesta Jorge` (`$OrphanFiles`, 4.1 b) y las fotos y el plano de `terrassa store` (papelera de John, 4.1 a).
+- **Interpretación (hipótesis):** las imágenes muestran producto (polvo blanco, pastillas), fases de elaboración de cocaína y lugares de almacenamiento. Sus nombres («mercancia», «Almacen», «negocio Jorge») sugieren un uso comercial. Por sí solas no permiten identificar a las personas que aparecen ni asegurar que las fotos las tomara el usuario de la cuenta: varias son imágenes genéricas descargadas.
+
+#### e) Cuentas Ian y Jessy
+
+Se revisaron el escritorio, *Mis documentos* y *Mis imágenes* de las otras dos cuentas:
+- **Ian**: el escritorio solo tiene accesos directos de Windows (Internet Explorer, Pinball, Solitario); en *Mis documentos* hay un temporal borrado. En *Mis imágenes* solo está `pedofilia.zip` (cifrado, copiado el 2013-04-23 02:08:37 UTC), que no se abre y se trata en el punto 5.
+- **Jessy**: el escritorio solo tiene accesos directos de Windows (Internet Explorer, Windows Messenger) y *Mis imágenes* solo el acceso a las imágenes de muestra.
+
+**Resultado**: las cuentas Ian y Jessy **no contienen documentos ni fotografías relacionados con el tráfico de estupefacientes**. Todo lo hallado en este apartado está en la cuenta John.
 
 **Capturas** (`capturas/p4-hallazgos/`):
 - [`p4-2-escritorio-john-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-john-moha.png): escritorio de John con los avisos de extensión falsa y cifrado.
 - [`p4-2-providers-strings-moha.png`](capturas/p4-hallazgos/p4-2-providers-strings-moha.png): `providers.ico` es un Word (`EMBED Word.Document.8`).
 - [`p4-2-providers-emf-incrustado-moha.png`](capturas/p4-hallazgos/p4-2-providers-emf-incrustado-moha.png): lista de proveedores en la imagen incrustada.
-- [`p4-2-coca-pdf-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-imagenes-moha.png): imágenes incrustadas en `coca.pdf`.
+- [`p4-2-coca-pdf-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-imagenes-moha.png) y [`p4-2-coca-pdf-image1-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-image1-moha.png): imágenes incrustadas en `coca.pdf`.
+- [`p4-2-manufacturing-amfetas-p1-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-amfetas-p1-moha.png): primera página de `manufacturing amfetas.link` (exportado como PDF).
+- [`p4-2-manufacturing-p1-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-p1-moha.png) y [`p4-2-manufacturing-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-imagenes-moha.png): primera página de `manufacturing.link` y sus 24 imágenes incrustadas.
+- [`p4-2-my-documents-john-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-john-moha.png), [`p4-2-my-pictures-tabla-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-tabla-moha.png) y [`p4-2-my-pictures-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-miniaturas-moha.png): `My Documents` y `My Pictures` de John.
+- [`p4-2-mataro-store-tabla-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-tabla-moha.png) y [`p4-2-mataro-store-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-miniaturas-moha.png): carpeta `mataro store`.
+- [`p4-2-escritorio-ian-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-ian-moha.png), [`p4-2-my-documents-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-ian-moha.png), [`p4-2-my-pictures-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-ian-moha.png), [`p4-2-escritorio-jessy-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-jessy-moha.png) y [`p4-2-my-pictures-jessy-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-jessy-moha.png): cuentas Ian y Jessy.
+- [`p4-2-coca-pdf-titulo-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-titulo-moha.png): primera página de `coca.pdf` (exportado y abierto en el navegador).
 
 ### 4.3 Metadatos de las fotografías
 
