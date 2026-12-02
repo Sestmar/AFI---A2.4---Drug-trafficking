@@ -79,6 +79,33 @@ El análisis se ha realizado íntegramente con **Autopsy 4.23.1**, trabajando so
 - [`p1-10-ingest-completado-jesus.png`](capturas/p1-entorno/p1-10-ingest-completado-jesus.png): resumen de la fuente de datos con el ingest completado.
 - [`p1-11-wrr-version-jesus.png`](capturas/p1-entorno/p1-11-wrr-version-jesus.png): versión de Windows Registry Recovery x64 (3.1.3.0).
 
+### Entorno de Edu
+
+**Equipo anfitrión**: Windows 11 Home 10.0.26200, AMD Ryzen 7 7435HS, 16 GB de RAM. El análisis se hace directamente sobre el anfitrión, sin máquina virtual, porque el disco del sistema (`C:`) tiene poco espacio.
+
+**Ubicación de la evidencia y del caso**: todo en un disco externo (`E:`, NTFS, 931 GB), separado del disco del sistema, en `E:\casos\drug\`:
+- `zip\`: contenedor original, sin modificar (MD5 verificado al recibirlo y otra vez tras copiarlo).
+- `img\`: segmentos `AFI_W.E01` a `AFI_W.E04` extraídos con 7-Zip y marcados como **solo lectura**; MD5 verificados con `md5sum` (ver [cadena-custodia.md](cadena-custodia.md)).
+- `work\AFI_W.raw`: copia de trabajo en RAW generada con `ewfexport` (MD5 de los datos `700fb0d4368319f2d08f08620240a704`), para las herramientas que no leen E01.
+- `autopsy\`: caso de Autopsy.
+
+| Herramienta | Versión | Uso |
+|-------------|---------|-----|
+| Autopsy | 4.23.1 | Análisis principal y capturas: EXIF, geolocalización, hojas de cálculo, cifrado, metadatos NTFS (`istat`) y vista hexadecimal |
+| md5sum (GNU coreutils, Git Bash) | 8.32 | Verificación de los hashes de la evidencia |
+| 7-Zip | 26.05 (x64) | Extracción del zip y listado de la estructura de `pedofilia.zip` sin extraer su contenido |
+| ewfexport (libewf, incluido en Autopsy) | 20130416 | Conversión E01 → RAW de trabajo |
+| RegRipper (`rip.exe`, incluido en Autopsy) | 4.0 | Colmenas SOFTWARE, SYSTEM, SAM y NTUSER.DAT, para contrastar |
+| RECmd (Eric Zimmerman) | 2.0.0.0 | Valores de `CurrentVersion`, para contrastar |
+| Python + Pillow | 3.14.3 / 13.0.0 | Scripts propios de solo lectura ([`edu/scripts/`](edu/scripts/)): lectura de la MFT, recuperación de borrados, EXIF, BIFF, índice, línea de tiempo y marcado de capturas |
+
+**Configuración de Autopsy**:
+- Zona horaria de visualización: **UTC** (*Tools → Options → View → Etc/GMT*). Zona de la fuente de datos: Europe/Madrid, que no afecta a NTFS porque guarda las marcas en UTC.
+- Módulos de ingesta: todos salvo Keyword Search, Plaso, Virtual Machine Extractor, Cyber Triage y los analizadores de Android, iOS y drones, que no aplican a un Windows XP.
+
+**Capturas**:
+- [`p1-1-autopsy-procesando-edu.png`](capturas/p1-entorno/p1-1-autopsy-procesando-edu.png): caso `A2.4_Drug_trafficking` con la fuente `AFI_W.E01` procesándose.
+
 ## 2. Sistema operativo
 
 Herramientas: Autopsy 4.23.1 (resumen de la fuente de datos y artefacto Operating System Information) y MiTeC Windows Registry Recovery x64 sobre las colmenas `SOFTWARE` y `SYSTEM` extraídas de `C:\WINDOWS\system32\config\` con Autopsy. Los datos del registro se han contrastado con las dos herramientas y coinciden. Horas en UTC.
