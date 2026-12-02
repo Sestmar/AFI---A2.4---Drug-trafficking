@@ -109,7 +109,38 @@ Cuentas que no son predeterminadas (fuente: `SAM\Domains\Account\Users`):
 
 ### 4.5 Ficheros comprimidos
 
+**Herramienta**: Autopsy 4.23.1 → `File Views → File Types → By Extension → Archives` (contrastado con `By MIME Type`).
+
+Autopsy clasifica **18 ficheros** como comprimidos. Se distinguen dos grupos:
+
+1. **Ficheros del sistema y de instaladores** (`.cab`): `sp3.cab`, `hscmui.cab`, `hscsp_w3.cab`, `pchdt_w3.cab`, `instance_Professional_32_1033.cab`, `package_1.cab` … `package_6.cab`. Las fechas de 2008-04-14 corresponden al Service Pack 3 de Windows XP y los demás a paquetes de instalación de Office. **Sin relevancia para el caso.**
+2. **`pedofilia.zip`**: Autopsy detecta **dos instancias** con el mismo tamaño (8 899 826 bytes) y la misma fecha de modificación, marcadas como *Notable* con cifrado de contenido (*Content-only Encryption*). Una está documentada en la ficha [H37](anexo-hallazgos.md#h37), en el perfil de la cuenta **Ian** (`C:\Documents and Settings\Ian\My Documents\My Pictures\pedofilia.zip`). _(La ubicación de la segunda instancia queda pendiente de confirmar.)_ Su contenido no se analiza por tratarse de un posible hallazgo casual ajeno al objeto de la pericia (ver la P5).
+
+**Conclusión**: el único comprimido relevante para la investigación es `pedofilia.zip`, que además está cifrado; el resto son ficheros propios del sistema operativo. No se localizaron comprimidos con la extensión alterada (la comprobación por tipo MIME coincide con la clasificación por extensión).
+
+> Capturas: ver [sergio/notas.md](sergio/notas.md) (`p4-5-1-archives-autopsy.png`).
+
 ### 4.6 Ficheros protegidos con contraseña
+
+**Herramienta**: Autopsy 4.23.1, módulo *Encryption Detection* → `Analysis Results → Encryption Detected` (3) y `Encryption Suspected` (2).
+
+**Ficheros realmente cifrados** (*Encryption Detected*):
+
+| Fichero | Cuenta | Protección | Acceso al contenido |
+|---------|--------|------------|---------------------|
+| `Contactes.xls` | John | Contraseña **de apertura** de Excel (registro `FILEPASS`) | **No conseguido** (ver abajo) |
+| `pedofilia.zip` (2 instancias) | Ian | Contenido cifrado (ZipCrypto) | No se intenta: posible delito ajeno (P5) |
+
+**Sospechas descartadas** (*Encryption Suspected*): `oembios.bin` (2 instancias), marcado por su alta entropía (7,999988). Es un fichero de licencia OEM de Windows XP, cifrado por diseño: **falso positivo, sin relevancia**.
+
+**Intento de acceso a `Contactes.xls`** (ficha [H05](anexo-hallazgos.md#h05)):
+- Se exportó una copia y se abrió con Excel: pide contraseña de apertura, por lo que **no se ve ningún dato sin ella**.
+- Se localizó en la imagen el fichero `contrasenyas.xls` (perfil de John, ficha [H06](anexo-hallazgos.md#h06)) con credenciales de la cuenta. Se probaron las tres (`negoci_pastis`, `john_pastis`, `jhon_pastis`) y **ninguna abre el fichero**.
+- Se buscó la contraseña en el resto de la imagen con *Keyword Search* _(resultado pendiente del reindexado)_.
+
+**Resultado**: `Contactes.xls` queda **localizado y documentado, pero no se ha podido acceder a su contenido** con las credenciales disponibles en la imagen. El nombre («contactos») y su ubicación en el escritorio de John sugieren una agenda del negocio, pero su contenido no puede afirmarse sin abrirlo.
+
+> Capturas: ver [sergio/notas.md](sergio/notas.md) (`p4-6-*`).
 
 ### 4.7 Actividad de navegación por Internet
 
