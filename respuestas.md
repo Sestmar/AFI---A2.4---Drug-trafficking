@@ -51,14 +51,6 @@ El análisis se ha realizado íntegramente con **Autopsy 4.23.1**, trabajando so
 - Zona horaria de la fuente de datos: **Europe/Madrid**. Las marcas de tiempo de NTFS se almacenan en UTC; en el trabajo del grupo se expresan en **UTC**.
 - Módulos de ingesta ejecutados: Recent Activity, File Type Identification, Extension Mismatch Detector, Embedded File Extractor, Picture Analyzer, Encryption Detection, Interesting Files Identifier, Keyword Search, Hash Lookup y Data Source Integrity.
 
-<<<<<<< Updated upstream
-=======
-**Capturas**:
-- [`p1-1-anfitrion-sergio.png`](capturas/p1-entorno/p1-1-anfitrion-sergio.png): características del equipo anfitrión (`winver` + Información del sistema) _(pendiente)_.
-- [`p1-2-autopsy-version-sergio.png`](capturas/p1-entorno/p1-2-autopsy-version-sergio.png): versión de Autopsy (`Help → About`) _(pendiente)_.
-- [`p1-3-md5-sergio.png`](capturas/p1-entorno/p1-3-md5-sergio.png): verificación MD5 de los segmentos con `md5sum` _(pendiente)_.
-- [`p1-4-autopsy-modulos-sergio.png`](capturas/p1-entorno/p1-4-autopsy-modulos-sergio.png): módulos de ingesta seleccionados _(pendiente)_.
-
 ### Entorno de Jesús
 
 **Equipo anfitrión**: Windows 11 Pro 10.0.26300 (64 bits), Intel Core i5-1235U (12.ª generación, 1,30 GHz), 16 GB de RAM.
@@ -87,7 +79,6 @@ El análisis se ha realizado íntegramente con **Autopsy 4.23.1**, trabajando so
 - [`p1-10-ingest-completado-jesus.png`](capturas/p1-entorno/p1-10-ingest-completado-jesus.png): resumen de la fuente de datos con el ingest completado.
 - [`p1-11-wrr-version-jesus.png`](capturas/p1-entorno/p1-11-wrr-version-jesus.png): versión de Windows Registry Recovery x64 (3.1.3.0).
 
->>>>>>> Stashed changes
 ## 2. Sistema operativo
 
 Herramientas: Autopsy 4.23.1 (resumen de la fuente de datos y artefacto Operating System Information) y MiTeC Windows Registry Recovery x64 sobre las colmenas `SOFTWARE` y `SYSTEM` extraídas de `C:\WINDOWS\system32\config\` con Autopsy. Los datos del registro se han contrastado con las dos herramientas y coinciden. Horas en UTC.
