@@ -95,8 +95,16 @@ SHA-256 (ambas): `34ce197333d7bd4b5b971039c16adfe36f252880e0c4124bcad4b2f8e11914
 - **Dato observado**: la M (2013-03-28 04:07 UTC) cae en la ventana del reloj atrasado.
 - **Hipótesis**: la M real sería del 2013-04-25. El fichero se habría modificado después de llegar al disco, lo que es compatible con que la contraseña se pusiera en ese momento. No se puede afirmar sin más datos.
 
-**Búsqueda de la contraseña dentro de la imagen**:
-- El índice de Keyword Search no existía en el primer ingest (captura del error pendiente). Se volvió a lanzar con los módulos Keyword Search, Hash Lookup y Data Source Integrity.
-- En `C:\Documents and Settings\John\My Documents\contrasenyas.xls` (ficha [H06](../anexo-hallazgos.md#h06)) hay una lista de credenciales de la cuenta John. Son candidatas para abrir `Contactes.xls`. _Pendiente: probarlas sobre la copia exportada._
+**Búsqueda de la contraseña dentro de la imagen** (Keyword Search, *Substring Match*):
+- El índice de Keyword Search no existía en el primer ingest. Se volvió a lanzar el módulo (junto con Hash Lookup y Data Source Integrity) desde `Run Ingest Modules`.
+- Credenciales de `contrasenyas.xls` (John, ficha [H06](../anexo-hallazgos.md#h06)) probadas sobre la copia exportada: `negoci_pastis`, `john_pastis`, `jhon_pastis` → **ninguna abre** el fichero.
+- Búsquedas de texto en toda la imagen:
+  - `pastis` (58 resultados): todos ruido. Es el **apellido/alias de la cuenta John** («John Pastis», perfil de Facebook en caché) y publicidad del licor Pastis (Pernod Ricard). No hay contraseña nueva.
+  - `contactes`: **sin resultados**.
+  - `password` (1023): todos de ficheros del sistema (`*.dll`, ayudas `*.chm`, `oobe\setup`). Ninguna nota de usuario.
+  - `clave` (27): cadenas de DLL en español y el metadato «Palabras clave» de `coca.pdf`. Ninguna contraseña.
+- Capturas: `p4-6-8-keyword-pastis.png`, `p4-6-9-keyword-password.png`, `p4-6-10-keyword-clave.png`.
+
+**Conclusión P4.6**: `Contactes.xls` queda **localizado y documentado, pero NO accesible**. Su contraseña de apertura no coincide con ninguna credencial de la cuenta y **no aparece en claro en ninguna parte de la imagen**.
 
 **Nota sobre `pedofilia.zip`**: el nombre sugiere un posible delito distinto del que se investiga, y su análisis queda fuera del objeto de la pericia. No se intenta acceder al contenido. Se documenta su existencia, ubicación, tamaño, hash y marcas de tiempo, y se propone comunicarlo a la autoridad judicial como **hallazgo casual** (ver la P5).
