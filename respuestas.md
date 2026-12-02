@@ -247,6 +247,41 @@ La diferencia se comprueba a nivel de byte, sin depender de la interpretación d
 
 ### 4.4 Hojas de cálculo
 
+_Responsable: Edu. Horas en UTC salvo que se indique otra cosa._
+
+**Herramientas**: Autopsy 4.23.1 (vistas *File Types → By Extension → Documents → Office* y *By MIME Type → application/vnd.ms-excel*, pestañas *Text* (Apache Tika), *File Metadata* (The Sleuth Kit `istat`) y *Analysis Results* del módulo *Encryption Detection*) y, como contraste, un lector BIFF propio en Python 3.14.3 ([`edu/scripts/biff_min.py`](edu/scripts/biff_min.py)).
+
+**Localización**: se buscaron las hojas de cálculo **por extensión y por tipo real (MIME)**, porque en este disco hay ficheros con la extensión cambiada (ver 4.2). Las dos búsquedas devuelven las mismas hojas: **ninguna hoja de cálculo está oculta con otra extensión**. Lo confirma también una búsqueda de la firma OLE y el flujo `Workbook` en todos los ficheros del disco. Aparecen 3 hojas relevantes; el resto (`excel.xls`, 5.632 bytes, y `excel4.xls`, 1.518 bytes, con fecha de 2008 y repetidas en cada perfil) son **plantillas vacías de Office**, sin relevancia.
+
+| Hoja | Ruta | Cuenta (propietario NTFS) | Estado | Contenido |
+|------|------|---------------------------|--------|-----------|
+| `contrasenyas.xls` | `C:\Documents and Settings\John\My Documents\` | John (SID …-1003) | Activa | Cuentas y contraseñas |
+| `Contactes.xls` | `C:\Documents and Settings\John\Desktop\` | John | Activa, **cifrada** | No accesible |
+| `Dc1.xls` (original `Emule Known.met.xls`) | `C:\RECYCLER\S-1-5-21-…-1004\` | Ian (SID …-1004) | **Eliminada** (papelera) | Listado de descargas de eMule |
+
+**1. `contrasenyas.xls`** (ficha [H06](anexo-hallazgos.md#h06)). Una hoja llamada "contrasenyas" con **credenciales de cuatro servicios**: dos correos de Hotmail (`Jhon69@hotmail.com` y `mercanciajp@hotmail.com`), una cuenta de eBay y una de un foro de motor (`foro motor.net`), con sus contraseñas (se omiten en este documento). Todas las contraseñas siguen el patrón `*_pastis`, y uno de los correos se llama **"mercancia"**, la misma palabra que aparece en las fotografías (`mercancia.jpg`). Esas cuentas son líneas de investigación: con autorización judicial, se puede pedir a Microsoft y a eBay el contenido y los registros de acceso.
+- **Metadatos internos del documento** (Apache Tika): autor y último autor **`cfouz`**, creado el **2013-04-16 12:30:34Z** y modificado el **2013-04-22 14:34:21Z**. `cfouz` no es ninguna cuenta de este equipo, y la creación es **anterior a la instalación de Windows** (2013-04-18): la hoja **se creó en otro ordenador** y se copió a este. La copia fue el 2013-04-23 00:57:53 (creación en NTFS), dentro de la copia en bloque de los ficheros de John justo después de conectar el USB Kingston DataTraveler 2.0 (ver la línea de tiempo).
+- **Hipótesis sobre la hora de modificación**: NTFS da 2013-04-22 23:34:22 y el documento 14:34:21. Coinciden los segundos, así que es el mismo guardado; las 9 horas de diferencia apuntan a que el ordenador de origen tenía otra zona horaria. No se puede confirmar.
+
+**2. `Contactes.xls`** (ficha [H05](anexo-hallazgos.md#h05)). Autopsy la marca como **Notable** con *Encryption Detected: Password protection detected*. Su contenido está **cifrado** (registro `FILEPASS` de Excel): Tika no puede extraer texto y en *Strings* solo aparecen cadenas aleatorias. Las tres contraseñas de `contrasenyas.xls` **no la abren** (ver 4.6). Por su nombre ("contactos") y su ubicación en el escritorio de John podría ser una agenda, pero **su contenido no se puede afirmar**. Su fecha de modificación (2013-03-28 04:07:40) cae en la ventana con el reloj atrasado (ver 3.3), así que la fecha real sería el 25/04/2013.
+
+**3. `Dc1.xls`, hoja eliminada de la cuenta Ian** (ficha [H36](anexo-hallazgos.md#h36)). Está en la papelera de Ian; su ruta original era `C:\Program Files\eMule\config\Emule Known.met.xls`. Es una exportación a Excel del fichero `known.met` de eMule: 1.058 filas con nombre, hash ed2k, tamaño y fechas de los ficheros que eMule descargó o compartió. Al menos 39 nombres contienen términos asociados a material de abuso sexual infantil, así que **su contenido no se ha visualizado en Autopsy ni se reproduce aquí** (ver punto 5).
+- **Prueba de manipulación del reloj**: según `$STANDARD_INFORMATION`, el fichero se **creó** el 2013-04-23 02:12:47, pero su entrada de la MFT **cambió** el 2013-03-28 03:09:54 y se **accedió** el 2013-03-28 03:09:51. Un fichero no puede cambiar un mes antes de existir: confirma que el reloj del sistema se atrasó (ver 3.3).
+- También fue creada por el usuario de Office **`cfouz`**, el mismo autor que `contrasenyas.xls`. Dos hojas de dos cuentas distintas comparten origen fuera de este equipo. `cfouz` es el nombre configurado en una instalación de Office, **no identifica a una persona**.
+
+**Conclusión**: hay tres hojas de cálculo relevantes. Las dos de la cuenta John están relacionadas con la actividad investigada: credenciales de cuentas, una de ellas llamada "mercancia", y una posible agenda cifrada a la que no se ha podido acceder. La de la cuenta Ian, eliminada, pertenece a la otra posible conducta delictiva (punto 5). Las dos hojas legibles se crearon fuera del equipo por el mismo usuario de Office.
+
+**Capturas**:
+- [`p4-4-1-hojas-calculo.png`](capturas/p4-hallazgos/p4-4-1-hojas-calculo.png): documentos de Office por extensión; las 3 hojas relevantes y las plantillas sin relevancia.
+- [`p4-4-2-hojas-calculo-por-mime.png`](capturas/p4-hallazgos/p4-4-2-hojas-calculo-por-mime.png): la misma búsqueda por tipo real (MIME): salen las mismas hojas.
+- [`p4-4-3-contrasenyas-contenido.png`](capturas/p4-hallazgos/p4-4-3-contrasenyas-contenido.png): contenido de `contrasenyas.xls` (contraseñas tapadas) y sus metadatos internos (autor `cfouz` y fechas).
+- [`p4-4-4-contrasenyas-metadatos.png`](capturas/p4-hallazgos/p4-4-4-contrasenyas-metadatos.png): ruta, marcas MAC, MD5 y SHA-256; coinciden con la ficha H06.
+- [`p4-4-5-contrasenyas-propietario-si-fn.png`](capturas/p4-hallazgos/p4-4-5-contrasenyas-propietario-si-fn.png): propietario NTFS = SID de John; `$FILE_NAME` coherente con `$STANDARD_INFORMATION`.
+- [`p4-4-6-contactes-cifrado-detectado.png`](capturas/p4-hallazgos/p4-4-6-contactes-cifrado-detectado.png): `Contactes.xls`: *Encryption Detected – Password protection detected*.
+- [`p4-4-7-contactes-sin-texto-legible.png`](capturas/p4-hallazgos/p4-4-7-contactes-sin-texto-legible.png): sin texto extraíble; solo cadenas aleatorias.
+- [`p4-4-8-dc1-metadatos.png`](capturas/p4-hallazgos/p4-4-8-dc1-metadatos.png): `Dc1.xls` en la papelera de Ian: ruta, fechas incoherentes, MD5 y SHA-256 (sin abrir su contenido).
+- [`p4-4-9-dc1-propietario-si.png`](capturas/p4-hallazgos/p4-4-9-dc1-propietario-si.png): propietario = SID de Ian; creado el 23/04 pero con la MFT modificada el 28/03.
+
 ### 4.5 Ficheros comprimidos
 
 **Herramienta**: Autopsy 4.23.1 → `File Views → File Types → By Extension → Archives` (contrastado con `By MIME Type`).

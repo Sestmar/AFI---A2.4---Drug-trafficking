@@ -15,6 +15,9 @@ RED = (220, 20, 20)
 for b in boxes:
     p = b.split(',', 4)
     x1, y1, x2, y2 = map(int, p[:4])
+    if len(p) > 4 and p[4] == '#':  # tapar (dato sensible)
+        d.rectangle([x1, y1, x2, y2], fill=(60, 60, 60))
+        continue
     d.rectangle([x1, y1, x2, y2], outline=RED, width=4)
     if len(p) > 4 and p[4]:
         t = p[4]
