@@ -37,7 +37,7 @@ Las fechas "Modificado" de los ficheros copiados se conservan del soporte de ori
 
 | Fecha (UTC) | Cuenta | Hecho | Fuente |
 |---|---|---|---|
-| 22/04/2013 23:34 | (origen externo) | Se modifica `contrasenyas.xls` (correos, eBay y foro motor.net con contraseñas `*_pastis`) | NTFS M |
+| 22/04/2013 23:34 | (origen externo) | Se modifica `contrasenyas.xls` (correos, eBay y foro motor.net con contraseñas) | NTFS M |
 | 23/04/2013 00:49:40 | - | Se conecta por primera vez la memoria Kingston DataTraveler 2.0, serie 5B8802000100 | setupapi.log |
 | 23/04/2013 00:50 | John | Abre `drv PC\URL download.txt` y ejecuta instaladores de controladores de red desde `drv PC` | UserAssist, Prefetch, LNK |
 | 23/04/2013 00:52-00:55 | John | Abre la consola de administración, el símbolo del sistema y hace `ping` | UserAssist, Prefetch |

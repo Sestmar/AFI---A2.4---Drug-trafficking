@@ -403,7 +403,7 @@ Autopsy clasifica **18 ficheros** como comprimidos. Se distinguen dos grupos:
 
 **Intento de acceso a `Contactes.xls`** (ficha [H05](anexo-hallazgos.md#h05)):
 - Se exportó una copia y se abrió con Excel: pide contraseña de apertura, por lo que **no se ve ningún dato sin ella**.
-- Se localizó en la imagen el fichero `contrasenyas.xls` (perfil de John, ficha [H06](anexo-hallazgos.md#h06)) con credenciales de la cuenta. Se probaron las tres (`negoci_pastis`, `john_pastis`, `jhon_pastis`) y sus variantes razonables (`negocio_pastis`, `pastis`, `jpastis`, `jpsp`, `Jhon69`, `mercancia`, `negoci`, y con mayúscula inicial): **ninguna abre el fichero**.
+- Se localizó en la imagen el fichero `contrasenyas.xls` (perfil de John, ficha [H06](anexo-hallazgos.md#h06)) con credenciales de la cuenta. Se probaron las tres (`negoci_p****`, `john_p****`, `jhon_p****`) y sus variantes razonables (`negocio_p****`, `pastis`, `jpastis`, `jpsp`, `Jhon69`, `mercancia`, `negoci`, y con mayúscula inicial): **ninguna abre el fichero**.
 - Se buscó la contraseña en toda la imagen con *Keyword Search* (`pastis`, `contactes`, `password`, `clave`): solo aparecen falsos positivos del sistema y el alias «John Pastis» en la actividad web; **no hay ninguna contraseña en claro**.
 - **Verificación independiente**: un segundo analista del equipo repitió la búsqueda (`pastis`, `contactes`, `Ezberria`, `Luisma`) y revisó el *slack space* del fichero, con el mismo resultado negativo. Dos analistas confirman el hallazgo.
 

@@ -97,7 +97,7 @@ SHA-256 (ambas): `34ce197333d7bd4b5b971039c16adfe36f252880e0c4124bcad4b2f8e11914
 
 **Búsqueda de la contraseña dentro de la imagen** (Keyword Search, *Substring Match*):
 - El índice de Keyword Search no existía en el primer ingest. Se volvió a lanzar el módulo (junto con Hash Lookup y Data Source Integrity) desde `Run Ingest Modules`.
-- Credenciales de `contrasenyas.xls` (John, ficha [H06](../anexo-hallazgos.md#h06)) probadas sobre la copia exportada: `negoci_pastis`, `john_pastis`, `jhon_pastis`, y variantes (`negocio_pastis`, `pastis`, `jpastis`, `jpsp`, `Jhon69`, `mercancia`, `negoci`, y las mismas con mayúscula inicial) → **ninguna abre** el fichero.
+- Credenciales de `contrasenyas.xls` (John, ficha [H06](../anexo-hallazgos.md#h06)) probadas sobre la copia exportada: `negoci_p****`, `john_p****`, `jhon_p****`, y variantes (`negocio_p****`, `pastis`, `jpastis`, `jpsp`, `Jhon69`, `mercancia`, `negoci`, y las mismas con mayúscula inicial) → **ninguna abre** el fichero.
 - Búsquedas de texto en toda la imagen:
   - `pastis` (58 resultados): todos ruido. Es el **apellido/alias de la cuenta John** («John Pastis», perfil de Facebook en caché) y publicidad del licor Pastis (Pernod Ricard). No hay contraseña nueva.
   - `contactes`: **sin resultados**.

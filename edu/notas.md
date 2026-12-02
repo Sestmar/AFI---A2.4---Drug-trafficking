@@ -118,7 +118,7 @@ Permiten: identificar el **modelo de móvil** con el que se tomaron (dispositivo
 
 ## 4.4 Hojas de cálculo
 
-- `...\John\My Documents\contrasenyas.xls` (24.064 B, hoja "contrasenyas"): listado de **cuentas y contraseñas**: dos correos de Hotmail (`Jhon69@hotmail.com`, `mercanciajp@hotmail.com`), una cuenta de eBay y una de un foro de motor, con contraseñas del tipo `*_pastis` / `negoci_pastis`. El nombre "mercancia" del correo coincide con el de las fotos.
+- `...\John\My Documents\contrasenyas.xls` (24.064 B, hoja "contrasenyas"): listado de **cuentas y contraseñas**: dos correos de Hotmail (`Jhon69@hotmail.com`, `mercanciajp@hotmail.com`), una cuenta de eBay y una de un foro de motor, con contraseñas del tipo `*_pastis` / `negoci_p****`. El nombre "mercancia" del correo coincide con el de las fotos.
 - `...\John\Desktop\Contactes.xls` (14.848 B): **cifrada** (ver 4.6). Por el nombre, posible agenda de contactos (clientes o proveedores). Sergio probó las tres contraseñas de `contrasenyas.xls` y **ninguna la abre** (ver 4.6).
 - `RECYCLER\…-1004\Dc1.xls` = `Emule Known.met.xls` (Ian, borrada): exportación del fichero `known.met` de eMule, con 1.058 filas (nombre, hash ed2k, tamaño y fechas de los ficheros descargados o compartidos). Ver punto 5.
 
