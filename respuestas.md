@@ -341,10 +341,11 @@ Autopsy clasifica **18 ficheros** como comprimidos. Se distinguen dos grupos:
 
 **Intento de acceso a `Contactes.xls`** (ficha [H05](anexo-hallazgos.md#h05)):
 - Se exportó una copia y se abrió con Excel: pide contraseña de apertura, por lo que **no se ve ningún dato sin ella**.
-- Se localizó en la imagen el fichero `contrasenyas.xls` (perfil de John, ficha [H06](anexo-hallazgos.md#h06)) con credenciales de la cuenta. Se probaron las tres (`negoci_pastis`, `john_pastis`, `jhon_pastis`) y **ninguna abre el fichero**.
+- Se localizó en la imagen el fichero `contrasenyas.xls` (perfil de John, ficha [H06](anexo-hallazgos.md#h06)) con credenciales de la cuenta. Se probaron las tres (`negoci_pastis`, `john_pastis`, `jhon_pastis`) y sus variantes razonables (`negocio_pastis`, `pastis`, `jpastis`, `jpsp`, `Jhon69`, `mercancia`, `negoci`, y con mayúscula inicial): **ninguna abre el fichero**.
 - Se buscó la contraseña en toda la imagen con *Keyword Search* (`pastis`, `contactes`, `password`, `clave`): solo aparecen falsos positivos del sistema y el alias «John Pastis» en la actividad web; **no hay ninguna contraseña en claro**.
+- **Verificación independiente**: un segundo analista del equipo repitió la búsqueda (`pastis`, `contactes`, `Ezberria`, `Luisma`) y revisó el *slack space* del fichero, con el mismo resultado negativo. Dos analistas confirman el hallazgo.
 
-**Resultado**: `Contactes.xls` queda **localizado y documentado, pero no se ha podido acceder a su contenido** con las credenciales disponibles en la imagen. El nombre («contactos») y su ubicación en el escritorio de John sugieren una agenda del negocio, pero su contenido no puede afirmarse sin abrirlo.
+**Resultado**: `Contactes.xls` queda **localizado y documentado, pero no se ha obtenido su contraseña**: se probaron las credenciales halladas en `contrasenyas.xls` y sus variantes, y la contraseña no aparece en claro en ninguna parte de la imagen. Su contenido es, por tanto, **inaccesible** con los datos disponibles. Como actuación futura **amparada por la autorización judicial**, se propone un **ataque de diccionario / por fuerza bruta** sobre el fichero cifrado. El nombre («contactos») y su ubicación en el escritorio de John sugieren una agenda del negocio, pero su contenido no puede afirmarse sin abrirlo.
 
 > Capturas: ver [sergio/notas.md](sergio/notas.md) (`p4-6-*`).
 
