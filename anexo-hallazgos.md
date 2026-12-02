@@ -246,7 +246,7 @@ Hoja "contrasenyas" (contraseñas parcialmente ocultadas en este anexo):
 | A11 | foro motor.net |
 | A13 | jpsp \ negoci_p\*\*\*\* |
 
-![H06](sergio/capturas/p4-6-6-contrasenyas-autopsy.png)
+![H06 · contrasenyas.xls](capturas/anexo/H06.png)
 
 _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de la cuenta John._
 
