@@ -2,7 +2,7 @@
 
 Parte asignada: **P1** (entorno, individual), **P4.5** (ficheros comprimidos) y **P4.6** (ficheros protegidos con contraseña).
 
-Herramienta principal: Autopsy 4.23.1. Las marcas de tiempo de las capturas se muestran en **UTC**, que es la zona que tiene configurada la vista de Autopsy.
+Herramienta principal: Autopsy 4.23.1. **Todas las horas están en UTC**, según el criterio del anexo del grupo. Hay que tener en cuenta el aviso del anexo: el reloj del sistema se atrasó 28 días el 2013-04-25, así que las marcas entre el 2013-03-28 02:08 y las ~05:00 UTC corresponden en realidad al 2013-04-25.
 
 ---
 
@@ -10,31 +10,34 @@ Herramienta principal: Autopsy 4.23.1. Las marcas de tiempo de las capturas se m
 
 **Herramienta**: Autopsy 4.23.1 → `File Views → File Types → By Extension → Archives`.
 
-**Captura**: [p4-5-1-archives-autopsy.png](capturas/p4-5-1-archives-autopsy.png)
-
 ![Archives en Autopsy](capturas/p4-5-1-archives-autopsy.png)
 
 **Qué demuestra**: Autopsy clasifica **18 ficheros** como comprimidos por su extensión. Se dividen en dos grupos:
 
 1. **Ficheros `.cab` del sistema y de instaladores** (`sp3.cab`, `hscmui.cab`, `hscsp_w3.cab`, `pchdt_w3.cab`, `instance_Professional_32_1033.cab`, `package_1.cab` … `package_6.cab`). Las fechas de modificación de 2008-04-14 coinciden con la publicación del Service Pack 3 de Windows XP, y los demás son paquetes de instalación de Office. **No tienen relevancia para el caso.**
-2. **`pedofilia.zip` (dos copias)**: el mismo tamaño, 8 899 826 bytes, y la misma fecha de modificación, 2013-03-28 04:33:36 UTC. Se crearon en el disco el 2013-04-23 a las 02:08:36 y a las 02:08:54 UTC. Autopsy les asigna la puntuación *Notable* y el resultado **Encryption Detected – Content-only Encryption (Archive File)**: el zip está cifrado con contraseña.
+2. **`pedofilia.zip` (dos copias)**: tienen el mismo tamaño (8 899 826 bytes) y la misma fecha de modificación. Autopsy les asigna la puntuación *Notable* y el resultado **Encryption Detected – Content-only Encryption (Archive File)**: el contenido del zip está cifrado con contraseña.
 
-| Fichero | Ruta | Tamaño | Modificado (UTC) | Creado (UTC) | Estado | Cuenta |
-|---------|------|--------|------------------|--------------|--------|--------|
-| pedofilia.zip (1) | _pendiente_ | 8 899 826 B | 2013-03-28 04:33:36 | 2013-04-23 02:08:36 | Allocated | _pendiente_ |
-| pedofilia.zip (2) | _pendiente_ | 8 899 826 B | 2013-03-28 04:33:36 | 2013-04-23 02:08:54 | Allocated | _pendiente_ |
+| Fichero | Ruta | Cuenta | Tamaño | M (UTC) | C (UTC) | MD5 |
+|---------|------|--------|--------|---------|---------|-----|
+| pedofilia.zip (1) | `C:\Documents and Settings\Ian\My Documents\My Pictures\pedofilia.zip` | Ian | 8 899 826 B | 2013-03-28 04:33:36 | 2013-04-23 02:08:36 | `a54529c01bf3a24963ded1fa74579de5` |
+| pedofilia.zip (2) | `/img_AFI_W.E01/Prog…` _(pendiente)_ | _pendiente_ | 8 899 826 B | 2013-03-28 04:33:36 | 2013-04-23 02:08:54 | _pendiente_ |
 
-**Observación**: la fecha de modificación (28/03) es **anterior** a la de creación (23/04). Es lo normal cuando se copia o se extrae un fichero: se conserva la fecha de modificación original y la de creación es la de la llegada al disco. **Hipótesis**: el zip se trajo de otro soporte o se descargó, y después se duplicó 18 segundos más tarde.
+Ficha completa de la copia 1: [H37 del anexo](../anexo-hallazgos.md#h37).
 
-_Pendiente_: el resto de la lista (hay 18 resultados y la captura muestra 15), la ruta completa y el MD5 de cada zip, y comprobar con `By MIME Type` si hay comprimidos con la extensión cambiada.
+**Interpretación**:
+- **Dato observado**: las dos copias tienen la misma M y se crearon con 18 segundos de diferencia el 23/04/2013.
+- **Dato observado**: la M (2013-03-28 04:33 UTC) cae dentro de la ventana del reloj atrasado.
+- **Hipótesis**: la M real sería del 2013-04-25, es decir, posterior a la llegada del fichero al disco.
+
+**Cuenta**: la copia 1 está en el perfil de **Ian**. Se atribuye a la cuenta, no a una persona.
+
+_Pendiente_: el resto de la lista (hay 18 resultados y la captura muestra 15), la ruta de la copia 2 y comprobar con `By MIME Type` si hay comprimidos con la extensión cambiada.
 
 ---
 
 ## P4.6 · Ficheros protegidos con contraseña
 
 **Herramienta**: Autopsy 4.23.1, módulo *Encryption Detection* → `Analysis Results → Encryption Detected` y `Encryption Suspected`.
-
-**Capturas**:
 
 ![Encryption Detected](capturas/p4-6-1-encryption-detected.png)
 
@@ -44,10 +47,10 @@ _Pendiente_: el resto de la lista (hay 18 resultados y la captura muestra 15), l
 
 *Encryption Detected* (3 resultados, puntuación *Notable*):
 
-| Fichero | Tipo de protección | Ruta | Acceso al contenido |
-|---------|--------------------|------|---------------------|
-| `Contactes.xls` | Hoja de Excel protegida con contraseña (*Password protection detected*) | `C:\Documents and Settings\John\Desktop\Contactes.xls` | _En curso_ |
-| `pedofilia.zip` (2 copias) | Zip con el contenido cifrado (*Content-only Encryption*) | `/img_AFI_W.E01/Docu…` y `/img_AFI_W.E01/Prog…` _(completar)_ | **No se intenta** (ver la nota) |
+| Fichero | Tipo de protección | Ruta | Cuenta | Acceso al contenido |
+|---------|--------------------|------|--------|---------------------|
+| `Contactes.xls` | Excel con contraseña de apertura (*Password protection detected*) | `C:\Documents and Settings\John\Desktop\Contactes.xls` | John | _En curso_ |
+| `pedofilia.zip` (2 copias) | Zip con el contenido cifrado (*Content-only Encryption*) | Ver la P4.5 | Ian (copia 1) | **No se intenta** (ver la nota) |
 
 *Encryption Suspected* (2 resultados, *Likely Notable*):
 
@@ -72,14 +75,21 @@ _Pendiente_: el resto de la lista (hay 18 resultados y la captura muestra 15), l
 | Tamaño lógico | 14 848 bytes |
 | Estado | Activo (*Allocated*), entrada de la MFT 11068 |
 | Propietario (SID) | `S-1-5-21-1343024091-152049171-725345543-1003` → RID **1003**, el de la cuenta **John**, que coincide con la ruta del perfil |
-| Modificado (M) | 2013-03-28 04:07:40 UTC (06:07:40 CEST) |
-| Accedido (A) | 2013-04-23 00:58:27 UTC (02:58:27 CEST) |
-| Creado (C) | 2013-04-23 00:58:27 UTC (02:58:27 CEST) |
-| Cambio en la MFT (E) | 2013-04-23 00:58:27 UTC (02:58:27 CEST) |
-| MD5 | _pendiente (Autopsy no lo calculó porque el módulo de hash no estaba activo)_ |
+| MD5 | `84f9be74d345e59725a8c793e7370d8f` (ficha [H05](../anexo-hallazgos.md#h05)) |
+| M (UTC) | 2013-03-28 04:07:40 |
+| A (UTC) | 2013-04-23 00:58:27 |
+| C (UTC) | 2013-04-23 00:58:27 |
+| E (UTC) | 2013-04-23 00:58:27 |
+
+> `istat` muestra las mismas marcas en la zona horaria del equipo del analista (CES). En este trabajo se usa **UTC**.
 
 **Interpretación**:
-- **Dato observado**: la fecha de modificación (28/03) es anterior a la de creación (23/04), y `$FILE_NAME` coincide con la creación. **Hipótesis**: el fichero se copió al Escritorio de John el 23/04/2013 desde otro origen y conservó la fecha de modificación original. Es el mismo patrón que el de `pedofilia.zip` (modificado el 28/03 y copiado el 23/04).
-- `istat` muestra las horas en **CES**, que es la hora de verano de Europa central (UTC+2). Autopsy las muestra en UTC. En abril, la hora de Madrid es UTC+2, no UTC+1.
+- **Dato observado**: el fichero llegó al Escritorio de John el 2013-04-23 a las 00:58:27 UTC (C, E y `$FILE_NAME`).
+- **Dato observado**: la M (2013-03-28 04:07 UTC) cae en la ventana del reloj atrasado.
+- **Hipótesis**: la M real sería del 2013-04-25. El fichero se habría modificado después de llegar al disco, lo que es compatible con que la contraseña se pusiera en ese momento. No se puede afirmar sin más datos.
+
+**Búsqueda de la contraseña dentro de la imagen**:
+- El índice de Keyword Search no existía en el primer ingest (captura del error pendiente). Se volvió a lanzar con los módulos Keyword Search, Hash Lookup y Data Source Integrity.
+- En `C:\Documents and Settings\John\My Documents\contrasenyas.xls` (ficha [H06](../anexo-hallazgos.md#h06)) hay una lista de credenciales de la cuenta John. Son candidatas para abrir `Contactes.xls`. _Pendiente: probarlas sobre la copia exportada._
 
 **Nota sobre `pedofilia.zip`**: el nombre sugiere un posible delito distinto del que se investiga, y su análisis queda fuera del objeto de la pericia. No se intenta acceder al contenido. Se documenta su existencia, ubicación, tamaño, hash y marcas de tiempo, y se propone comunicarlo a la autoridad judicial como **hallazgo casual** (ver la P5).
