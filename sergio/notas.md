@@ -36,7 +36,7 @@ SHA-256 (ambas): `34ce197333d7bd4b5b971039c16adfe36f252880e0c4124bcad4b2f8e11914
 - **Dato observado**: la copia (2) está en `Program Files\eMule\Incoming`, la carpeta donde **eMule** (red P2P eDonkey) deposita las descargas completadas.
 - **Dato observado**: las dos instancias son el mismo fichero (hash idéntico) y se crearon con 18 segundos de diferencia el 23/04/2013.
 - **Hipótesis**: el fichero se obtuvo por descarga P2P con eMule y hay una segunda copia en la carpeta de imágenes de la cuenta Ian. No se puede afirmar la dirección exacta de la copia solo con estas marcas.
-- **Dato observado**: la M (28/03) cae en la ventana del reloj atrasado (ver 3.3); la M real sería del 2013-04-25.
+- **Dato observado**: la M (28/03) es una **fecha heredada del soporte de origen**, no una edición en este equipo. Las dos copias se crearon el 23/04, antes de que el reloj se atrasara (25/04, ver 3.3), así que su M no pertenece a esa franja.
 
 **Comprobación de extensiones falsas**: la clasificación por tipo MIME coincide con la de por extensión; no se detectan comprimidos disfrazados con otra extensión dentro de este grupo.
 
@@ -91,9 +91,9 @@ SHA-256 (ambas): `34ce197333d7bd4b5b971039c16adfe36f252880e0c4124bcad4b2f8e11914
 > `istat` muestra las mismas marcas en la zona horaria del equipo del analista (CES). En este trabajo se usa **UTC**.
 
 **Interpretación**:
-- **Dato observado**: el fichero llegó al Escritorio de John el 2013-04-23 a las 00:58:27 UTC (C, E y `$FILE_NAME`).
-- **Dato observado**: la M (2013-03-28 04:07 UTC) cae en la ventana del reloj atrasado.
-- **Hipótesis**: la M real sería del 2013-04-25. El fichero se habría modificado después de llegar al disco, lo que es compatible con que la contraseña se pusiera en ese momento. No se puede afirmar sin más datos.
+- **Dato observado**: el fichero llegó al Escritorio de John el 2013-04-23 a las 00:58:27 UTC (C, E y `$FILE_NAME`), en la copia en bloque desde el USB.
+- **Dato observado**: la M (2013-03-28 04:07 UTC) es una **fecha heredada del soporte de origen**, NO una edición en este equipo (corrección de Edu, commit `f84bde1`). Si se hubiera modificado aquí, NTFS habría actualizado también la marca de cambio en la MFT, que sigue en la copia del 23/04; además los segundos pares y las milésimas a cero son típicos de FAT (resolución de 2 s). Aunque el valor caiga en la franja del reloj atrasado, no pertenece a ella: el fichero se creó el 23/04, antes del cambio de reloj del 25/04.
+- **Metadatos OLE** (legibles aunque el contenido esté cifrado): la única hoja se llama `negoci` (como la cuenta `negoci_…` de `contrasenyas.xls`) y el autor/empresa es `UC`. Son indicios de que es una agenda del negocio, pero su contenido no se puede afirmar sin abrirlo.
 
 **Búsqueda de la contraseña dentro de la imagen** (Keyword Search, *Substring Match*):
 - El índice de Keyword Search no existía en el primer ingest. Se volvió a lanzar el módulo (junto con Hash Lookup y Data Source Integrity) desde `Run Ingest Modules`.
