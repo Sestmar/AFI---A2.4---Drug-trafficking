@@ -292,7 +292,7 @@ Los nombres y teléfonos completos se recogen en el anexo, no en este documento.
 - **Otras fotografías recuperadas**: almacenes de Mataró y Terrassa, `Mercancia terrassa` y `fiesta Jorge` (`$OrphanFiles`, 4.1 b) y las fotos y el plano de `terrassa store` (papelera de John, 4.1 a).
 - **Interpretación (hipótesis):** las imágenes muestran producto (polvo blanco, pastillas), fases de elaboración de cocaína y lugares de almacenamiento. Sus nombres («mercancia», «Almacen», «negocio Jorge») sugieren un uso comercial. Por sí solas no permiten identificar a las personas que aparecen ni asegurar que las fotos las tomara el usuario de la cuenta: varias son imágenes genéricas descargadas.
 
-- **Documentos recientes de John** (`John\Recent`): accesos directos creados el 2013-04-23 entre 00:50:34 y 00:58:13 UTC: `drv PC.lnk` y `URL download.lnk` (00:50:34), `20130329_140035.jpg.lnk` (00:58:10), `store plane.gif.lnk` y `terrassa store.lnk` (00:58:13). Prueban que desde la cuenta John **se abrieron** la carpeta `terrassa store` y su plano y una de sus fotos, minutos después de copiarlos al equipo.
+- **Documentos recientes de John** (`John\Recent`): accesos directos creados el 2013-04-23 entre 00:50:34 y 00:58:13 UTC: `drv PC.lnk` y `URL download.lnk` (00:50:34), `20130329_140035.jpg.lnk` (00:58:10), `store plane.gif.lnk` y `terrassa store.lnk` (00:58:13). Prueban que desde la cuenta John **se abrieron** la carpeta `terrassa store`, su plano y una de sus fotos, minutos después de copiarlos al equipo.
 
 #### e) Cuentas Ian y Jessy
 
