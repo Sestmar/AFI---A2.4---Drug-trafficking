@@ -10,10 +10,10 @@ Análisis forense de la imagen de un ordenador decomisado en una investigación 
 
 | Integrante | Carpeta | Parte asignada |
 |------------|---------|----------------|
-| Sergio Estudillo | [sergio/](sergio/) | |
-| Edu | [edu/](edu/) | |
-| Jesús | [jesus/](jesus/) | |
-| Moha | [moha/](moha/) | |
+| Sergio Estudillo | [sergio/](sergio/) | P1 (entorno) · P4.5 (comprimidos) · P4.6 (ficheros con contraseña) · P5 (otra conducta delictiva) |
+| Eduardo Moreno Rodríguez | [edu/](edu/) | P1 (entorno) · P4.1–P4.4 (borrados, documentos y fotos, EXIF, hojas de cálculo) · anexo de hallazgos |
+| Jesús | [jesus/](jesus/) | P1 (entorno) · P2 (sistema) · P3 (usuarios) · 3.3 (contradicción de fechas) · P4.7 (navegación) |
+| Mohammed Ghayat Zayoun | [moha/](moha/) | P1 (entorno) · apoyo en P4.1 (papeleras de Ian y Jessy) |
 
 Cada integrante sube sus capturas y notas de trabajo a su carpeta. Lo definitivo se pasa después a los entregables comunes.
 
