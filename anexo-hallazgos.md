@@ -194,9 +194,9 @@ _Autopsy, Extension Mismatch Detected > Text > Extracted Text: documento "Provee
 
 No se puede mostrar: está cifrado. Al abrirlo, Excel pide la contraseña.
 
-![H05](capturas/anexo/H05.png)
+![H05](sergio/capturas/p4-6-1-encryption-detected.png)
 
-_Autopsy, Analysis Results de `Contactes.xls`: Encryption Detected, "Password protection detected"._
+_Autopsy, Analysis Results: `Contactes.xls` como Encryption Detected, "Password protection detected"._
 
 **Relevancia**: Excel protegido con contraseña de apertura (registro `FILEPASS`): su contenido está cifrado. El nombre ("contactos") sugiere una agenda. Su fecha de modificación cae en la ventana con el reloj atrasado.
 
@@ -234,9 +234,9 @@ Hoja "contrasenyas" (contraseñas parcialmente ocultadas en este anexo):
 | A11 | foro motor.net |
 | A13 | jpsp \ negoci_p\*\*\*\* |
 
-![H06](capturas/anexo/H06.png)
+![H06](sergio/capturas/p4-6-6-contrasenyas-autopsy.png)
 
-_Captura en Autopsy (pendiente)._
+_Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de la cuenta John._
 
 **Relevancia**: Listado de cuentas de correo, eBay y un foro de motor con sus contraseñas. Una de las cuentas es "mercanciajp@hotmail.com".
 
