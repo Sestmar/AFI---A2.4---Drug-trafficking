@@ -198,6 +198,19 @@ Todos los ficheros de `Dc2` tienen *Change Time* 2013-04-23 00:58, cuando se cop
 
 **Interpretación (hipótesis).** Desde la cuenta John se envió a la papelera, con 10 segundos de diferencia, un documento sobre anfetaminas con un nombre que alude a fabricarlas en casa y una carpeta con fotos y el plano de un local de Terrassa. El nombre (`manufacturing amfetas at home`) promete más que el contenido: el PDF es un artículo divulgativo, no un manual de fabricación. Que se borrara no prueba por sí solo intención de ocultarlo.
 
+#### a.2) Papeleras de las cuentas Ian y Jessy
+
+| Cuenta (SID) | Elemento | Ruta original (según `INFO2`) | Enviado a la papelera (Changed, UTC) | Tamaño y tipo |
+|--------------|----------|-------------------------------|---------------------------------------|---------------|
+| Ian (`…-1004`) | `Dc1.xls` | `C:\Program Files\eMule\config\Emule Known.met.xls` | 2013-03-28 03:09:54 (*reloj atrasado*; según el apartado 3.3 corresponde al 2013-04-25) | 323.584 B, `application/vnd.ms-excel`. Creado en el volumen el 2013-04-23 02:12:47 |
+| Jessy (`…-1005`) | `Dc1.lnk` | `C:\Documents and Settings\All Users\Desktop\eMule.lnk` (escritorio común) | 2013-04-23 02:18:33 | 652 B. Acceso directo a `C:\Program Files\eMule\emule.exe` (carpeta de trabajo `…\eMule\config`), creado en el equipo `johnpc` |
+
+**Dato observado.** Desde la cuenta Ian se envió a la papelera una hoja de cálculo exportada de la configuración de **eMule** (programa P2P), y desde la cuenta Jessy, el acceso directo a eMule del escritorio común, unos 10 minutos después de crearse ese acceso (Created 02:08:03 → Changed 02:18:33).
+
+**Actuación.** El contenido de `Dc1.xls` **no se ha examinado**: por el análisis del grupo, contiene indicios de un delito distinto del investigado. Solo se documentan su ubicación, tamaño y fechas. Se trata en el punto 5.
+
+**Capturas**: [`p4-1-recycler-ian-moha.png`](capturas/p4-hallazgos/p4-1-recycler-ian-moha.png), [`p4-1-info2-ian-moha.png`](capturas/p4-hallazgos/p4-1-info2-ian-moha.png), [`p4-1-dc1xls-metadata-ian-moha.png`](capturas/p4-hallazgos/p4-1-dc1xls-metadata-ian-moha.png), [`p4-1-info2-jessy-moha.png`](capturas/p4-hallazgos/p4-1-info2-jessy-moha.png), [`p4-1-dc1lnk-metadata-jessy-moha.png`](capturas/p4-hallazgos/p4-1-dc1lnk-metadata-jessy-moha.png) y [`p4-1-dc1lnk-strings-jessy-moha.png`](capturas/p4-hallazgos/p4-1-dc1lnk-strings-jessy-moha.png).
+
 #### b) Ficheros borrados definitivamente (`$OrphanFiles`)
 
 **Dato observado.** Autopsy agrupa en `$OrphanFiles` 20 imágenes JPEG borradas cuya carpeta ya no existe (*Flags*: `Unallocated`). Todas tienen la misma marca:
@@ -225,7 +238,15 @@ Autopsy muestra el contenido de **19 de las 20** (*Thumbnail*):
 - [`p4-1-orphan-1-moha.png`](capturas/p4-hallazgos/p4-1-orphan-1-moha.png), [`-2`](capturas/p4-hallazgos/p4-1-orphan-2-moha.png) y [`-3`](capturas/p4-hallazgos/p4-1-orphan-3-moha.png): miniaturas de las 20 imágenes de `$OrphanFiles`.
 - [`p4-1-orphan-tabla-mac-moha.png`](capturas/p4-hallazgos/p4-1-orphan-tabla-mac-moha.png): marcas MAC, tamaño y estado `Unallocated`.
 
-Las papeleras de Ian y Jessy, la ruta exacta de recuperación y los hashes de cada fichero están en el [anexo](anexo-hallazgos.md) (H23-H38).
+#### c) Resto de ficheros borrados en las carpetas de usuario (*Deleted Files → File System*)
+
+**Dato observado.** Autopsy lista 506 entradas borradas en el sistema de ficheros. Ordenadas por ruta, las que están en `Documents and Settings\Ian`, `\Jessy` y `\John` son **cookies** (`ian@google[3].txt`, `jessy@telecinco[2].txt`, `john@ebay[2].txt`…), **caché de Internet Explorer** (`Temporary Internet Files\Content.IE5\…`: `.jpg`, `.js`, `.htm`, `.aspx`…) y **temporales** (`My Documents\TMP4352$.TMP`). Todas tienen **tamaño 0** y **marcas de tiempo vacías**: solo queda la entrada del nombre en el índice de la carpeta y su contenido no es recuperable. Las de `Default User` y `All Users` son ficheros temporales del sistema. Destaca una entrada: **`John\My Documents\My Pictures\fiesta Jorge.jpg`**, también vacía. Indica que esa foto estuvo en *Mis imágenes* de John; su contenido es el que se recupera en `$OrphanFiles` (b), y por eso no aparece entre las fotos que siguen activas en esa carpeta. En `Program Files` solo hay restos de instalaciones (eMule, Windows Media Player, Pinball) y en `System Volume Information`, ficheros de puntos de restauración.
+
+**Interpretación.** Es el borrado normal que hace el navegador al renovar su caché y sus cookies. No aporta indicios adicionales del delito. Los borrados relevantes son los de la papelera (a) y los de `$OrphanFiles` (b).
+
+**Capturas**: [`p4-1-deleted-fs-ian-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-ian-moha.png) y [`p4-1-deleted-fs-jessy-john-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-jessy-john-moha.png) y [`p4-1-deleted-fs-fiesta-jorge-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-fiesta-jorge-moha.png).
+
+La ruta exacta de recuperación y los hashes de cada fichero están en el [anexo](anexo-hallazgos.md) (H23-H38).
 
 ### 4.2 Documentos y fotografías relacionados con las conductas delictivas
 
