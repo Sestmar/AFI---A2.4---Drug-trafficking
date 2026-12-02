@@ -105,6 +105,46 @@ Cuentas que no son predeterminadas (fuente: `SAM\Domains\Account\Users`):
 
 ### 4.3 Metadatos de las fotografías
 
+_Responsable: Edu. Horas en UTC salvo que se indique otra cosa._
+
+**Herramientas**: Autopsy 4.23.1 (módulo *Picture Analyzer*, vistas *EXIF Metadata* y *Geolocation*, visor *Hex*) y, como contraste independiente, un lector EXIF propio en Python 3.14.3 ([`edu/scripts/exif_min.py`](edu/scripts/exif_min.py)), que lee los bytes del fichero sin interpretarlos con otra herramienta.
+
+**¿Existen?** Sí, pero solo en una parte de las fotografías. Autopsy detecta **8 fotografías con metadatos EXIF** en todo el disco:
+
+| Fichero | Ubicación (cuenta) | Cámara (Make / Model) | Fecha EXIF (hora del dispositivo) | GPS |
+|---------|--------------------|-----------------------|-----------------------------------|-----|
+| `20130404_102700.jpg` | `John\My Documents\mataro store\` (John) | SAMSUNG GT-I8190 | 2013-04-04 10:26:59 | No |
+| `20130404_102702.jpg` | `John\My Documents\mataro store\` (John) | SAMSUNG GT-I8190 | 2013-04-04 10:27:02 | No |
+| `20130404_102715.jpg` | `John\My Documents\mataro store\` (John) | SAMSUNG GT-I8190 | 2013-04-04 10:27:14 | **41.532609 N, 2.437281 E, altitud 75 m** |
+| `20130329_140030.jpg` | Papelera de John (`RECYCLER\…-1003\Dc2\`, carpeta original `terrassa store`) | SAMSUNG GT-I8190 | 2013-03-29 14:00:29 | No |
+| `20130329_140033.jpg` | Ídem | SAMSUNG GT-I8190 | 2013-03-29 14:00:32 | No |
+| `20130329_140035.jpg` | Ídem | SAMSUNG GT-I8190 | 2013-03-29 14:00:34 | No |
+| `emcdda_building[1].jpg` | Caché de Internet Explorer de John | NIKON D300 | 2010-11-10 | No |
+| `Scan_Pic0005[1].jpg` | Caché de Internet Explorer de Jessy | HP oj_g510g-m (escáner) | 2012-05-01 | No |
+
+**No tienen EXIF**: las 12 fotografías de `John\My Documents\My Pictures\` (`coca.jpg`, `fabricando coca*.jpg`, `mercancia*.jpg`, `pastillas.jpg`, `kasius*.jpg`, `proceso final.jpg`, `Maria en negocio Jorge.jpg`), `store plane.jpg` (plano de un local) y las 19 fotografías recuperadas tras su borrado definitivo (ver 4.1 y anexo H28-H35). Que no tengan EXIF es coherente con imágenes **descargadas de Internet o editadas**, que suelen perder los metadatos de la cámara. No se puede saber quién las tomó ni cuándo.
+
+La diferencia se comprueba a nivel de byte, sin depender de la interpretación de ninguna herramienta: una foto con EXIF empieza por `FF D8 FF E1` seguido del texto `Exif` (segmento APP1, que contiene los metadatos), mientras que una sin EXIF empieza por `FF D8 FF E0` seguido de `JFIF` (cabecera básica de JPEG, sin metadatos de cámara).
+
+**¿Qué información permiten obtener?**
+1. **El dispositivo**: las 6 fotos de la cuenta John relacionadas con los locales ("mataro store" y "terrassa store") se tomaron con un mismo **teléfono Samsung GT-I8190 (Galaxy S III mini)**, con firmware `I8190XXAMB2`. Es un dispositivo que conviene localizar e intervenir, porque puede contener más fotos, mensajes y ubicaciones.
+2. **Cuándo**: las fotos de "terrassa store" se tomaron el 29/03/2013 hacia las 14:00, y las de "mataro store" el 04/04/2013 hacia las 10:27. Es la hora del reloj del móvil; el EXIF no guarda la zona horaria. Autopsy la interpreta como hora de Madrid (CEST, UTC+2) y la muestra como 08:27 UTC; esa conversión es una **suposición**, porque no consta cómo estaba configurado el móvil.
+3. **Dónde**: `20130404_102715.jpg` tiene coordenadas GPS que sitúan la toma en **Mataró (Barcelona), en la calle del General Llauder**, junto a Camí Ral y la Avinguda del Maresme. Es coherente con el nombre de la carpeta ("mataro store"), con la fachada con persianas que muestra la foto y con el plano de un local (`store plane.jpg`) guardado en la misma carpeta.
+4. **Cuidado con la caché de Internet**: el EXIF de `emcdda_building[1].jpg` (descargada de `www.emcdda.europa.eu`, el Observatorio Europeo de las Drogas) y de `Scan_Pic0005[1].jpg` (foto de un edificio descargada de un blog de `blogspot.com`) describe la cámara de **quien publicó la imagen**, no un dispositivo de los usuarios del equipo. Solo prueba que esas cuentas visitaron esas páginas.
+
+**Conclusión**: los metadatos vinculan la cuenta **John** con un teléfono Samsung GT-I8190 que tomó fotos de dos locales, al menos uno en Mataró, el 29/03 y el 04/04/2013. Que esa cuenta las guardara no prueba quién hizo las fotos: para eso habría que intervenir el teléfono.
+
+**Capturas**:
+- [`p4-3-1-exif-metadata.png`](capturas/p4-hallazgos/p4-3-1-exif-metadata.png): vista *EXIF Metadata* de Autopsy con las 8 fotos, su fecha, modelo y fabricante.
+- [`p4-3-2-contenido-foto-mataro.png`](capturas/p4-hallazgos/p4-3-2-contenido-foto-mataro.png): contenido de una foto de `mataro store` (fachada y persianas de un local).
+- [`p4-3-3-exif-gps-mataro.png`](capturas/p4-hallazgos/p4-3-3-exif-gps-mataro.png): metadatos completos de `20130404_102715.jpg`: fecha, Samsung GT-I8190, latitud, longitud y altitud.
+- [`p4-3-4-geolocalizacion-general.png`](capturas/p4-hallazgos/p4-3-4-geolocalizacion-general.png): módulo *Geolocation*: una única foto con coordenadas, situada en el noreste de España.
+- [`p4-3-5-geolocalizacion-mataro-calle.png`](capturas/p4-hallazgos/p4-3-5-geolocalizacion-mataro-calle.png): el mismo punto a nivel de calle (c. del General Llauder, Mataró), con los datos EXIF.
+- [`p4-3-6-foto-sin-exif.png`](capturas/p4-hallazgos/p4-3-6-foto-sin-exif.png): `Maria en negocio Jorge.jpg`: la pestaña *Analysis Results* aparece desactivada porque no hay metadatos.
+- [`p4-3-7-hex-sin-exif-jfif.png`](capturas/p4-hallazgos/p4-3-7-hex-sin-exif-jfif.png): vista *Hex* de esa misma foto: cabecera `FF D8 FF E0` + `JFIF`, sin EXIF.
+- [`p4-3-8-hex-con-exif.png`](capturas/p4-hallazgos/p4-3-8-hex-con-exif.png): vista *Hex* de `20130404_102715.jpg`: cabecera `FF D8 FF E1` + `Exif`; en los bytes en bruto se lee la fecha, `SAMSUNG`, `GT-I8190` y el firmware.
+- [`p4-1-borradas-antes-del-apagado.png`](capturas/p4-hallazgos/p4-1-borradas-antes-del-apagado.png): las 20 fotos borradas definitivamente (`$OrphanFiles`, estado *Unallocated*), creadas y borradas el 2013-06-19 a las 02:11:24 UTC. Ninguna de ellas tiene EXIF (comprobado con `exif_min.py` sobre las 19 recuperadas). Es la misma captura que sirve para el 4.1.
+
 ### 4.4 Hojas de cálculo
 
 ### 4.5 Ficheros comprimidos
