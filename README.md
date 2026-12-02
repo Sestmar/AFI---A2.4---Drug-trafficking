@@ -12,7 +12,7 @@ Análisis forense de la imagen de un ordenador decomisado en una investigación 
 |------------|---------|----------------|
 | Sergio Estudillo | [sergio/](sergio/) | P1 (entorno) · P4.5 (comprimidos) · P4.6 (ficheros con contraseña) · P5 (otra conducta delictiva) |
 | Eduardo Moreno Rodríguez | [edu/](edu/) | P1 (entorno) · P4.3 (metadatos de las fotografías) · P4.4 (hojas de cálculo) · anexo de hallazgos |
-| Jesús | [jesus/](jesus/) | P1 (entorno) · P2 (sistema) · P3 (usuarios) · 3.3 (contradicción de fechas) · P4.7 (navegación) |
+| Jesús Pedreño | [jesus/](jesus/) | P1 (entorno) · P2 (sistema) · P3 (usuarios) · 3.3 (contradicción de fechas) · P4.7 (navegación) |
 | Mohammed Ghayat Zayoun | [moha/](moha/) | P1 (entorno) · P4.1 (ficheros eliminados) · P4.2 (documentos y fotografías) |
 
 Cada integrante sube sus capturas y notas de trabajo a su carpeta. Lo definitivo se pasa después a los entregables comunes.

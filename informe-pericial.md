@@ -1,7 +1,7 @@
 # Informe pericial informático
 
 **Asunto**: análisis del disco duro de un ordenador decomisado en una investigación por un presunto delito de tráfico de sustancias estupefacientes.
-**Peritos**: Sergio Estudillo, Eduardo Moreno Rodríguez, Jesús _(apellido)_ y Mohammed Ghayat Zayoun.
+**Peritos**: Sergio Estudillo, Eduardo Moreno Rodríguez, Jesús Pedreño y Mohammed Ghayat Zayoun.
 **Solicitante**: Juzgado instructor del procedimiento _(en el supuesto de la actividad)_.
 **Fecha**: 2 de diciembre de 2026.
 
@@ -35,7 +35,11 @@ Las figuras (capturas de pantalla) que prueban cada hallazgo están en el [anexo
 
 En la entrada y registro de un domicilio compartido por varias personas se decomisó un ordenador que podría estar relacionado con un presunto delito de tráfico de sustancias estupefacientes. Una brigada especializada clonó el disco y envió la imagen forense al laboratorio. Hay autorización judicial para analizar cualquier contenido local del disco.
 
-### 5.2 Objetivos
+### 5.2 Destinatario
+
+El informe va dirigido al **juzgado instructor**: un lector con formación jurídica pero **sin conocimientos técnicos**. Por eso el cuerpo usa un lenguaje claro y explica cada término técnico la primera vez que aparece (y en el glosario del anexo 3). El detalle técnico, para quien quiera reproducir el análisis o para un perito de la otra parte, está en las respuestas de la parte 1 y en el anexo de hallazgos.
+
+### 5.3 Objetivos
 
 Determinar si el ordenador contiene información relacionada con el tráfico de drogas, a qué cuentas de usuario del equipo se puede vincular y qué límites tienen estas conclusiones. Por indicación del procedimiento, si aparece otro posible delito se documenta sin profundizar y se comunica al juzgado.
 
@@ -124,7 +128,7 @@ _(Firmas de los peritos)_
 
 ## 10. Anexo 1. Sobre los peritos
 
-Sergio Estudillo, Eduardo Moreno Rodríguez, Jesús _(apellido)_ y Mohammed Ghayat Zayoun, alumnos del módulo de Análisis Forense Informático del IES Rafael Alberti (Cádiz). El reparto del trabajo está en el [README](README.md).
+Sergio Estudillo, Eduardo Moreno Rodríguez, Jesús Pedreño y Mohammed Ghayat Zayoun, alumnos del módulo de Análisis Forense Informático del IES Rafael Alberti (Cádiz). El reparto del trabajo está en el [README](README.md).
 
 ## 11. Anexo 2. Sumas de verificación
 
