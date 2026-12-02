@@ -446,7 +446,9 @@ Autopsy recupera 366 búsquedas, aunque la mayoría son las sugerencias de autoc
 
 - [`p4-7-1-lnk-recientes-jesus.png`](capturas/p4-hallazgos/p4-7-1-lnk-recientes-jesus.png): Recent Documents de Autopsy (accesos directos LNK). Sirve de referencia horaria para el ajuste de 2 horas.
 - [`p4-7-2-mapa-gps-mataro-jesus.png`](capturas/p4-hallazgos/p4-7-2-mapa-gps-mataro-jesus.png): las coordenadas de la foto `20130404_102715.jpg` situadas en Mataró.
-- Pendientes de captura en Autopsy (Web History ordenado por Username, Web Search ordenado por Date Accessed y Web Bookmarks): `p4-7-3-historial-john-jesus.png`, `p4-7-4-busquedas-drogas-john-jesus.png`, `p4-7-5-favoritos-john-jesus.png`.
+- [`p4-7-3-historial-john-jesus.png`](capturas/p4-hallazgos/p4-7-3-historial-john-jesus.png): Web History ordenado por cuenta, con entradas de John (Google Maps, foromotor, EMCDDA, GOV.UK, bluelight, Código Penal). Horas tal como las muestra Autopsy, sin el ajuste de 2 horas.
+- [`p4-7-4-busquedas-drogas-john-jesus.png`](capturas/p4-hallazgos/p4-7-4-busquedas-drogas-john-jesus.png): Web Search ordenado por fecha, con las búsquedas "building drugs at home", "building coca", "building cocaine" y "how to building cocaine" y el autocompletar letra a letra.
+- [`p4-7-5-favoritos-john-jesus.png`](capturas/p4-hallazgos/p4-7-5-favoritos-john-jesus.png): Web Bookmarks, con los tres favoritos sobre drogas (EMCDDA, CADCA y GOV.UK) entre los predeterminados de Windows.
 
 ## 5. Hallazgos de otra posible conducta delictiva
 
