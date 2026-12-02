@@ -51,35 +51,113 @@ El análisis se ha realizado íntegramente con **Autopsy 4.23.1**, trabajando so
 - Zona horaria de la fuente de datos: **Europe/Madrid**. Las marcas de tiempo de NTFS se almacenan en UTC; en el trabajo del grupo se expresan en **UTC**.
 - Módulos de ingesta ejecutados: Recent Activity, File Type Identification, Extension Mismatch Detector, Embedded File Extractor, Picture Analyzer, Encryption Detection, Interesting Files Identifier, Keyword Search, Hash Lookup y Data Source Integrity.
 
+<<<<<<< Updated upstream
+=======
+**Capturas**:
+- [`p1-1-anfitrion-sergio.png`](capturas/p1-entorno/p1-1-anfitrion-sergio.png): características del equipo anfitrión (`winver` + Información del sistema) _(pendiente)_.
+- [`p1-2-autopsy-version-sergio.png`](capturas/p1-entorno/p1-2-autopsy-version-sergio.png): versión de Autopsy (`Help → About`) _(pendiente)_.
+- [`p1-3-md5-sergio.png`](capturas/p1-entorno/p1-3-md5-sergio.png): verificación MD5 de los segmentos con `md5sum` _(pendiente)_.
+- [`p1-4-autopsy-modulos-sergio.png`](capturas/p1-entorno/p1-4-autopsy-modulos-sergio.png): módulos de ingesta seleccionados _(pendiente)_.
+
+### Entorno de Jesús
+
+**Equipo anfitrión**: Windows 11 Pro 10.0.26300 (64 bits), Intel Core i5-1235U (12.ª generación, 1,30 GHz), 16 GB de RAM.
+
+**Máquina forense**: máquina virtual dedicada en VMware Workstation Pro 26H1 (versión 26.0.0.25388281) con Windows 11 Pro de 64 bits (compilación 26300.9457). El contenedor recibido se descomprimió en el anfitrión y los cuatro segmentos se copiaron a la carpeta de trabajo de la VM, `C:\Users\tago\Desktop\casos\evidencias\`. El caso de Autopsy y las colmenas extraídas están en carpetas separadas (`casos\A2.4-Drug-Trafficking\` y `casos\registro\`), de modo que la imagen no se mezcla con los resultados.
+
+**Verificación de la evidencia**: antes de empezar se calculó el MD5 del contenedor y de los cuatro segmentos con `Get-FileHash -Algorithm MD5` (PowerShell). Los cinco valores coinciden con los de `Hashes-Adquisicion-Proyecto2.pdf`. El contenedor recibido se llama `Evidencias_Drug_Trafficking.zip` y en el documento de hashes figura como `Evidencias-Proyecto_2.zip`, pero su MD5 es idéntico (`8c74e07d868acf37b53fb75cefaf20e5`). Todo el análisis se hace sobre la copia; Autopsy abre la imagen en solo lectura y los ficheros que se han tenido que abrir con otro programa se exportaron antes a una carpeta aparte.
+
+| Herramienta | Versión | Uso |
+|-------------|---------|-----|
+| VMware Workstation Pro | 26H1 (26.0.0.25388281) | Máquina virtual forense |
+| Autopsy | 4.23.1 | Caso `A2.4-Drug-Trafficking` (número `A2.4-DT-2026-001`): integridad, sistema de ficheros, papelera, EXIF, extensiones falsas, cifrado, actividad web, cuentas y USB. Extracción de las colmenas del registro |
+| MiTeC Windows Registry Recovery x64 | 3.1.3.0 | Colmenas `SOFTWARE`, `SYSTEM` y `SAM`: datos del sistema, zona horaria y cuentas |
+| PowerShell (`Get-FileHash`) | | MD5 del contenedor y de los segmentos |
+| Microsoft Edge | | Lectura de copias exportadas de PDF y comprobación de coordenadas GPS en un mapa |
+
+**Configuración de Autopsy**:
+- Zona horaria de la fuente de datos: Europe/Madrid. Las horas se muestran y se anotan en UTC. NTFS y el registro guardan las marcas en UTC, así que no dependen de esta opción. La excepción es el historial de Internet Explorer, que Autopsy desplaza 2 horas (ver 4.7).
+- Fuente de datos: Disk Image, `AFI_W.E01`, tamaño de sector detectado automáticamente.
+- Módulos de ingesta activados: Recent Activity, Hash Lookup, File Type Identification, Extension Mismatch Detector, Embedded File Extractor, Picture Analyzer, Keyword Search, Email Parser, Encryption Detection, Interesting Files Identifier, PhotoRec Carver, Data Source Integrity y GPX Parser. Se desactivaron los que no aplican a un equipo con Windows XP: Central Repository, Virtual Machine Extractor, los analizadores de Android e iOS, DJI Drone Analyzer, YARA Analyzer, Plaso y Cyber Triage.
+- Resultado del ingest: completado, 25.391 ficheros y 5.975 artefactos.
+
+**Capturas**:
+- [`p1-7-md5-evidencia-jesus.png`](capturas/p1-entorno/p1-7-md5-evidencia-jesus.png): MD5 del contenedor y de los cuatro segmentos; coinciden con los de adquisición.
+- [`p1-8-autopsy-modulos-jesus.png`](capturas/p1-entorno/p1-8-autopsy-modulos-jesus.png) y [`p1-9-autopsy-modulos-2-jesus.png`](capturas/p1-entorno/p1-9-autopsy-modulos-2-jesus.png): módulos de ingesta seleccionados.
+- [`p1-10-ingest-completado-jesus.png`](capturas/p1-entorno/p1-10-ingest-completado-jesus.png): resumen de la fuente de datos con el ingest completado.
+- [`p1-11-wrr-version-jesus.png`](capturas/p1-entorno/p1-11-wrr-version-jesus.png): versión de Windows Registry Recovery x64 (3.1.3.0).
+
+>>>>>>> Stashed changes
 ## 2. Sistema operativo
+
+Herramientas: Autopsy 4.23.1 (resumen de la fuente de datos y artefacto Operating System Information) y MiTeC Windows Registry Recovery x64 sobre las colmenas `SOFTWARE` y `SYSTEM` extraídas de `C:\WINDOWS\system32\config\` con Autopsy. Los datos del registro se han contrastado con las dos herramientas y coinciden. Horas en UTC.
 
 | Dato | Valor | Fuente (artefacto o clave de registro) | Herramienta |
 |------|-------|-----------------------------------------|-------------|
-| 2.1 Tamaño de la partición | | | |
-| 2.2 Sistema operativo y versión | | `SOFTWARE\Microsoft\Windows NT\CurrentVersion` | |
-| 2.3 Usuario y organización registrados | | `...\CurrentVersion` → `RegisteredOwner` / `RegisteredOrganization` | |
-| 2.4 Product ID | | `...\CurrentVersion` → `ProductId` | |
-| 2.5 Service Pack | | `...\CurrentVersion` → `CSDVersion` | |
-| 2.6 Fecha y hora de instalación | | `...\CurrentVersion` → `InstallDate` | |
-| 2.7 Último apagado | | `SYSTEM\ControlSet00X\Control\Windows` → `ShutdownTime` | |
+| 2.1 Tamaño de la partición | 2.623.832.064 bytes (2,62 GB), sector de 512 bytes; 1.967.673.297 bytes sin asignar | Metadatos del contenedor E01 | Autopsy (View Summary Information > Container) |
+| 2.2 Sistema operativo y versión | Microsoft Windows XP, 32 bits (x86), versión 5.1.2600 (Multiprocessor Free), Build Lab 2600.xpsp.080413-2111 | `SOFTWARE\Microsoft\Windows NT\CurrentVersion` | Autopsy y WRR |
+| 2.3 Usuario y organización registrados | Usuario: John. Organización: home | `...\CurrentVersion` → `RegisteredOwner` / `RegisteredOrganization` | Autopsy y WRR |
+| 2.4 Product ID | 76487-341-1072684-22504 | `...\CurrentVersion` → `ProductId` | Autopsy y WRR |
+| 2.5 Service Pack | Service Pack 3 | `...\CurrentVersion` → `CSDVersion` | Autopsy y WRR |
+| 2.6 Fecha y hora de instalación | 18/04/2013 15:17:02 UTC | `...\CurrentVersion` → `InstallDate` | WRR |
+| 2.7 Último apagado | 19/06/2013 02:11:46 UTC (fecha del reloj del equipo, ver 3.3) | `SYSTEM\ControlSet001\Control\Windows` → `ShutdownTime` | WRR |
+
+Otros datos del sistema:
+
+- Nombre del equipo: JOHNPC. Directorio del sistema: `C:\WINDOWS`.
+- Zona horaria configurada: Pacific Standard Time (`SYSTEM\ControlSet001\Control\TimeZoneInformation`): `Bias` 480 minutos (UTC-8), `ActiveTimeBias` 420 minutos (UTC-7, horario de verano activo en el último apagado). Es la zona que Windows XP trae por defecto, así que no se cambió al instalar, aunque el resto de indicios sitúan el uso del equipo en España. Consecuencia: el registro y NTFS guardan las horas en UTC y se pueden usar tal cual, pero cualquier hora local que haya generado el propio equipo está en hora del Pacífico.
+- La imagen corresponde a una sola partición: en los datos de adquisición figura `Device Label: /dev/sda1` y la imagen no tiene tabla de particiones. Disco de origen según la adquisición: `1 2624MB DISC ATA ST3250310AS`. Adquirida el 25/04/2013 03:13:51 desde un equipo Linux, examinador `cfouz`, caso `uoc`. La zona horaria de esa fecha no consta.
+- El hash MD5 interno del contenido adquirido es `700fb0d4368319f2d08f08620240a704`.
+- El "usuario registrado" es el nombre que se escribió al instalar Windows. Identifica la instalación, no a una persona.
 
 **Capturas y explicación**:
 
+- [`p2-1-tamano-particion-jesus.png`](capturas/p2-sistema/p2-1-tamano-particion-jesus.png): pestaña Container de Autopsy con el tamaño exacto de la partición, el sector, el espacio sin asignar y el MD5 interno.
+- [`p2-2-datos-adquisicion-jesus.png`](capturas/p2-sistema/p2-2-datos-adquisicion-jesus.png): datos de adquisición guardados en el E01 (partición `/dev/sda1`, modelo de disco, examinador y fecha).
+- [`p2-3-autopsy-os-info-jesus.png`](capturas/p2-sistema/p2-3-autopsy-os-info-jesus.png): Operating System Information de Autopsy: Windows XP Service Pack 3, x86, JOHNPC, Product ID, propietario y organización.
+- [`p2-4-wrr-software-jesus.png`](capturas/p2-sistema/p2-4-wrr-software-jesus.png): WRR sobre `SOFTWARE`: confirma los datos anteriores y da la versión, el Build Lab y la fecha de instalación.
+- [`p2-5-wrr-system-jesus.png`](capturas/p2-sistema/p2-5-wrr-system-jesus.png): WRR sobre `SYSTEM`: último apagado, último arranque y nombre del equipo.
+- [`p2-6-zona-horaria-jesus.png`](capturas/p2-sistema/p2-6-zona-horaria-jesus.png): valores de `TimeZoneInformation` (Pacific Standard Time).
+- [`p2-7-colmenas-config-jesus.png`](capturas/p2-sistema/p2-7-colmenas-config-jesus.png): las colmenas de `config` tienen fecha de modificación 19/06/2013 02:11:46 UTC, la misma que `ShutdownTime`. Windows escribe el registro al apagarse, así que las dos fuentes coinciden.
+
 ## 3. Usuarios del sistema
 
-Cuentas que no son predeterminadas (fuente: `SAM\Domains\Account\Users`):
+Herramientas: WRR sobre la colmena `SAM` (vista SAM > Groups and Users) y Autopsy (OS Accounts) para el SID completo. Horas en UTC.
 
-| Usuario | RID | Último inicio de sesión | Último cambio de contraseña | Nº de inicios de sesión |
-|---------|-----|-------------------------|-----------------------------|-------------------------|
-| | | | | |
+SID de la máquina: `S-1-5-21-1343024091-152049171-725345543`. Se descartan las cuentas predeterminadas de Windows XP: Administrator (RID 500), Guest (501), HelpAssistant y SUPPORT_388945a0. Las cuentas creadas por un usuario empiezan en el RID 1000.
+
+| Usuario | RID | Último inicio de sesión | Último cambio de contraseña |
+|---------|-----|-------------------------|-----------------------------|
+| John | 1003 | 28/03/2013 03:10:49 | 18/04/2013 15:18:44 |
+| Ian | 1004 | 25/04/2013 02:06:52 | 18/04/2013 15:18:44 |
+| Jessy | 1005 | 23/04/2013 02:18:56 | 18/04/2013 15:18:44 |
+
+- Las tres contraseñas se establecieron en el mismo segundo, 1 minuto y 42 segundos después de la instalación. Las tres cuentas se crearon durante la instalación de Windows XP.
+- El campo "Account expiration" vale 30/12/1899 en las tres: es el valor vacío del campo, es decir, las cuentas no caducan.
 
 ### 3.3 Contradicciones con las fechas del apartado 2
 
 - **Dato observado**:
-- **Posible explicación (hipótesis)**:
+  1. El último inicio de sesión de John (28/03/2013 03:10:49) es anterior a la instalación del sistema (18/04/2013 15:17:02) y al último cambio de su propia contraseña (18/04/2013 15:18:44). La cuenta inicia sesión casi un mes antes de existir.
+  2. El último arranque registrado en `SYSTEM` es del 28/03/2013 03:10:50, un segundo después de ese inicio de sesión y también anterior a la instalación.
+  3. El último apagado (19/06/2013) es casi dos meses posterior a la fecha de adquisición de la imagen (25/04/2013 03:13:51), que no la pone el equipo investigado sino el equipo que hizo la clonación. Un equipo no puede apagarse después de haber sido clonado y entregado al laboratorio.
+  4. En la papelera de Ian, `Dc1.xls` (`Emule Known.met.xls`) aparece eliminado el 28/03/2013 03:09:54, pero se creó en el disco el 23/04/2013 02:12:47. Se borró antes de existir.
+- **Posible explicación (hipótesis)**: el reloj del sistema se cambió varias veces. Se atrasó 28 días el 25/04/2013 hacia las 02:08 UTC, de modo que las marcas del "28/03/2013" entre las 02:08 y las 05:00 corresponden en realidad al 25/04/2013. Después se adelantó al menos hasta el 19/06/2013, que es la fecha con la que se apagó. Toda la actividad con fecha posterior al 25/04/2013 (navegación del 25/04 por la noche y del 30/04, borrados del 01/05, apagado del 19/06) tuvo que ocurrir antes de la clonación, con el reloj adelantado.
 - **Datos en los que se apoya**:
+  - Fecha de adquisición del E01 (25/04/2013 03:13:51), ajena al equipo investigado.
+  - UserAssist de la cuenta Ian: ejecución del panel Fecha y hora (`timedate.cpl`) el 25/04/2013 02:08:01; UserAssist de John: `timedate.cpl` a las 03:10:52 (hora ya atrasada), con 5 ejecuciones en total. Y `C:\WINDOWS\setupapi.log`, que es secuencial, salta de `[2013/04/24 19:06:53]` a `[2013/03/27 19:08:22]` (hora del Pacífico). Datos obtenidos por Edu con RegRipper, ver [edu/notas.md](edu/notas.md).
+  - Último inicio de sesión real de Ian el 25/04/2013 02:06:52, justo antes del cambio de hora.
+  - Fechas imposibles en NTFS: carpeta `RECYCLER\...-1003` y su `INFO2` modificados el 01/05/2013; colmenas del registro modificadas el 19/06/2013.
+- **Límites**: el cambio de hora se puede vincular a las cuentas desde las que se abrió el panel, no a una persona. La zona horaria de la fecha de adquisición no consta: si fuera hora española (UTC+2), la adquisición sería a las 01:13:51 UTC, anterior al último inicio de sesión de Ian, lo que indicaría que tampoco esa fecha es del todo fiable. La conclusión de fondo no cambia: el reloj del equipo no es fiable a partir del 25/04/2013 y las fechas de ese periodo se interpretan como orden de los hechos, no como fecha real.
+- **Relación con otras acciones de ocultación**: el cambio de hora no es la única acción que dificulta el análisis. En el equipo también se observan ficheros con la extensión cambiada (dos PDF como `.link` y un documento de Word como `.ico`, cuenta John), borrados a la papelera en las tres cuentas, el borrado de 20 fotografías segundos antes del último apagado (cuenta John, la única activa en ese momento) y ficheros protegidos con contraseña o cifrados (`Contactes.xls` en John y `pedofilia.zip` en Ian). Son datos observados. Que su finalidad fuera ocultar pruebas es una hipótesis coherente con ellos, pero no se puede demostrar la intención ni atribuir las acciones a una persona concreta. En cualquier caso, ninguna impidió el análisis: la papelera conserva los ficheros y sus rutas originales, la MFT permitió recuperar las fotografías y los accesos directos y el historial guardan rastro de la actividad.
 
 **Capturas y explicación**:
+
+- [`p3-1-sam-sid-maquina-jesus.png`](capturas/p3-usuarios/p3-1-sam-sid-maquina-jesus.png): SID de la máquina en la colmena SAM.
+- [`p3-2-sam-john-jesus.png`](capturas/p3-usuarios/p3-2-sam-john-jesus.png), [`p3-3-sam-ian-jesus.png`](capturas/p3-usuarios/p3-3-sam-ian-jesus.png) y [`p3-4-sam-jessy-jesus.png`](capturas/p3-usuarios/p3-4-sam-jessy-jesus.png): lista de cuentas y, para cada una, último inicio de sesión y último cambio de contraseña.
+- [`p3-5-autopsy-os-accounts-jesus.png`](capturas/p3-usuarios/p3-5-autopsy-os-accounts-jesus.png): SID completo de cada cuenta (RID 1003 john, 1004 ian, 1005 jessy).
+- [`p3-6-papelera-ian-fechas-jesus.png`](capturas/p3-usuarios/p3-6-papelera-ian-fechas-jesus.png): `Dc1.xls` en la papelera de Ian, con fecha de creación (23/04/2013) posterior a la de eliminación (28/03/2013).
+- [`p2-5-wrr-system-jesus.png`](capturas/p2-sistema/p2-5-wrr-system-jesus.png) y [`p2-2-datos-adquisicion-jesus.png`](capturas/p2-sistema/p2-2-datos-adquisicion-jesus.png): último arranque y apagado frente a la fecha de adquisición.
 
 ## 4. Hallazgos
 
@@ -219,10 +297,81 @@ Autopsy clasifica **18 ficheros** como comprimidos. Se distinguen dos grupos:
 
 ### 4.7 Actividad de navegación por Internet
 
-- Historial:
-- Favoritos:
-- Búsquedas:
-- Otros rastros (cookies, descargas, caché):
+Herramientas: Autopsy 4.23.1 (Recent Activity: Web History, Web Search, Web Bookmarks y Recent Documents), con las tablas exportadas a CSV y filtradas por cuenta mediante la columna Username del historial. El navegador es Internet Explorer 6 (ficheros `index.dat` de cada perfil). TypedURLs y cookies, de Edu con RegRipper ([edu/notas.md](edu/notas.md)).
+
+**Ajuste de horas.** Para un mismo acceso, Autopsy muestra en el historial una hora 2 horas anterior a la del acceso directo LNK y a la de NTFS. Por ejemplo, la apertura de `URL download.txt` figura a las 22:50:34 del 22/04 en el historial y a las 00:50:34 del 23/04 en su LNK, y lo mismo ocurre con `terrassa store` (22:58:10 frente a 00:58:10) y con la configuración de eMule (00:10-00:14 frente a 02:09-02:14). Con la hora corregida, las búsquedas de Jessy empiezan a las 02:19, justo después de que la cuenta Jessy borrara el acceso directo de eMule (02:18:33 según INFO2), y la actividad de Ian con eMule cuadra con la conexión del USB. Por eso las horas de este apartado son las del historial más 2 horas, en UTC. La causa más probable es que Autopsy interpreta esas marcas con la zona de la fuente de datos (Europe/Madrid, UTC+2 en abril). Las fechas posteriores al 25/04/2013 dependen del reloj manipulado (ver 3.3) y solo indican el orden de los hechos.
+
+**Historial**
+
+Cuenta John:
+
+| Hora (UTC) | Actividad |
+|---|---|
+| 23/04/2013 00:50-00:58 | Abre desde el disco `Desktop\drv PC\URL download.txt`, `My Documents\terrassa store\20130329_140035.jpg` y `store plane.gif`, recién copiados |
+| 23/04/2013 01:58-02:00 | Google Maps: "Terrassa - Rambla", "Parc Vallparadís, Terrassa", "Carrer Gran de Sant Andreu, 505, 08030 Barcelona" y "MATARO PARC, Mataró" |
+| 23/04/2013 02:01 | Visita y guarda en favoritos tres páginas sobre la regulación y el control de drogas (GOV.UK, CADCA y EMCDDA) |
+| 23/04/2013 02:02-02:04 | Busca en Google "building drugs at home" y en YouTube "building drugs at home", "building coca", "building cocaine" y "how to building cocaine". Reproduce un vídeo (`youtube.com/watch?v=sHzdsFiBbFc`) |
+| 23/04/2013 02:04-02:07 | Busca "john pastis" en Google, abre el perfil de Facebook `john.pastis.1` y busca "john pastis", "drugs" y "jpastis" en el foro `foromotor.foroactivo.com`. Busca "john pastis" y "j pastis" en eBay |
+| 24/04/2013 01:59 | Busca "cocaine price" y "price cocaine spain catalonia". Visita `narcoticnews.com` (precios de la cocaína en EE. UU.) y un hilo de `bluelight.ru` titulado "cocaine in spain" |
+| 25/04/2013 23:00 (reloj alterado) | Busca "mataro park horarios" y "terrassa vallparadis". Visita `noticias.juridicas.com` (derecho penal) y busca "pena delito trafico de droga" y "codigo penal español" |
+| 30/04/2013 23:01 (reloj alterado) | Google Maps: "MATARO PARC", "Passeig del Vint-i-Dos de Juliol 555, Terrassa", "renfe, Terrassa" y "renfe, mataro". Visita `renfe.com` |
+| 01/05/2013 20:03 (reloj alterado) | Visita `fotomotor.es` y la categoría Minimotos y Pocket Bikes de eBay |
+
+Cuenta Ian:
+
+| Hora (UTC) | Actividad |
+|---|---|
+| 23/04/2013 02:10-02:14 | Abre desde el explorador `preferences.ini` de eMule y `Emule Known.met.xls`, tanto en `C:\Program Files\eMule\config\` como en `F:\UOC\agaur\` (memoria USB) |
+| 23/04/2013 02:15-02:16 | Búsquedas en Google con términos explícitos relacionados con material de abuso sexual infantil. No se reproducen (ver pregunta 5) |
+| 24/04/2013 01:58 | Busca foros sobre el mismo tema y visita un hilo de un foro con un título relacionado (ver pregunta 5) |
+
+Cuenta Jessy:
+
+| Hora (UTC) | Actividad |
+|---|---|
+| 23/04/2013 02:19-02:24 | Busca en Bing "perritos", "perritos terrassa" y protectoras de animales en Terrassa y Montcada i Reixac. Visita `telecinco.es` (Sálvame) y una sección de prensa del corazón. Sin relación aparente con los hechos investigados |
+
+**Favoritos**
+
+Además de los enlaces que Windows crea por defecto (MSN, Hotmail, Windows Media, Radio Station Guide, Customize Links, Windows Marketplace), en la cuenta John hay tres favoritos añadidos el 23/04/2013 entre las 02:01:09 y las 02:01:50 UTC:
+
+- *Controlled drugs licences, fees and returns - Detailed guidance - GOV.UK* (`https://www.gov.uk/controlled-drugs-licences-fees-and-returns`)
+- *CADCA: Building drug-free communities* (`http://www.cadca.org/`)
+- *EMCDDA: Building a national drugs observatory, a joint handbook* (`http://www.emcdda.europa.eu/publications/joint/ndo-handbook`)
+
+Son páginas públicas e institucionales sobre el control de drogas. Por sí solas no indican una conducta ilícita, pero muestran interés por el tema en la misma sesión que las búsquedas sobre fabricar cocaína.
+
+**Búsquedas**
+
+Autopsy recupera 366 búsquedas, aunque la mayoría son las sugerencias de autocompletar que Google guarda mientras se teclea letra a letra ("t", "te", "ter"...). Las búsquedas completas relevantes son las que aparecen en las tablas del historial. Resumen por temas:
+
+- Fabricación de drogas (John): "building drugs at home", "building coca", "building cocaine", "how to building cocaine".
+- Precio de la cocaína (John): "cocaine price", "price cocaine spain catalonia".
+- Consecuencias penales (John): "pena delito trafico de droga", "codigo penal español".
+- Lugares (John): Terrassa (Rambla, Parc Vallparadís, Passeig del Vint-i-Dos de Juliol), Mataró (Mataró Parc y sus horarios), la estación de Renfe de cada ciudad y una dirección de Barcelona (Carrer Gran de Sant Andreu, 505).
+- Identidad en línea (John): "john pastis", "jpastis" y "j pastis".
+- Material de abuso sexual infantil (Ian): ver pregunta 5.
+- Ocio (Jessy): animales y programas de televisión.
+
+**Otros rastros (cookies, descargas, caché)**
+
+- TypedURLs de John (direcciones tecleadas a mano): `foromotor.es`, `hotmail.com`, `renfe.es`, `ebay.es`, `google.es` y la búsqueda "terrassa vallparadis".
+- Cookies de John: `narcoticnews`, `emcdda.europa`, `cadca`, `bluelight`, `mataro-parc`, `terrassa`, `renfe`, `ebay`, `facebook`, `noticias.juridicas`. Las de Ian y Jessy son de publicidad y portales.
+- Caché de Internet Explorer: `emcdda_building[1].jpg` en el perfil de John (imagen descargada de la web del EMCDDA, cámara Nikon D300, 2010) y `Scan_Pic0005[1].jpg` en el de Jessy (escaneada con una HP en 2012). Son imágenes descargadas al navegar, no fotografías del usuario.
+- Accesos directos recientes (LNK): confirman con hora NTFS las aperturas de `drv PC`, `URL download.txt`, `terrassa store`, sus fotos y `store plane.gif` (John), y de la configuración de eMule y `F:\UOC\agaur\Emule Known.met.xls` (Ian).
+
+**Relación con otros hallazgos**
+
+- Las búsquedas de lugares coinciden con los nombres de las carpetas `terrassa store` y `mataro store`, y con la foto con GPS tomada en Mataró (41.532609, 2.437281).
+- John busca "drugs" en `foromotor.foroactivo.com`. El documento `providers.ico` cita como contacto para MDA a "foro motor.net, contacto Ian34", y `contrasenyas.xls` guarda credenciales de "foro motor.net". Es una coincidencia que conviene investigar. El alias "Ian34" no permite afirmar ninguna relación con la cuenta Ian.
+- La búsqueda de penas y del Código Penal muestra interés por las consecuencias legales. No prueba por sí sola que el usuario supiera que cometía un delito.
+- Toda la actividad se atribuye a cuentas de usuario, no a personas: el equipo estaba en un domicilio compartido y las tres cuentas eran de administrador.
+
+**Capturas y explicación**:
+
+- [`p4-7-1-lnk-recientes-jesus.png`](capturas/p4-hallazgos/p4-7-1-lnk-recientes-jesus.png): Recent Documents de Autopsy (accesos directos LNK). Sirve de referencia horaria para el ajuste de 2 horas.
+- [`p4-7-2-mapa-gps-mataro-jesus.png`](capturas/p4-hallazgos/p4-7-2-mapa-gps-mataro-jesus.png): las coordenadas de la foto `20130404_102715.jpg` situadas en Mataró.
+- Pendientes de captura en Autopsy (Web History ordenado por Username, Web Search ordenado por Date Accessed y Web Bookmarks): `p4-7-3-historial-john-jesus.png`, `p4-7-4-busquedas-drogas-john-jesus.png`, `p4-7-5-favoritos-john-jesus.png`.
 
 ## 5. Hallazgos de otra posible conducta delictiva
 
