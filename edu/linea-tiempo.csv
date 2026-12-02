@@ -23,8 +23,8 @@
 2013-03-28 03:10:49;Registro (SAM);John;Last Login (16);Dentro de la ventana con el reloj atrasado (hora real 25/04/2013)
 2013-03-28 03:10:50;Registro SOFTWARE;-;LastWrite de Microsoft\Windows NT\CurrentVersion (anterior a la instalación);Incongruencia: reloj atrasado
 2013-03-28 03:10:52;Registro (REG);John;[Program Execution] UserAssist - UEME_RUNCPL:timedate.cpl (5);Dentro de la ventana con el reloj atrasado (hora real 25/04/2013)
-2013-03-28 04:07:40;NTFS $SI;John;Modificado (M): C:\Documents and Settings\John\Desktop\Contactes.xls;Dentro de la ventana con el reloj atrasado (hora real 25/04/2013)
-2013-03-28 04:54:58;NTFS $SI;John;Modificado (M): C:\Documents and Settings\John\Desktop\manufacturing amfetas.link;Dentro de la ventana con el reloj atrasado (hora real 25/04/2013)
+2013-03-28 04:07:40;NTFS $SI;John;Modificado (M): C:\Documents and Settings\John\Desktop\Contactes.xls;Fecha heredada del soporte de origen (la E sigue en la copia del 23/04/2013 00:58; segundos pares y .000, típico de FAT): no es una acción en la ventana del reloj atrasado
+2013-03-28 04:54:58;NTFS $SI;John;Modificado (M): C:\Documents and Settings\John\Desktop\manufacturing amfetas.link;Fecha heredada del soporte de origen (la E sigue en la copia del 23/04/2013 00:58; segundos pares y .000, típico de FAT): no es una acción en la ventana del reloj atrasado
 2013-03-29 14:00:29;EXIF (hora local de la cámara);John;Fotografía tomada con Samsung GT-I8190: RECYCLER Dc2\20130329_140030.jpg;Hora de la cámara, zona no registrada
 2013-04-04 10:26:59;EXIF (hora local de la cámara);John;Fotografía tomada con Samsung GT-I8190: mataro store\20130404_102700.jpg;Hora de la cámara, zona no registrada
 2013-04-04 10:27:14;EXIF (hora local de la cámara);John;Fotografía tomada con Samsung GT-I8190: mataro store\20130404_102715.jpg;"Hora de la cámara, zona no registrada; (GPS 41.532609, 2.437281 Mataró)"
