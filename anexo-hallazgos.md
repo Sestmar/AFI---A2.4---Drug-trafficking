@@ -82,9 +82,9 @@
 
 ![H01 · coca.pdf](capturas/anexo/H01.png)
 
-_Imágenes incrustadas en el PDF, extraídas por Autopsy (módulo Embedded File Extractor): micrografías electrónicas de cristales con el pie "Universidad Nacional de Colombia". Es un documento académico sobre la cocaína._
+_Texto extraído por Autopsy: artículo científico "Plantas de coca en Colombia. Discusión crítica sobre la taxonomía de las especies cultivadas del género Erythroxylum P. Browne" (Galindo Bonilla y Fernández-Alonso, Rev. Acad. Colomb. Cienc. 34(133): 455-465, 2010), de 10 páginas, con micrografías de cristales incrustadas. Es un documento público y académico, no ilícito en sí mismo; su relevancia está en el contexto (escritorio de John, junto al resto de hallazgos)._
 
-**Relevancia**: Documento sobre la cocaína guardado en el escritorio de la cuenta John.
+**Relevancia**: Artículo científico sobre la planta de coca, guardado en el escritorio de la cuenta John.
 
 ---
 
