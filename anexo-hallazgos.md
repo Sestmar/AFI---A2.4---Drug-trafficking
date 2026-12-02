@@ -206,7 +206,7 @@ Metadatos de Office que muestra Autopsy: autor y último autor `cfouz`, creado y
 
 No se puede mostrar: está cifrado. Al abrirlo, Excel pide la contraseña.
 
-![H05](sergio/capturas/p4-6-1-encryption-detected.png)
+![H05 · Contactes.xls](capturas/anexo/H05.png)
 
 _Autopsy, Analysis Results: `Contactes.xls` como Encryption Detected, "Password protection detected"._
 
