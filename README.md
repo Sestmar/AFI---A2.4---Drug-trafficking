@@ -29,7 +29,11 @@ Cada integrante sube sus capturas y notas de trabajo a su carpeta. Lo definitivo
 
 ## Convenciones
 
+<<<<<<< Updated upstream
 - Todas las horas se expresan en **UTC**, salvo que se indique otra zona. En cada dato hay que indicar la zona.
+=======
+- Todas las horas se expresan en **UTC**, salvo que se indique otra zona. En cada dato hay que indicar la zona. El equipo analizado estaba configurado en Pacific Standard Time (UTC-8; UTC-7 en verano).
+>>>>>>> Stashed changes
 - Las capturas se nombran así: `pX-Y-descripcion.png` (por ejemplo, `p2-1-tamano-particion.png`).
 - Las evidencias (E01, zip, exportaciones y el caso de Autopsy) **no se suben** al repositorio (ver `.gitignore`).
 - Los commits siguen el formato de *conventional commits* (`docs: ...`, `feat: ...`).
