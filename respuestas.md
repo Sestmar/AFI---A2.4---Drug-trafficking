@@ -85,6 +85,52 @@ Cuentas que no son predeterminadas (fuente: `SAM\Domains\Account\Users`):
 
 ### 4.1 Archivos eliminados y recuperación
 
+**Herramientas**: Autopsy 4.23.1 (árbol *Data Sources*, pestañas *Hex*, *Text → Strings*, *File Metadata*, *Application* y *Thumbnail*) y el navegador de la máquina forense para ver el PDF exportado. **Horas en UTC.**
+
+Windows XP no deja los borrados en una papelera "moderna": guarda lo que se envía a la papelera en `C:\RECYCLER\<SID>\`, renombrado como `Dc1`, `Dc2`…, y anota la ruta original en el fichero índice `INFO2`. Autopsy no lo convierte en artefacto, así que se revisó carpeta a carpeta.
+
+#### a) Papelera de la cuenta John (`RECYCLER\S-1-5-21-1343024091-152049171-725345543-1003`)
+
+**Dato observado.** `INFO2` (pestaña *Strings*) da las rutas originales de los dos elementos:
+
+| Elemento | Ruta original (según `INFO2`) | Enviado a la papelera (Change Time, UTC) | Contenido recuperado |
+|----------|-------------------------------|-------------------------------------------|----------------------|
+| `Dc1.link` | `C:\Documents and Settings\John\Desktop\manufacturing amfetas at home.link` | 2013-05-01 20:05:34 | **Íntegro.** 336.765 bytes. Aunque la extensión es `.link`, es un **PDF**: cabecera `%PDF-1.4` (*Hex*) y MIME `application/pdf` (*File Metadata*). Es el artículo «Las anfetaminas» de Monografías.com (5 páginas, impreso el 27/03/13): clasificación, forma de obtención, consumo y efectos |
+| `Dc2` (carpeta) | `C:\Documents and Settings\John\My Documents\terrassa store` | 2013-05-01 20:05:44 | **Íntegro.** 3 fotos de la fachada de un edificio tomadas con segundos de diferencia (`20130329_140030/033/035.jpg`), el plano de un local (`store plane.gif`) y `Thumbs.db` |
+
+Todos los ficheros de `Dc2` tienen *Change Time* 2013-04-23 00:58, cuando se copiaron al equipo, y *Modified Time* anterior (27-29/03/2013), que es la fecha original conservada al copiar.
+
+**Interpretación (hipótesis).** Desde la cuenta John se envió a la papelera, con 10 segundos de diferencia, un documento sobre anfetaminas con un nombre que alude a fabricarlas en casa y una carpeta con fotos y el plano de un local de Terrassa. El nombre (`manufacturing amfetas at home`) promete más que el contenido: el PDF es un artículo divulgativo, no un manual de fabricación. Que se borrara no prueba por sí solo intención de ocultarlo.
+
+#### b) Ficheros borrados definitivamente (`$OrphanFiles`)
+
+**Dato observado.** Autopsy agrupa en `$OrphanFiles` 20 imágenes JPEG borradas cuya carpeta ya no existe (*Flags*: `Unallocated`). Todas tienen la misma marca:
+
+- **Created, Accessed y Changed: 2013-06-19 02:11:24 UTC**. Se copiaron al disco en ese segundo.
+- **Modified: 2013-03-27 05:19-05:43 UTC**. Es la fecha original, que Windows conserva al copiar.
+
+Autopsy muestra el contenido de **19 de las 20** (*Thumbnail*):
+
+| Grupo | Ficheros | Qué muestran |
+|-------|----------|--------------|
+| Almacenes | `Almacen mataro` (1, 2, 3), `Almacen terrassa` (1, 3, 4) | Fardos y paquetes apilados y envueltos |
+| Fabricación | `fabricando coca` (1, 2, 3, 4) | Hojas de coca secándose, esquemas del proceso y un recipiente con líquido |
+| Producto y consumo | `coca`, `mercancia` (1, 2), `Mercancia terrassa`, `pastillas`, `kasius` (1, 2), `Maria en negocio Jorge`, `fiesta Jorge` | Polvo blanco, rayas, pastillas y personas consumiendo |
+| No recuperable | `proceso final.jpg` | Sale en blanco: sus datos se sobrescribieron |
+
+**Interpretación (hipótesis).** Las 20 imágenes se copiaron y se borraron en los segundos previos al último apagado del equipo (`ShutdownTime` 2013-06-19 02:11:46 UTC, apartado 2.7). Es compatible con un intento de eliminar pruebas antes de apagar. Con estos datos no se puede saber desde qué carpeta ni qué cuenta las borró; según el análisis de UserAssist del grupo, la cuenta activa en ese momento era John. La mayoría coinciden por nombre con las fotos que siguen en `John\My Documents\My Pictures` (apartado 4.2); las de los almacenes, `Mercancia terrassa` y `fiesta Jorge` **solo existen gracias a la recuperación**.
+
+**Capturas** (`capturas/p4-hallazgos/`):
+- [`p4-1-recycler-john-moha.png`](capturas/p4-hallazgos/p4-1-recycler-john-moha.png): contenido de la papelera de John.
+- [`p4-1-info2-rutas-moha.png`](capturas/p4-hallazgos/p4-1-info2-rutas-moha.png): rutas originales en `INFO2`.
+- [`p4-1-dc1-hex-pdf-moha.png`](capturas/p4-hallazgos/p4-1-dc1-hex-pdf-moha.png) y [`p4-1-dc1-mime-pdf-moha.png`](capturas/p4-hallazgos/p4-1-dc1-mime-pdf-moha.png): `Dc1.link` es un PDF (cabecera y MIME).
+- [`p4-1-dc1-contenido-moha.png`](capturas/p4-hallazgos/p4-1-dc1-contenido-moha.png), [`-p2`](capturas/p4-hallazgos/p4-1-dc1-contenido-p2-moha.png) y [`-p3`](capturas/p4-hallazgos/p4-1-dc1-contenido-p3-moha.png): contenido del PDF.
+- [`p4-1-dc2-terrassa-store-moha.png`](capturas/p4-hallazgos/p4-1-dc2-terrassa-store-moha.png) y [`p4-1-dc2-miniaturas-moha.png`](capturas/p4-hallazgos/p4-1-dc2-miniaturas-moha.png): carpeta `terrassa store` recuperada.
+- [`p4-1-orphan-1-moha.png`](capturas/p4-hallazgos/p4-1-orphan-1-moha.png), [`-2`](capturas/p4-hallazgos/p4-1-orphan-2-moha.png) y [`-3`](capturas/p4-hallazgos/p4-1-orphan-3-moha.png): miniaturas de las 20 imágenes de `$OrphanFiles`.
+- [`p4-1-orphan-tabla-mac-moha.png`](capturas/p4-hallazgos/p4-1-orphan-tabla-mac-moha.png): marcas MAC, tamaño y estado `Unallocated`.
+
+Las papeleras de Ian y Jessy, la ruta exacta de recuperación y los hashes de cada fichero están en el [anexo](anexo-hallazgos.md) (H23-H38).
+
 ### 4.2 Documentos y fotografías relacionados con las conductas delictivas
 
 ### 4.3 Metadatos de las fotografías
