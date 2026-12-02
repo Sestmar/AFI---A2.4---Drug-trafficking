@@ -166,7 +166,7 @@ _Texto extraído por Autopsy (pestaña Text → Extracted Text; el fichero se ab
 
 ![H04 · providers.ico](capturas/anexo/H04.png)
 
-_Captura del contenido en Autopsy (pendiente: `capturas/anexo/H04.png`)._
+_Autopsy, Extension Mismatch Detected > Text > Extracted Text: documento "Proveedores productos" con el MIME real `application/msword`._
 
 **Relevancia**: Extensión .ico (icono), pero es un documento Word 97-2003 (firma OLE `D0CF11E0`, flujo `WordDocument`) que lleva otro documento Word incrustado. El nombre ("proveedores") sugiere un listado de proveedores.
 
@@ -196,7 +196,7 @@ No se puede mostrar: está cifrado. Al abrirlo, Excel pide la contraseña.
 
 ![H05](capturas/anexo/H05.png)
 
-_Captura de Autopsy "Encryption Detected" (pendiente)._
+_Autopsy, Analysis Results de `Contactes.xls`: Encryption Detected, "Password protection detected"._
 
 **Relevancia**: Excel protegido con contraseña de apertura (registro `FILEPASS`): su contenido está cifrado. El nombre ("contactos") sugiere una agenda. Su fecha de modificación cae en la ventana con el reloj atrasado.
 
@@ -680,7 +680,7 @@ _Captura en Autopsy (pendiente)._
 
 ![H23 · Dc1.link](capturas/anexo/H23.png)
 
-_Captura del contenido en Autopsy (pendiente: `capturas/anexo/H23.png`)._
+_Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Text: PDF impreso "Las anfetaminas - Monografias.com"._
 
 **Relevancia**: Papelera de John. Ruta original `C:\Documents and Settings\John\Desktop\manufacturing amfetas at home.link`, borrado el 2013-05-01 20:05:34 UTC (INFO2). Es un PDF.
 

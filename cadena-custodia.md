@@ -32,7 +32,7 @@ SHA1 calculados como referencia adicional:
 | AFI_W.E03 | aed66fae390072fb75d633cc4d423a8ba27e3498 |
 | AFI_W.E04 | 836e43bf894a5af7c7c2b10e41050e947addb738 |
 
-> Captura de la verificación: `capturas/p1-entorno/` _(pendiente)_
+> Captura de la verificación: [`p1-7-md5-evidencia-jesus.png`](capturas/p1-entorno/p1-7-md5-evidencia-jesus.png) (MD5 del contenedor y de los cuatro segmentos con `Get-FileHash`; coinciden con los valores de adquisición).
 
 ## 3. Trabajo sobre una copia
 
