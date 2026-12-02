@@ -49,15 +49,13 @@
 - Caso de Autopsy: `D:\imagen-k\caso\`.
 - Ficheros exportados para su análisis: `D:\imagen-k\export\`.
 
-**Copia y verificación de la evidencia**: se calculó el MD5 de los cuatro segmentos con `md5sum` (GNU coreutils, en Git Bash) y coinciden con los MD5 de adquisición facilitados; también coincide el MD5 del `.zip` contenedor. Como comprobación adicional se calculó el SHA-1 de cada segmento. Todo el análisis se hace sobre la copia, y tanto FTK Imager como Autopsy abren la imagen en **solo lectura** (ver [cadena-custodia.md](cadena-custodia.md)).
+**Copia y verificación de la evidencia**: se calculó el MD5 de los cuatro segmentos con `md5sum` (GNU coreutils, en Git Bash) y coinciden con los MD5 de adquisición facilitados; también coincide el MD5 del `.zip` contenedor. Como comprobación adicional se calculó el SHA-1 de cada segmento. Todo el análisis se hace sobre la copia, y Autopsy abre la imagen en **solo lectura** (ver [cadena-custodia.md](cadena-custodia.md)).
 
 | Herramienta | Versión | Uso |
 |-------------|---------|-----|
 | Autopsy | 4.23.1 | Herramienta principal de análisis: sistema de ficheros, borrados, EXIF, extensiones falsas, cifrado, comprimidos y actividad web |
-| AccessData FTK Imager | 8.3.0.27 | Visualización del árbol de particiones y exportación de ficheros concretos |
 | GNU `md5sum` / `sha1sum` (coreutils) | 8.32 | Verificación de la integridad de los segmentos (MD5 y SHA-1) |
 | Git para Windows (Git Bash) | 2.47.1 | Entorno de línea de comandos y control de versiones del repositorio del grupo |
-| Python | 3.13.5 | Scripts auxiliares de apoyo |
 
 **Configuración de Autopsy**:
 - Zona horaria de la fuente de datos: **Europe/Madrid**. Las marcas de tiempo de NTFS se almacenan en UTC; en el trabajo del grupo se expresan en **UTC**.
@@ -65,10 +63,9 @@
 
 **Capturas**:
 - [`p1-1-anfitrion-sergio.png`](capturas/p1-entorno/p1-1-anfitrion-sergio.png): características del equipo anfitrión (`winver` + Información del sistema) _(pendiente)_.
-- [`p1-2-ftk-version-sergio.png`](capturas/p1-entorno/p1-2-ftk-version-sergio.png): versión de FTK Imager (`Help → About`) _(pendiente)_.
-- [`p1-3-autopsy-version-sergio.png`](capturas/p1-entorno/p1-3-autopsy-version-sergio.png): versión de Autopsy (`Help → About`) _(pendiente)_.
-- [`p1-4-md5-sergio.png`](capturas/p1-entorno/p1-4-md5-sergio.png): verificación MD5 de los segmentos con `md5sum` _(pendiente)_.
-- [`p1-5-autopsy-modulos-sergio.png`](capturas/p1-entorno/p1-5-autopsy-modulos-sergio.png): módulos de ingesta seleccionados _(pendiente)_.
+- [`p1-2-autopsy-version-sergio.png`](capturas/p1-entorno/p1-2-autopsy-version-sergio.png): versión de Autopsy (`Help → About`) _(pendiente)_.
+- [`p1-3-md5-sergio.png`](capturas/p1-entorno/p1-3-md5-sergio.png): verificación MD5 de los segmentos con `md5sum` _(pendiente)_.
+- [`p1-4-autopsy-modulos-sergio.png`](capturas/p1-entorno/p1-4-autopsy-modulos-sergio.png): módulos de ingesta seleccionados _(pendiente)_.
 
 ## 2. Sistema operativo
 
