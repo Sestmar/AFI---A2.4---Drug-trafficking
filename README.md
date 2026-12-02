@@ -8,11 +8,14 @@ Análisis forense de la imagen de un ordenador decomisado en una investigación 
 
 ## Grupo
 
-| Integrante | Parte asignada |
-|------------|----------------|
-| Sergio Estudillo | |
-| | |
-| | |
+| Integrante | Carpeta | Parte asignada |
+|------------|---------|----------------|
+| Sergio Estudillo | [sergio/](sergio/) | |
+| Edu | [edu/](edu/) | |
+| Jesús | [jesus/](jesus/) | |
+| Moha | [moha/](moha/) | |
+
+Cada integrante sube sus capturas y notas de trabajo a su carpeta. Lo definitivo se pasa después a los entregables comunes.
 
 ## Entregables
 
