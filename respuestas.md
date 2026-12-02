@@ -252,12 +252,12 @@ La ruta exacta de recuperación y los hashes de cada fichero están en el [anexo
 | Fichero | Aviso de Autopsy | Modified (UTC) | Qué es realmente |
 |---------|------------------|----------------|------------------|
 | `providers.ico` | Extensión falsa | 2013-04-17 17:24:42 | **Documento de Word** disfrazado de icono, con una imagen incrustada. Lista de **proveedores** (ver b) |
-| `manufacturing amfetas.link` | Extensión falsa | 2013-03-28 04:54:58 | **PDF** con extensión cambiada |
-| `manufacturing.link` | Extensión falsa | 2013-04-17 17:22:42 | **PDF** con extensión cambiada |
+| `manufacturing amfetas.link` | Extensión falsa | 2013-03-28 04:54:58 | **PDF** con extensión cambiada: hilo de foro impreso «Fabricación de metanfetamina en casa» (ficha [H02](anexo-hallazgos.md#h02)) |
+| `manufacturing.link` | Extensión falsa | 2013-04-17 17:22:42 | **PDF** con extensión cambiada: página web impresa «La química de los enteógenos indólicos» (anfetamina, MDA, MDMA, fórmulas; ficha [H03](anexo-hallazgos.md#h03)) |
 | `coca.pdf` | — | 2013-03-27 05:46:30 | PDF con 5 imágenes incrustadas de microscopía de tejido vegetal (ver c) |
 | `Contactes.xls` | Cifrado | 2013-03-28 04:07:40 | Hoja de cálculo protegida con contraseña (se trata en 4.4 y 4.6) |
 
-Todos tienen *Changed* 2013-04-23 00:58 UTC, momento de una copia en bloque al equipo. Cambiar la extensión es una forma de **ocultación**: Windows no los abre con el programa correcto y no aparecen al buscar por tipo de documento.
+Todos menos `providers.ico` tienen *Changed* 2013-04-23 00:58 UTC, momento de una copia en bloque al equipo. `providers.ico` se **creó** en esa copia (2013-04-23 00:58:35) pero su entrada de la MFT **cambió** el 2013-03-28 03:10:50: otra marca imposible que se explica por el reloj atrasado (ver 3.3). Cambiar la extensión es una forma de **ocultación**: Windows no los abre con el programa correcto y no aparecen al buscar por tipo de documento.
 
 #### b) `providers.ico`: agenda de proveedores
 
