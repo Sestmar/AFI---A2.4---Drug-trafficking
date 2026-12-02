@@ -15,23 +15,30 @@ Herramienta principal: Autopsy 4.23.1. **Todas las horas están en UTC**, según
 **Qué demuestra**: Autopsy clasifica **18 ficheros** como comprimidos por su extensión. Se dividen en dos grupos:
 
 1. **Ficheros `.cab` del sistema y de instaladores** (`sp3.cab`, `hscmui.cab`, `hscsp_w3.cab`, `pchdt_w3.cab`, `instance_Professional_32_1033.cab`, `package_1.cab` … `package_6.cab`). Las fechas de modificación de 2008-04-14 coinciden con la publicación del Service Pack 3 de Windows XP, y los demás son paquetes de instalación de Office. **No tienen relevancia para el caso.**
-2. **`pedofilia.zip` (dos copias)**: tienen el mismo tamaño (8 899 826 bytes) y la misma fecha de modificación. Autopsy les asigna la puntuación *Notable* y el resultado **Encryption Detected – Content-only Encryption (Archive File)**: el contenido del zip está cifrado con contraseña.
+Lista completa exportada con `Save Table as CSV`: [archives.csv](archives.csv). Resumen:
 
-| Fichero | Ruta | Cuenta | Tamaño | M (UTC) | C (UTC) | MD5 |
-|---------|------|--------|--------|---------|---------|-----|
-| pedofilia.zip (1) | `C:\Documents and Settings\Ian\My Documents\My Pictures\pedofilia.zip` | Ian | 8 899 826 B | 2013-03-28 04:33:36 | 2013-04-23 02:08:36 | `a54529c01bf3a24963ded1fa74579de5` |
-| pedofilia.zip (2) | `/img_AFI_W.E01/Prog…` _(pendiente)_ | _pendiente_ | 8 899 826 B | 2013-03-28 04:33:36 | 2013-04-23 02:08:54 | _pendiente_ |
+| Grupo | Ficheros | Valoración |
+|-------|----------|------------|
+| Cabinets del sistema (`.cab`) | `data1.cab`, `driver.cab`, `sp3.cab`, `hscmui.cab`, `hscsp_w3.cab`, `pchdt_w3.cab`, `instance_Professional_32_1033.cab`, `package_1.cab`–`package_6.cab` (13) | Propios de Windows XP SP3, de la ayuda (pchealth) e instaladores. Sin relevancia. |
+| Caché de Internet y DRM | `swflash[1].cab` (Temporary Internet Files de Jessy), `npdrmv2.zip`, `npds.zip` (Windows Media Player) (3) | Temporales del sistema y del navegador. Sin relevancia. |
+| **Contenido del caso** | `pedofilia.zip` ×2 | **Cifrados, Notable.** Ver abajo. |
 
-Ficha completa de la copia 1: [H37 del anexo](../anexo-hallazgos.md#h37).
+2. **`pedofilia.zip` (dos instancias idénticas)**: mismo tamaño (8 899 826 B) e **idéntico hash** (misma MD5 y SHA-256), es decir, el mismo fichero en dos rutas. Autopsy las marca como *Notable* con **Content-only Encryption**: el contenido del zip está cifrado.
+
+| Instancia | Ruta | Cuenta | M (UTC) | C (UTC) | MD5 |
+|-----------|------|--------|---------|---------|-----|
+| (1) | `C:\Documents and Settings\Ian\My Documents\My Pictures\pedofilia.zip` | Ian | 2013-03-28 04:33:36 | 2013-04-23 02:08:36 | `a54529c01bf3a24963ded1fa74579de5` |
+| (2) | `C:\Program Files\eMule\Incoming\pedofilia.zip` | — (carpeta de descargas de eMule, programa P2P) | 2013-03-28 04:33:36 | 2013-04-23 02:08:54 | `a54529c01bf3a24963ded1fa74579de5` |
+
+SHA-256 (ambas): `34ce197333d7bd4b5b971039c16adfe36f252880e0c4124bcad4b2f8e119149d`. Ficha del anexo: [H37](../anexo-hallazgos.md#h37).
 
 **Interpretación**:
-- **Dato observado**: las dos copias tienen la misma M y se crearon con 18 segundos de diferencia el 23/04/2013.
-- **Dato observado**: la M (2013-03-28 04:33 UTC) cae dentro de la ventana del reloj atrasado.
-- **Hipótesis**: la M real sería del 2013-04-25, es decir, posterior a la llegada del fichero al disco.
+- **Dato observado**: la copia (2) está en `Program Files\eMule\Incoming`, la carpeta donde **eMule** (red P2P eDonkey) deposita las descargas completadas.
+- **Dato observado**: las dos instancias son el mismo fichero (hash idéntico) y se crearon con 18 segundos de diferencia el 23/04/2013.
+- **Hipótesis**: el fichero se obtuvo por descarga P2P con eMule y hay una segunda copia en la carpeta de imágenes de la cuenta Ian. No se puede afirmar la dirección exacta de la copia solo con estas marcas.
+- **Dato observado**: la M (28/03) cae en la ventana del reloj atrasado (ver 3.3); la M real sería del 2013-04-25.
 
-**Cuenta**: la copia 1 está en el perfil de **Ian**. Se atribuye a la cuenta, no a una persona.
-
-_Pendiente_: el resto de la lista (hay 18 resultados y la captura muestra 15), la ruta de la copia 2 y comprobar con `By MIME Type` si hay comprimidos con la extensión cambiada.
+**Comprobación de extensiones falsas**: la clasificación por tipo MIME coincide con la de por extensión; no se detectan comprimidos disfrazados con otra extensión dentro de este grupo.
 
 ---
 

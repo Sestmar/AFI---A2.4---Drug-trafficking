@@ -1046,6 +1046,8 @@ Hoja "Emule Known.met". Columnas: nombre del fichero, hash ed2k, tamaño, fecha 
 
 No se muestra: solo se ha listado la estructura del zip (186 entradas cifradas en `ilegal content\`), sin extraer nada.
 
+**Segunda instancia (mismo fichero, hash idéntico)**: existe una copia byte a byte en `C:\Program Files\eMule\Incoming\pedofilia.zip` (MFT y marcas propias; C = 2013-04-23 02:08:54 UTC). Es la carpeta de descargas de **eMule** (red P2P eDonkey), lo que indica que el fichero se obtuvo por descarga P2P.
+
 **Relevancia**: 186 entradas cifradas con ZipCrypto en la carpeta `ilegal content\`. **No se ha descomprimido, visualizado ni intentado descifrar**: posible delito distinto del investigado (hallazgo casual); se propone comunicarlo al juzgado.
 
 ---
