@@ -28,11 +28,14 @@ Cada integrante trabajó en su propio equipo, con la misma imagen verificada por
 - Módulos de ingesta: Data Source Integrity, Recent Activity, File Type Identification, Extension Mismatch Detector, Embedded File Extractor, Encryption Detection, Picture Analyzer y PhotoRec Carver.
 
 **Capturas**:
-- [`p1-1-anfitrion-moha.png`](capturas/p1-entorno/p1-1-anfitrion-moha.png): características del equipo anfitrión.
-- [`p1-2-md5-copia-moha.png`](capturas/p1-entorno/p1-2-md5-copia-moha.png): MD5 de los cuatro segmentos de la copia en `E:\caso\drug\`; coinciden con los de adquisición.
-- [`p1-3-autopsy-utc-moha.png`](capturas/p1-entorno/p1-3-autopsy-utc-moha.png): Autopsy configurado para mostrar las horas en UTC.
-- [`p1-4-autopsy-modulos-moha.png`](capturas/p1-entorno/p1-4-autopsy-modulos-moha.png): módulos de ingesta seleccionados.
-- [`p1-5-wrr64-moha.png`](capturas/p1-entorno/p1-5-wrr64-moha.png): WRR64 con la colmena `SOFTWARE` de la imagen cargada; [`p1-6-wrr64-version-moha.png`](capturas/p1-entorno/p1-6-wrr64-version-moha.png): versión 3.1.3.0.
+
+**Figura P1a** (6 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P1a.png). Debajo, cada captura por separado.
+
+- (a) [`p1-1-anfitrion-moha.png`](capturas/p1-entorno/p1-1-anfitrion-moha.png): características del equipo anfitrión.
+- (b) [`p1-2-md5-copia-moha.png`](capturas/p1-entorno/p1-2-md5-copia-moha.png): MD5 de los cuatro segmentos de la copia en `E:\caso\drug\`; coinciden con los de adquisición.
+- (c) [`p1-3-autopsy-utc-moha.png`](capturas/p1-entorno/p1-3-autopsy-utc-moha.png): Autopsy configurado para mostrar las horas en UTC.
+- (d) [`p1-4-autopsy-modulos-moha.png`](capturas/p1-entorno/p1-4-autopsy-modulos-moha.png): módulos de ingesta seleccionados.
+- (e) [`p1-5-wrr64-moha.png`](capturas/p1-entorno/p1-5-wrr64-moha.png): WRR64 con la colmena `SOFTWARE` de la imagen cargada; (f) [`p1-6-wrr64-version-moha.png`](capturas/p1-entorno/p1-6-wrr64-version-moha.png): versión 3.1.3.0.
 
 ### Entorno de Sergio
 
@@ -69,10 +72,13 @@ El análisis se ha realizado íntegramente con **Autopsy 4.23.1**, trabajando so
 - Resultado del ingest: completado, 25.391 ficheros y 5.975 artefactos.
 
 **Capturas**:
-- [`p1-7-md5-evidencia-jesus.png`](capturas/p1-entorno/p1-7-md5-evidencia-jesus.png): MD5 del contenedor y de los cuatro segmentos; coinciden con los de adquisición.
-- [`p1-8-autopsy-modulos-jesus.png`](capturas/p1-entorno/p1-8-autopsy-modulos-jesus.png) y [`p1-9-autopsy-modulos-2-jesus.png`](capturas/p1-entorno/p1-9-autopsy-modulos-2-jesus.png): módulos de ingesta seleccionados.
-- [`p1-10-ingest-completado-jesus.png`](capturas/p1-entorno/p1-10-ingest-completado-jesus.png): resumen de la fuente de datos con el ingest completado.
-- [`p1-11-wrr-version-jesus.png`](capturas/p1-entorno/p1-11-wrr-version-jesus.png): versión de Windows Registry Recovery x64 (3.1.3.0).
+
+**Figura P1b** (5 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P1b.png). Debajo, cada captura por separado.
+
+- (a) [`p1-7-md5-evidencia-jesus.png`](capturas/p1-entorno/p1-7-md5-evidencia-jesus.png): MD5 del contenedor y de los cuatro segmentos; coinciden con los de adquisición.
+- (b) [`p1-8-autopsy-modulos-jesus.png`](capturas/p1-entorno/p1-8-autopsy-modulos-jesus.png) y (c) [`p1-9-autopsy-modulos-2-jesus.png`](capturas/p1-entorno/p1-9-autopsy-modulos-2-jesus.png): módulos de ingesta seleccionados.
+- (d) [`p1-10-ingest-completado-jesus.png`](capturas/p1-entorno/p1-10-ingest-completado-jesus.png): resumen de la fuente de datos con el ingest completado.
+- (e) [`p1-11-wrr-version-jesus.png`](capturas/p1-entorno/p1-11-wrr-version-jesus.png): versión de Windows Registry Recovery x64 (3.1.3.0).
 
 ### Entorno de Edu
 
@@ -125,13 +131,15 @@ Otros datos del sistema:
 
 **Capturas y explicación**:
 
-- [`p2-1-tamano-particion-jesus.png`](capturas/p2-sistema/p2-1-tamano-particion-jesus.png): pestaña Container de Autopsy con el tamaño exacto de la partición, el sector, el espacio sin asignar y el MD5 interno.
-- [`p2-2-datos-adquisicion-jesus.png`](capturas/p2-sistema/p2-2-datos-adquisicion-jesus.png): datos de adquisición guardados en el E01 (partición `/dev/sda1`, modelo de disco, examinador y fecha).
-- [`p2-3-autopsy-os-info-jesus.png`](capturas/p2-sistema/p2-3-autopsy-os-info-jesus.png): Operating System Information de Autopsy: Windows XP Service Pack 3, x86, JOHNPC, Product ID, propietario y organización.
-- [`p2-4-wrr-software-jesus.png`](capturas/p2-sistema/p2-4-wrr-software-jesus.png): WRR sobre `SOFTWARE`: confirma los datos anteriores y da la versión, el Build Lab y la fecha de instalación.
-- [`p2-5-wrr-system-jesus.png`](capturas/p2-sistema/p2-5-wrr-system-jesus.png): WRR sobre `SYSTEM`: último apagado, último arranque y nombre del equipo.
-- [`p2-6-zona-horaria-jesus.png`](capturas/p2-sistema/p2-6-zona-horaria-jesus.png): valores de `TimeZoneInformation` (Pacific Standard Time).
-- [`p2-7-colmenas-config-jesus.png`](capturas/p2-sistema/p2-7-colmenas-config-jesus.png): las colmenas de `config` tienen fecha de modificación 19/06/2013 02:11:46 UTC, la misma que `ShutdownTime`. Windows escribe el registro al apagarse, así que las dos fuentes coinciden.
+**Figura P2** (7 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P2.png). Debajo, cada captura por separado.
+
+- (a) [`p2-1-tamano-particion-jesus.png`](capturas/p2-sistema/p2-1-tamano-particion-jesus.png): pestaña Container de Autopsy con el tamaño exacto de la partición, el sector, el espacio sin asignar y el MD5 interno.
+- (b) [`p2-2-datos-adquisicion-jesus.png`](capturas/p2-sistema/p2-2-datos-adquisicion-jesus.png): datos de adquisición guardados en el E01 (partición `/dev/sda1`, modelo de disco, examinador y fecha).
+- (c) [`p2-3-autopsy-os-info-jesus.png`](capturas/p2-sistema/p2-3-autopsy-os-info-jesus.png): Operating System Information de Autopsy: Windows XP Service Pack 3, x86, JOHNPC, Product ID, propietario y organización.
+- (d) [`p2-4-wrr-software-jesus.png`](capturas/p2-sistema/p2-4-wrr-software-jesus.png): WRR sobre `SOFTWARE`: confirma los datos anteriores y da la versión, el Build Lab y la fecha de instalación.
+- (e) [`p2-5-wrr-system-jesus.png`](capturas/p2-sistema/p2-5-wrr-system-jesus.png): WRR sobre `SYSTEM`: último apagado, último arranque y nombre del equipo.
+- (f) [`p2-6-zona-horaria-jesus.png`](capturas/p2-sistema/p2-6-zona-horaria-jesus.png): valores de `TimeZoneInformation` (Pacific Standard Time).
+- (g) [`p2-7-colmenas-config-jesus.png`](capturas/p2-sistema/p2-7-colmenas-config-jesus.png): las colmenas de `config` tienen fecha de modificación 19/06/2013 02:11:46 UTC, la misma que `ShutdownTime`. Windows escribe el registro al apagarse, así que las dos fuentes coinciden.
 
 ## 3. Usuarios del sistema
 
@@ -166,10 +174,12 @@ SID de la máquina: `S-1-5-21-1343024091-152049171-725345543`. Se descartan las 
 
 **Capturas y explicación**:
 
-- [`p3-1-sam-sid-maquina-jesus.png`](capturas/p3-usuarios/p3-1-sam-sid-maquina-jesus.png): SID de la máquina en la colmena SAM.
-- [`p3-2-sam-john-jesus.png`](capturas/p3-usuarios/p3-2-sam-john-jesus.png), [`p3-3-sam-ian-jesus.png`](capturas/p3-usuarios/p3-3-sam-ian-jesus.png) y [`p3-4-sam-jessy-jesus.png`](capturas/p3-usuarios/p3-4-sam-jessy-jesus.png): lista de cuentas y, para cada una, último inicio de sesión y último cambio de contraseña.
-- [`p3-5-autopsy-os-accounts-jesus.png`](capturas/p3-usuarios/p3-5-autopsy-os-accounts-jesus.png): SID completo de cada cuenta (RID 1003 john, 1004 ian, 1005 jessy).
-- [`p3-6-papelera-ian-fechas-jesus.png`](capturas/p3-usuarios/p3-6-papelera-ian-fechas-jesus.png): `Dc1.xls` en la papelera de Ian, con fecha de creación (23/04/2013) posterior a la de eliminación (28/03/2013).
+**Figura P3** (6 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P3.png). Debajo, cada captura por separado.
+
+- (a) [`p3-1-sam-sid-maquina-jesus.png`](capturas/p3-usuarios/p3-1-sam-sid-maquina-jesus.png): SID de la máquina en la colmena SAM.
+- (b) [`p3-2-sam-john-jesus.png`](capturas/p3-usuarios/p3-2-sam-john-jesus.png), (c) [`p3-3-sam-ian-jesus.png`](capturas/p3-usuarios/p3-3-sam-ian-jesus.png) y (d) [`p3-4-sam-jessy-jesus.png`](capturas/p3-usuarios/p3-4-sam-jessy-jesus.png): lista de cuentas y, para cada una, último inicio de sesión y último cambio de contraseña.
+- (e) [`p3-5-autopsy-os-accounts-jesus.png`](capturas/p3-usuarios/p3-5-autopsy-os-accounts-jesus.png): SID completo de cada cuenta (RID 1003 john, 1004 ian, 1005 jessy).
+- (f) [`p3-6-papelera-ian-fechas-jesus.png`](capturas/p3-usuarios/p3-6-papelera-ian-fechas-jesus.png): `Dc1.xls` en la papelera de Ian, con fecha de creación (23/04/2013) posterior a la de eliminación (28/03/2013).
 - [`p2-5-wrr-system-jesus.png`](capturas/p2-sistema/p2-5-wrr-system-jesus.png) y [`p2-2-datos-adquisicion-jesus.png`](capturas/p2-sistema/p2-2-datos-adquisicion-jesus.png): último arranque y apagado frente a la fecha de adquisición.
 
 ## 4. Hallazgos
@@ -204,7 +214,9 @@ Todos los ficheros de `Dc2` tienen *Change Time* 2013-04-23 00:58, cuando se cop
 
 **Actuación.** El contenido de `Dc1.xls` **no se ha examinado**: por el análisis del grupo, contiene indicios de un delito distinto del investigado. Solo se documentan su ubicación, tamaño y fechas. Se trata en el punto 5.
 
-**Capturas**: [`p4-1-recycler-ian-moha.png`](capturas/p4-hallazgos/p4-1-recycler-ian-moha.png), [`p4-1-info2-ian-moha.png`](capturas/p4-hallazgos/p4-1-info2-ian-moha.png), [`p4-1-dc1xls-metadata-ian-moha.png`](capturas/p4-hallazgos/p4-1-dc1xls-metadata-ian-moha.png), [`p4-1-info2-jessy-moha.png`](capturas/p4-hallazgos/p4-1-info2-jessy-moha.png), [`p4-1-dc1lnk-metadata-jessy-moha.png`](capturas/p4-hallazgos/p4-1-dc1lnk-metadata-jessy-moha.png) y [`p4-1-dc1lnk-strings-jessy-moha.png`](capturas/p4-hallazgos/p4-1-dc1lnk-strings-jessy-moha.png).
+**Figura P4-1a** (6 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-1a.png). Debajo, cada captura por separado.
+
+**Capturas**: (a) [`p4-1-recycler-ian-moha.png`](capturas/p4-hallazgos/p4-1-recycler-ian-moha.png), (b) [`p4-1-info2-ian-moha.png`](capturas/p4-hallazgos/p4-1-info2-ian-moha.png), (c) [`p4-1-dc1xls-metadata-ian-moha.png`](capturas/p4-hallazgos/p4-1-dc1xls-metadata-ian-moha.png), (d) [`p4-1-info2-jessy-moha.png`](capturas/p4-hallazgos/p4-1-info2-jessy-moha.png), (e) [`p4-1-dc1lnk-metadata-jessy-moha.png`](capturas/p4-hallazgos/p4-1-dc1lnk-metadata-jessy-moha.png) y (f) [`p4-1-dc1lnk-strings-jessy-moha.png`](capturas/p4-hallazgos/p4-1-dc1lnk-strings-jessy-moha.png).
 
 #### b) Ficheros borrados definitivamente (`$OrphanFiles`)
 
@@ -225,13 +237,19 @@ Autopsy muestra el contenido de **19 de las 20** (*Thumbnail*):
 **Interpretación (hipótesis).** Las 20 imágenes se copiaron y se borraron en los segundos previos al último apagado del equipo (`ShutdownTime` 2013-06-19 02:11:46 UTC, apartado 2.7). Es compatible con un intento de eliminar pruebas antes de apagar. Con estos datos no se puede saber desde qué carpeta ni qué cuenta las borró; según el análisis de UserAssist del grupo, la cuenta activa en ese momento era John. La mayoría coinciden por nombre con las fotos que siguen en `John\My Documents\My Pictures` (apartado 4.2); las de los almacenes, `Mercancia terrassa` y `fiesta Jorge` **solo existen gracias a la recuperación**.
 
 **Capturas** (`capturas/p4-hallazgos/`):
-- [`p4-1-recycler-john-moha.png`](capturas/p4-hallazgos/p4-1-recycler-john-moha.png): contenido de la papelera de John.
-- [`p4-1-info2-rutas-moha.png`](capturas/p4-hallazgos/p4-1-info2-rutas-moha.png): rutas originales en `INFO2`.
-- [`p4-1-dc1-hex-pdf-moha.png`](capturas/p4-hallazgos/p4-1-dc1-hex-pdf-moha.png) y [`p4-1-dc1-mime-pdf-moha.png`](capturas/p4-hallazgos/p4-1-dc1-mime-pdf-moha.png): `Dc1.link` es un PDF (cabecera y MIME).
-- [`p4-1-dc1-contenido-moha.png`](capturas/p4-hallazgos/p4-1-dc1-contenido-moha.png), [`-p2`](capturas/p4-hallazgos/p4-1-dc1-contenido-p2-moha.png) y [`-p3`](capturas/p4-hallazgos/p4-1-dc1-contenido-p3-moha.png): contenido del PDF.
-- [`p4-1-dc2-terrassa-store-moha.png`](capturas/p4-hallazgos/p4-1-dc2-terrassa-store-moha.png) y [`p4-1-dc2-miniaturas-moha.png`](capturas/p4-hallazgos/p4-1-dc2-miniaturas-moha.png): carpeta `terrassa store` recuperada.
-- [`p4-1-orphan-1-moha.png`](capturas/p4-hallazgos/p4-1-orphan-1-moha.png), [`-2`](capturas/p4-hallazgos/p4-1-orphan-2-moha.png) y [`-3`](capturas/p4-hallazgos/p4-1-orphan-3-moha.png): miniaturas de las 20 imágenes de `$OrphanFiles`.
-- [`p4-1-orphan-tabla-mac-moha.png`](capturas/p4-hallazgos/p4-1-orphan-tabla-mac-moha.png): marcas MAC, tamaño y estado `Unallocated`.
+
+**Figura P4-1b** (9 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-1b.png). Debajo, cada captura por separado.
+
+- (a) [`p4-1-recycler-john-moha.png`](capturas/p4-hallazgos/p4-1-recycler-john-moha.png): contenido de la papelera de John.
+- (b) [`p4-1-info2-rutas-moha.png`](capturas/p4-hallazgos/p4-1-info2-rutas-moha.png): rutas originales en `INFO2`.
+- (c) [`p4-1-dc1-hex-pdf-moha.png`](capturas/p4-hallazgos/p4-1-dc1-hex-pdf-moha.png) y (d) [`p4-1-dc1-mime-pdf-moha.png`](capturas/p4-hallazgos/p4-1-dc1-mime-pdf-moha.png): `Dc1.link` es un PDF (cabecera y MIME).
+- (e) [`p4-1-dc1-contenido-moha.png`](capturas/p4-hallazgos/p4-1-dc1-contenido-moha.png), (f) [`-p2`](capturas/p4-hallazgos/p4-1-dc1-contenido-p2-moha.png) y (g) [`-p3`](capturas/p4-hallazgos/p4-1-dc1-contenido-p3-moha.png): contenido del PDF.
+- (h) [`p4-1-dc2-terrassa-store-moha.png`](capturas/p4-hallazgos/p4-1-dc2-terrassa-store-moha.png) y (i) [`p4-1-dc2-miniaturas-moha.png`](capturas/p4-hallazgos/p4-1-dc2-miniaturas-moha.png): carpeta `terrassa store` recuperada.
+
+**Figura P4-1c** (4 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-1c.png). Debajo, cada captura por separado.
+
+- (a) [`p4-1-orphan-1-moha.png`](capturas/p4-hallazgos/p4-1-orphan-1-moha.png), (b) [`-2`](capturas/p4-hallazgos/p4-1-orphan-2-moha.png) y (c) [`-3`](capturas/p4-hallazgos/p4-1-orphan-3-moha.png): miniaturas de las 20 imágenes de `$OrphanFiles`.
+- (d) [`p4-1-orphan-tabla-mac-moha.png`](capturas/p4-hallazgos/p4-1-orphan-tabla-mac-moha.png): marcas MAC, tamaño y estado `Unallocated`.
 
 #### c) Resto de ficheros borrados en las carpetas de usuario (*Deleted Files → File System*)
 
@@ -239,7 +257,9 @@ Autopsy muestra el contenido de **19 de las 20** (*Thumbnail*):
 
 **Interpretación.** Es el borrado normal que hace el navegador al renovar su caché y sus cookies. No aporta indicios adicionales del delito. Los borrados relevantes son los de la papelera (a) y los de `$OrphanFiles` (b).
 
-**Capturas**: [`p4-1-deleted-fs-ian-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-ian-moha.png), [`p4-1-deleted-fs-jessy-john-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-jessy-john-moha.png) y [`p4-1-deleted-fs-fiesta-jorge-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-fiesta-jorge-moha.png).
+**Figura P4-1d** (3 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-1d.png). Debajo, cada captura por separado.
+
+**Capturas**: (a) [`p4-1-deleted-fs-ian-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-ian-moha.png), (b) [`p4-1-deleted-fs-jessy-john-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-jessy-john-moha.png) y (c) [`p4-1-deleted-fs-fiesta-jorge-moha.png`](capturas/p4-hallazgos/p4-1-deleted-fs-fiesta-jorge-moha.png).
 
 La ruta exacta de recuperación y los hashes de cada fichero están en el [anexo](anexo-hallazgos.md) (H23-H38).
 
@@ -303,17 +323,26 @@ Se revisaron el escritorio, *Mis documentos* y *Mis imágenes* de las otras dos 
 **Resultado**: las cuentas Ian y Jessy **no contienen documentos ni fotografías relacionados con el tráfico de estupefacientes**. Todo lo hallado en este apartado está en la cuenta John.
 
 **Capturas** (`capturas/p4-hallazgos/`):
-- [`p4-2-escritorio-john-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-john-moha.png): escritorio de John con los avisos de extensión falsa y cifrado.
-- [`p4-2-providers-strings-moha.png`](capturas/p4-hallazgos/p4-2-providers-strings-moha.png): `providers.ico` es un Word (`EMBED Word.Document.8`).
-- [`p4-2-providers-emf-incrustado-moha.png`](capturas/p4-hallazgos/p4-2-providers-emf-incrustado-moha.png): lista de proveedores en la imagen incrustada.
-- [`p4-2-coca-pdf-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-imagenes-moha.png) y [`p4-2-coca-pdf-image1-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-image1-moha.png): imágenes incrustadas en `coca.pdf`.
-- [`p4-2-manufacturing-amfetas-p1-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-amfetas-p1-moha.png): primera página de `manufacturing amfetas.link` (exportado como PDF).
-- [`p4-2-manufacturing-p1-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-p1-moha.png) y [`p4-2-manufacturing-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-imagenes-moha.png): primera página de `manufacturing.link` y sus 24 imágenes incrustadas.
-- [`p4-2-my-documents-john-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-john-moha.png), [`p4-2-my-pictures-tabla-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-tabla-moha.png) y [`p4-2-my-pictures-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-miniaturas-moha.png): `My Documents` y `My Pictures` de John.
-- [`p4-2-mataro-store-tabla-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-tabla-moha.png) y [`p4-2-mataro-store-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-miniaturas-moha.png): carpeta `mataro store`.
-- [`p4-2-escritorio-ian-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-ian-moha.png), [`p4-2-my-documents-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-ian-moha.png), [`p4-2-my-pictures-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-ian-moha.png), [`p4-2-escritorio-jessy-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-jessy-moha.png) y [`p4-2-my-pictures-jessy-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-jessy-moha.png): cuentas Ian y Jessy.
-- [`p4-2-recent-john-moha.png`](capturas/p4-hallazgos/p4-2-recent-john-moha.png): documentos recientes de John.
-- [`p4-2-coca-pdf-titulo-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-titulo-moha.png): primera página de `coca.pdf` (exportado y abierto en el navegador).
+
+**Figura P4-2a** (9 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-2a.png). Debajo, cada captura por separado.
+
+- (a) [`p4-2-escritorio-john-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-john-moha.png): escritorio de John con los avisos de extensión falsa y cifrado.
+- (b) [`p4-2-providers-strings-moha.png`](capturas/p4-hallazgos/p4-2-providers-strings-moha.png): `providers.ico` es un Word (`EMBED Word.Document.8`).
+- (c) [`p4-2-providers-emf-incrustado-moha.png`](capturas/p4-hallazgos/p4-2-providers-emf-incrustado-moha.png): lista de proveedores en la imagen incrustada.
+- (d) [`p4-2-coca-pdf-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-imagenes-moha.png) y (e) [`p4-2-coca-pdf-image1-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-image1-moha.png): imágenes incrustadas en `coca.pdf`.
+- (f) [`p4-2-manufacturing-amfetas-p1-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-amfetas-p1-moha.png): primera página de `manufacturing amfetas.link` (exportado como PDF).
+- (g) [`p4-2-manufacturing-p1-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-p1-moha.png) y (h) [`p4-2-manufacturing-imagenes-moha.png`](capturas/p4-hallazgos/p4-2-manufacturing-imagenes-moha.png): primera página de `manufacturing.link` y sus 24 imágenes incrustadas.
+
+**Figura P4-2b** (6 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-2b.png). Debajo, cada captura por separado.
+
+- (a) [`p4-2-my-documents-john-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-john-moha.png), (b) [`p4-2-my-pictures-tabla-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-tabla-moha.png) y (c) [`p4-2-my-pictures-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-miniaturas-moha.png): `My Documents` y `My Pictures` de John.
+- (d) [`p4-2-mataro-store-tabla-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-tabla-moha.png) y (e) [`p4-2-mataro-store-miniaturas-moha.png`](capturas/p4-hallazgos/p4-2-mataro-store-miniaturas-moha.png): carpeta `mataro store`.
+
+**Figura P4-2c** (5 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-2c.png). Debajo, cada captura por separado.
+
+- (a) [`p4-2-escritorio-ian-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-ian-moha.png), (b) [`p4-2-my-documents-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-documents-ian-moha.png), (c) [`p4-2-my-pictures-ian-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-ian-moha.png), (d) [`p4-2-escritorio-jessy-moha.png`](capturas/p4-hallazgos/p4-2-escritorio-jessy-moha.png) y (e) [`p4-2-my-pictures-jessy-moha.png`](capturas/p4-hallazgos/p4-2-my-pictures-jessy-moha.png): cuentas Ian y Jessy.
+- (f) [`p4-2-recent-john-moha.png`](capturas/p4-hallazgos/p4-2-recent-john-moha.png): documentos recientes de John.
+- (i) [`p4-2-coca-pdf-titulo-moha.png`](capturas/p4-hallazgos/p4-2-coca-pdf-titulo-moha.png): primera página de `coca.pdf` (exportado y abierto en el navegador).
 
 ### 4.3 Metadatos de las fotografías
 
@@ -347,16 +376,22 @@ La diferencia se comprueba a nivel de byte, sin depender de la interpretación d
 **Conclusión**: los metadatos vinculan la cuenta **John** con un teléfono Samsung GT-I8190 que tomó fotos de dos locales, al menos uno en Mataró, el 29/03 y el 04/04/2013. Que esa cuenta las guardara no prueba quién hizo las fotos: para eso habría que intervenir el teléfono.
 
 **Capturas**:
-- [`p4-3-1-exif-metadata.png`](capturas/p4-hallazgos/p4-3-1-exif-metadata.png): vista *EXIF Metadata* de Autopsy con las 8 fotos, su fecha, modelo y fabricante.
-- [`p4-3-2-contenido-foto-mataro.png`](capturas/p4-hallazgos/p4-3-2-contenido-foto-mataro.png): contenido de una foto de `mataro store` (fachada y persianas de un local).
-- [`p4-3-3-exif-gps-mataro.png`](capturas/p4-hallazgos/p4-3-3-exif-gps-mataro.png): metadatos completos de `20130404_102715.jpg`: fecha, Samsung GT-I8190, latitud, longitud y altitud.
-- [`p4-3-4-geolocalizacion-general.png`](capturas/p4-hallazgos/p4-3-4-geolocalizacion-general.png): módulo *Geolocation*: una única foto con coordenadas, situada en el noreste de España.
-- [`p4-3-5-geolocalizacion-mataro-calle.png`](capturas/p4-hallazgos/p4-3-5-geolocalizacion-mataro-calle.png): el mismo punto a nivel de calle (c. del General Llauder, Mataró), con los datos EXIF.
-- [`p4-3-6-foto-sin-exif.png`](capturas/p4-hallazgos/p4-3-6-foto-sin-exif.png): `Maria en negocio Jorge.jpg`: la pestaña *Analysis Results* aparece desactivada porque no hay metadatos.
-- [`p4-3-7-hex-sin-exif-jfif.png`](capturas/p4-hallazgos/p4-3-7-hex-sin-exif-jfif.png): vista *Hex* de esa misma foto: cabecera `FF D8 FF E0` + `JFIF`, sin EXIF.
-- [`p4-3-8-hex-con-exif.png`](capturas/p4-hallazgos/p4-3-8-hex-con-exif.png): vista *Hex* de `20130404_102715.jpg`: cabecera `FF D8 FF E1` + `Exif`; en los bytes en bruto se lee la fecha, `SAMSUNG`, `GT-I8190` y el firmware.
-- [`p4-1-borradas-antes-del-apagado.png`](capturas/p4-hallazgos/p4-1-borradas-antes-del-apagado.png): las 20 fotos borradas definitivamente (`$OrphanFiles`, estado *Unallocated*), creadas y borradas el 2013-06-19 a las 02:11:24 UTC. Ninguna de ellas tiene EXIF (comprobado con `exif_min.py` sobre las 19 recuperadas). Es la misma captura que sirve para el 4.1.
-- [`p4-1-foto-recuperada-almacen-mataro.png`](capturas/p4-hallazgos/p4-1-foto-recuperada-almacen-mataro.png): contenido de `Almacen mataro.jpg`, una de las fotos borradas y recuperadas (paquetes prensados marcados con letras). La pestaña *Analysis Results* está desactivada: no tiene EXIF.
+
+**Figura P4-3a** (5 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-3a.png). Debajo, cada captura por separado.
+
+- (a) [`p4-3-1-exif-metadata.png`](capturas/p4-hallazgos/p4-3-1-exif-metadata.png): vista *EXIF Metadata* de Autopsy con las 8 fotos, su fecha, modelo y fabricante.
+- (b) [`p4-3-2-contenido-foto-mataro.png`](capturas/p4-hallazgos/p4-3-2-contenido-foto-mataro.png): contenido de una foto de `mataro store` (fachada y persianas de un local).
+- (c) [`p4-3-3-exif-gps-mataro.png`](capturas/p4-hallazgos/p4-3-3-exif-gps-mataro.png): metadatos completos de `20130404_102715.jpg`: fecha, Samsung GT-I8190, latitud, longitud y altitud.
+- (d) [`p4-3-4-geolocalizacion-general.png`](capturas/p4-hallazgos/p4-3-4-geolocalizacion-general.png): módulo *Geolocation*: una única foto con coordenadas, situada en el noreste de España.
+- (e) [`p4-3-5-geolocalizacion-mataro-calle.png`](capturas/p4-hallazgos/p4-3-5-geolocalizacion-mataro-calle.png): el mismo punto a nivel de calle (c. del General Llauder, Mataró), con los datos EXIF.
+
+**Figura P4-3b** (5 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-3b.png). Debajo, cada captura por separado.
+
+- (a) [`p4-3-6-foto-sin-exif.png`](capturas/p4-hallazgos/p4-3-6-foto-sin-exif.png): `Maria en negocio Jorge.jpg`: la pestaña *Analysis Results* aparece desactivada porque no hay metadatos.
+- (b) [`p4-3-7-hex-sin-exif-jfif.png`](capturas/p4-hallazgos/p4-3-7-hex-sin-exif-jfif.png): vista *Hex* de esa misma foto: cabecera `FF D8 FF E0` + `JFIF`, sin EXIF.
+- (c) [`p4-3-8-hex-con-exif.png`](capturas/p4-hallazgos/p4-3-8-hex-con-exif.png): vista *Hex* de `20130404_102715.jpg`: cabecera `FF D8 FF E1` + `Exif`; en los bytes en bruto se lee la fecha, `SAMSUNG`, `GT-I8190` y el firmware.
+- (d) [`p4-1-borradas-antes-del-apagado.png`](capturas/p4-hallazgos/p4-1-borradas-antes-del-apagado.png): las 20 fotos borradas definitivamente (`$OrphanFiles`, estado *Unallocated*), creadas y borradas el 2013-06-19 a las 02:11:24 UTC. Ninguna de ellas tiene EXIF (comprobado con `exif_min.py` sobre las 19 recuperadas). Es la misma captura que sirve para el 4.1.
+- (e) [`p4-1-foto-recuperada-almacen-mataro.png`](capturas/p4-hallazgos/p4-1-foto-recuperada-almacen-mataro.png): contenido de `Almacen mataro.jpg`, una de las fotos borradas y recuperadas (paquetes prensados marcados con letras). La pestaña *Analysis Results* está desactivada: no tiene EXIF.
 
 ### 4.4 Hojas de cálculo
 
@@ -385,15 +420,18 @@ _Responsable: Edu. Horas en UTC salvo que se indique otra cosa._
 **Conclusión**: hay tres hojas de cálculo relevantes. Las dos de la cuenta John están relacionadas con la actividad investigada: credenciales de cuentas, una de ellas llamada "mercancia", y una posible agenda cifrada a la que no se ha podido acceder. La de la cuenta Ian, eliminada, pertenece a la otra posible conducta delictiva (punto 5). Las dos hojas legibles se crearon fuera del equipo por el mismo usuario de Office.
 
 **Capturas**:
-- [`p4-4-1-hojas-calculo.png`](capturas/p4-hallazgos/p4-4-1-hojas-calculo.png): documentos de Office por extensión; las 3 hojas relevantes y las plantillas sin relevancia.
-- [`p4-4-2-hojas-calculo-por-mime.png`](capturas/p4-hallazgos/p4-4-2-hojas-calculo-por-mime.png): la misma búsqueda por tipo real (MIME): salen las mismas hojas.
-- [`p4-4-3-contrasenyas-contenido.png`](capturas/p4-hallazgos/p4-4-3-contrasenyas-contenido.png): contenido de `contrasenyas.xls` (contraseñas tapadas) y sus metadatos internos (autor `cfouz` y fechas).
-- [`p4-4-4-contrasenyas-metadatos.png`](capturas/p4-hallazgos/p4-4-4-contrasenyas-metadatos.png): ruta, marcas MAC, MD5 y SHA-256; coinciden con la ficha H06.
-- [`p4-4-5-contrasenyas-propietario-si-fn.png`](capturas/p4-hallazgos/p4-4-5-contrasenyas-propietario-si-fn.png): propietario NTFS = SID de John; `$FILE_NAME` coherente con `$STANDARD_INFORMATION`.
-- [`p4-4-6-contactes-cifrado-detectado.png`](capturas/p4-hallazgos/p4-4-6-contactes-cifrado-detectado.png): `Contactes.xls`: *Encryption Detected – Password protection detected*.
-- [`p4-4-7-contactes-sin-texto-legible.png`](capturas/p4-hallazgos/p4-4-7-contactes-sin-texto-legible.png): *Extracted Text* desactivado y en *Strings* solo cadenas aleatorias (contenido cifrado).
-- [`p4-4-8-dc1-metadatos.png`](capturas/p4-hallazgos/p4-4-8-dc1-metadatos.png): `Dc1.xls` en la papelera de Ian: ruta, fechas incoherentes, MD5 y SHA-256 (sin abrir su contenido).
-- [`p4-4-9-dc1-propietario-si.png`](capturas/p4-hallazgos/p4-4-9-dc1-propietario-si.png): propietario = SID de Ian; creado el 23/04 pero con la MFT modificada el 28/03.
+
+**Figura P4-4** (9 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-4.png). Debajo, cada captura por separado.
+
+- (a) [`p4-4-1-hojas-calculo.png`](capturas/p4-hallazgos/p4-4-1-hojas-calculo.png): documentos de Office por extensión; las 3 hojas relevantes y las plantillas sin relevancia.
+- (b) [`p4-4-2-hojas-calculo-por-mime.png`](capturas/p4-hallazgos/p4-4-2-hojas-calculo-por-mime.png): la misma búsqueda por tipo real (MIME): salen las mismas hojas.
+- (c) [`p4-4-3-contrasenyas-contenido.png`](capturas/p4-hallazgos/p4-4-3-contrasenyas-contenido.png): contenido de `contrasenyas.xls` (contraseñas tapadas) y sus metadatos internos (autor `cfouz` y fechas).
+- (d) [`p4-4-4-contrasenyas-metadatos.png`](capturas/p4-hallazgos/p4-4-4-contrasenyas-metadatos.png): ruta, marcas MAC, MD5 y SHA-256; coinciden con la ficha H06.
+- (e) [`p4-4-5-contrasenyas-propietario-si-fn.png`](capturas/p4-hallazgos/p4-4-5-contrasenyas-propietario-si-fn.png): propietario NTFS = SID de John; `$FILE_NAME` coherente con `$STANDARD_INFORMATION`.
+- (f) [`p4-4-6-contactes-cifrado-detectado.png`](capturas/p4-hallazgos/p4-4-6-contactes-cifrado-detectado.png): `Contactes.xls`: *Encryption Detected – Password protection detected*.
+- (g) [`p4-4-7-contactes-sin-texto-legible.png`](capturas/p4-hallazgos/p4-4-7-contactes-sin-texto-legible.png): *Extracted Text* desactivado y en *Strings* solo cadenas aleatorias (contenido cifrado).
+- (h) [`p4-4-8-dc1-metadatos.png`](capturas/p4-hallazgos/p4-4-8-dc1-metadatos.png): `Dc1.xls` en la papelera de Ian: ruta, fechas incoherentes, MD5 y SHA-256 (sin abrir su contenido).
+- (i) [`p4-4-9-dc1-propietario-si.png`](capturas/p4-hallazgos/p4-4-9-dc1-propietario-si.png): propietario = SID de Ian; creado el 23/04 pero con la MFT modificada el 28/03.
 
 ### 4.5 Ficheros comprimidos
 
@@ -509,11 +547,13 @@ Autopsy recupera 366 búsquedas, aunque la mayoría son las sugerencias de autoc
 
 **Capturas y explicación**:
 
-- [`p4-7-1-lnk-recientes-jesus.png`](capturas/p4-hallazgos/p4-7-1-lnk-recientes-jesus.png): Recent Documents de Autopsy (accesos directos LNK). Sirve de referencia horaria para el ajuste de 2 horas.
-- [`p4-7-2-mapa-gps-mataro-jesus.png`](capturas/p4-hallazgos/p4-7-2-mapa-gps-mataro-jesus.png): las coordenadas de la foto `20130404_102715.jpg` situadas en Mataró.
-- [`p4-7-3-historial-john-jesus.png`](capturas/p4-hallazgos/p4-7-3-historial-john-jesus.png): Web History ordenado por cuenta, con entradas de John (Google Maps, foromotor, EMCDDA, GOV.UK, bluelight, Código Penal). Horas tal como las muestra Autopsy, sin el ajuste de 2 horas.
-- [`p4-7-4-busquedas-drogas-john-jesus.png`](capturas/p4-hallazgos/p4-7-4-busquedas-drogas-john-jesus.png): Web Search ordenado por fecha, con las búsquedas "building drugs at home", "building coca", "building cocaine" y "how to building cocaine" y el autocompletar letra a letra.
-- [`p4-7-5-favoritos-john-jesus.png`](capturas/p4-hallazgos/p4-7-5-favoritos-john-jesus.png): Web Bookmarks, con los tres favoritos sobre drogas (EMCDDA, CADCA y GOV.UK) entre los predeterminados de Windows.
+**Figura P4-7** (5 capturas en una sola imagen, con su letra): [abrir figura](capturas/laminas/P4-7.png). Debajo, cada captura por separado.
+
+- (a) [`p4-7-1-lnk-recientes-jesus.png`](capturas/p4-hallazgos/p4-7-1-lnk-recientes-jesus.png): Recent Documents de Autopsy (accesos directos LNK). Sirve de referencia horaria para el ajuste de 2 horas.
+- (b) [`p4-7-2-mapa-gps-mataro-jesus.png`](capturas/p4-hallazgos/p4-7-2-mapa-gps-mataro-jesus.png): las coordenadas de la foto `20130404_102715.jpg` situadas en Mataró.
+- (c) [`p4-7-3-historial-john-jesus.png`](capturas/p4-hallazgos/p4-7-3-historial-john-jesus.png): Web History ordenado por cuenta, con entradas de John (Google Maps, foromotor, EMCDDA, GOV.UK, bluelight, Código Penal). Horas tal como las muestra Autopsy, sin el ajuste de 2 horas.
+- (d) [`p4-7-4-busquedas-drogas-john-jesus.png`](capturas/p4-hallazgos/p4-7-4-busquedas-drogas-john-jesus.png): Web Search ordenado por fecha, con las búsquedas "building drugs at home", "building coca", "building cocaine" y "how to building cocaine" y el autocompletar letra a letra.
+- (e) [`p4-7-5-favoritos-john-jesus.png`](capturas/p4-hallazgos/p4-7-5-favoritos-john-jesus.png): Web Bookmarks, con los tres favoritos sobre drogas (EMCDDA, CADCA y GOV.UK) entre los predeterminados de Windows.
 
 ## 5. Hallazgos de otra posible conducta delictiva
 

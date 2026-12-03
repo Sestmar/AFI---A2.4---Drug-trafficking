@@ -58,6 +58,34 @@
 | [H37](#h37) | `pedofilia.zip` | Fichero comprimido cifrado | Ian | Activo | 4.5 · 4.6 · 5 |
 | [H38](#h38) | `Dc1.lnk` | Fichero eliminado (papelera) · Acceso directo | Jessy | Eliminado | 4.1 · 5 |
 
+## Figuras
+
+Las capturas del contenido de cada hallazgo se agrupan en seis figuras. Cada imagen lleva una letra; la ficha indica su figura y su letra, y enlaza también la captura original.
+
+### Figura A1. Documentos de la cuenta John (H01, H02, H03 y H23)
+
+![Figura A1](capturas/laminas/A1.png)
+
+### Figura A2. providers.ico y hojas de cálculo (H04 a H06)
+
+![Figura A2](capturas/laminas/A2.png)
+
+### Figura A3. Fotografías de «Mis imágenes» de la cuenta John (H07 a H18)
+
+![Figura A3](capturas/laminas/A3.png)
+
+### Figura A4. Carpeta «mataro store» (H19 a H22)
+
+![Figura A4](capturas/laminas/A4.png)
+
+### Figura A5. Carpeta «terrassa store», enviada a la papelera (H24 a H27)
+
+![Figura A5](capturas/laminas/A5.png)
+
+### Figura A6. Fotografías borradas definitivamente y recuperadas (H28 a H35)
+
+![Figura A6](capturas/laminas/A6.png)
+
 ---
 
 ## H01
@@ -80,7 +108,7 @@
 
 **Contenido**
 
-![H01 · coca.pdf](capturas/anexo/H01.png)
+Figura A1, imagen (a): [ver figura](capturas/laminas/A1.png) · [captura original](capturas/anexo/H01.png)
 
 _Texto extraído por Autopsy: artículo científico "Plantas de coca en Colombia. Discusión crítica sobre la taxonomía de las especies cultivadas del género Erythroxylum P. Browne" (Galindo Bonilla y Fernández-Alonso, Rev. Acad. Colomb. Cienc. 34(133): 455-465, 2010), de 10 páginas, con micrografías de cristales incrustadas. Es un documento público y académico, no ilícito en sí mismo; su relevancia está en el contexto (escritorio de John, junto al resto de hallazgos)._
 
@@ -108,7 +136,7 @@ _Texto extraído por Autopsy: artículo científico "Plantas de coca en Colombia
 
 **Contenido**
 
-![H02 · manufacturing amfetas.link](capturas/anexo/H02.png)
+Figura A1, imagen (b): [ver figura](capturas/laminas/A1.png) · [captura original](capturas/anexo/H02.png)
 
 _Texto extraído por Autopsy (el fichero se abre como PDF, 3 páginas): impresión del hilo de foro "FABRICACION DE METANFETAMINA EN CASA" de `tor4.foroactivo.com`, con fecha de impresión 27/03/13 en la cabecera. Describe los efectos de la metanfetamina e incluye una lista de precursores químicos y material de laboratorio para fabricarla (no se reproduce)._
 
@@ -136,7 +164,7 @@ _Texto extraído por Autopsy (el fichero se abre como PDF, 3 páginas): impresi�
 
 **Contenido**
 
-![H03 · manufacturing.link](capturas/anexo/H03.png)
+Figura A1, imagen (c): [ver figura](capturas/laminas/A1.png) · [captura original](capturas/anexo/H03.png)
 
 _Texto extraído por Autopsy (pestaña Text → Extracted Text; el fichero se abre como PDF, 22 páginas): impresión de la página web "La química de los enteógenos indólicos" (`rauldelpino.tripod.com/quimicaindol.htm`), con fecha de impresión 27/03/13 en la cabecera. Índice: aminas fisiológicamente activas, química de los enteógenos indólicos, alcaloides, otros conceptos bioquímicos y algunas fórmulas. El primer apartado describe la anfetamina, la MDA y la MDMA (éxtasis), su estructura química común y sus efectos._
 
@@ -164,7 +192,7 @@ _Texto extraído por Autopsy (pestaña Text → Extracted Text; el fichero se ab
 
 **Contenido**
 
-![H04 · providers.ico](capturas/anexo/H04.png)
+Figura A2, imagen (a): [ver figura](capturas/laminas/A2.png) · [captura original](capturas/anexo/H04.png)
 
 _Autopsy, Extension Mismatch Detected > Text > Extracted Text: documento "Proveedores productos" con el MIME real `application/msword`._
 
@@ -206,7 +234,7 @@ Metadatos de Office que muestra Autopsy: autor y último autor `cfouz`, creado y
 
 No se puede mostrar: está cifrado. Al abrirlo, Excel pide la contraseña.
 
-![H05 · Contactes.xls](capturas/anexo/H05.png)
+Figura A2, imagen (b): [ver figura](capturas/laminas/A2.png) · [captura original](capturas/anexo/H05.png)
 
 _Autopsy, Analysis Results: `Contactes.xls` como Encryption Detected, "Password protection detected"._
 
@@ -246,7 +274,7 @@ Hoja "contrasenyas" (contraseñas parcialmente ocultadas en este anexo):
 | A11 | foro motor.net |
 | A13 | jpsp \ negoci_p\*\*\*\* |
 
-![H06 · contrasenyas.xls](capturas/anexo/H06.png)
+Figura A2, imagen (c): [ver figura](capturas/laminas/A2.png) · [captura original](capturas/anexo/H06.png)
 
 _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de la cuenta John._
 
@@ -274,7 +302,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H07 · coca.jpg](capturas/anexo/H07.jpg)
+Figura A3, imagen (a): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H07.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -300,7 +328,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H08 · fabricando coca.jpg](capturas/anexo/H08.jpg)
+Figura A3, imagen (b): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H08.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -326,7 +354,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H09 · fabricando coca 2.jpg](capturas/anexo/H09.jpg)
+Figura A3, imagen (c): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H09.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -352,7 +380,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H10 · fabricando coca 3.jpg](capturas/anexo/H10.jpg)
+Figura A3, imagen (d): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H10.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -378,7 +406,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H11 · fabricando coca 4.jpg](capturas/anexo/H11.jpg)
+Figura A3, imagen (e): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H11.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -404,7 +432,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H12 · kasius.jpg](capturas/anexo/H12.jpg)
+Figura A3, imagen (f): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H12.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -430,7 +458,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H13 · kasius 2.jpg](capturas/anexo/H13.jpg)
+Figura A3, imagen (g): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H13.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -456,7 +484,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H14 · mercancia.jpg](capturas/anexo/H14.jpg)
+Figura A3, imagen (h): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H14.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -482,7 +510,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H15 · mercancia 2.jpg](capturas/anexo/H15.jpg)
+Figura A3, imagen (i): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H15.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -508,7 +536,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H16 · pastillas.jpg](capturas/anexo/H16.jpg)
+Figura A3, imagen (j): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H16.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -534,7 +562,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H17 · proceso final.jpg](capturas/anexo/H17.jpg)
+Figura A3, imagen (k): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H17.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -560,7 +588,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H18 · Maria en negocio Jorge.jpg](capturas/anexo/H18.jpg)
+Figura A3, imagen (l): [ver figura](capturas/laminas/A3.png) · [captura original](capturas/anexo/H18.jpg)
 
 **Relevancia**: Fotografía relacionada con la fabricación o la venta de droga. Sin metadatos EXIF.
 
@@ -586,7 +614,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H19 · 20130404_102700.jpg](capturas/anexo/H19.jpg)
+Figura A4, imagen (a): [ver figura](capturas/laminas/A4.png) · [captura original](capturas/anexo/H19.jpg)
 
 **Relevancia**: EXIF: Samsung GT-I8190, 2013-04-04 10:26:59 (hora de la cámara). Sin GPS.
 
@@ -612,7 +640,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H20 · 20130404_102702.jpg](capturas/anexo/H20.jpg)
+Figura A4, imagen (b): [ver figura](capturas/laminas/A4.png) · [captura original](capturas/anexo/H20.jpg)
 
 **Relevancia**: EXIF: Samsung GT-I8190, 2013-04-04 10:27:02 (hora de la cámara). Sin GPS.
 
@@ -638,7 +666,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H21 · 20130404_102715.jpg](capturas/anexo/H21.jpg)
+Figura A4, imagen (c): [ver figura](capturas/laminas/A4.png) · [captura original](capturas/anexo/H21.jpg)
 
 **Relevancia**: EXIF: Samsung GT-I8190, 2013-04-04 10:27:14 (hora de la cámara). **GPS 41.532609, 2.437281: Mataró (Barcelona)**, coherente con el nombre de la carpeta.
 
@@ -664,7 +692,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H22 · store plane.jpg](capturas/anexo/H22.jpg)
+Figura A4, imagen (d): [ver figura](capturas/laminas/A4.png) · [captura original](capturas/anexo/H22.jpg)
 
 **Relevancia**: Plano de un local ("store plane"). Sin EXIF.
 
@@ -690,7 +718,7 @@ _Autopsy, pestaña Text: contenido de `contrasenyas.xls` con las credenciales de
 
 **Contenido**
 
-![H23 · Dc1.link](capturas/anexo/H23.png)
+Figura A1, imagen (d): [ver figura](capturas/laminas/A1.png) · [captura original](capturas/anexo/H23.png)
 
 _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Text: PDF impreso "Las anfetaminas - Monografias.com"._
 
@@ -718,7 +746,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H24 · 20130329_140030.jpg](capturas/anexo/H24.jpg)
+Figura A5, imagen (a): [ver figura](capturas/laminas/A5.png) · [captura original](capturas/anexo/H24.jpg)
 
 **Relevancia**: Papelera de John: carpeta original `C:\Documents and Settings\John\My Documents\terrassa store`, borrada el 2013-05-01 20:05:44 UTC (INFO2). EXIF: Samsung GT-I8190, 2013-03-29 14:00:29.
 
@@ -744,7 +772,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H25 · 20130329_140033.jpg](capturas/anexo/H25.jpg)
+Figura A5, imagen (b): [ver figura](capturas/laminas/A5.png) · [captura original](capturas/anexo/H25.jpg)
 
 **Relevancia**: Papelera de John: carpeta original `C:\Documents and Settings\John\My Documents\terrassa store`, borrada el 2013-05-01 20:05:44 UTC (INFO2). EXIF: Samsung GT-I8190, 2013-03-29 14:00:32.
 
@@ -770,7 +798,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H26 · 20130329_140035.jpg](capturas/anexo/H26.jpg)
+Figura A5, imagen (c): [ver figura](capturas/laminas/A5.png) · [captura original](capturas/anexo/H26.jpg)
 
 **Relevancia**: Papelera de John: carpeta original `C:\Documents and Settings\John\My Documents\terrassa store`, borrada el 2013-05-01 20:05:44 UTC (INFO2). EXIF: Samsung GT-I8190, 2013-03-29 14:00:34. Aparece en los documentos recientes de John.
 
@@ -796,7 +824,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H27 · store plane.gif](capturas/anexo/H27.gif)
+Figura A5, imagen (d): [ver figura](capturas/laminas/A5.png) · [captura original](capturas/anexo/H27.gif)
 
 **Relevancia**: Papelera de John: carpeta original `C:\Documents and Settings\John\My Documents\terrassa store`, borrada el 2013-05-01 20:05:44 UTC (INFO2). Plano de un local. Aparece en los documentos recientes de John.
 
@@ -822,7 +850,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H28 · Almacen mataro.jpg](capturas/anexo/H28.jpg)
+Figura A6, imagen (a): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H28.jpg)
 
 **Relevancia**: "Almacen mataro.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
@@ -848,7 +876,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H29 · Almacen mataro 2.jpg](capturas/anexo/H29.jpg)
+Figura A6, imagen (b): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H29.jpg)
 
 **Relevancia**: "Almacen mataro 2.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
@@ -874,7 +902,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H30 · Almacen mataro 3.jpg](capturas/anexo/H30.jpg)
+Figura A6, imagen (c): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H30.jpg)
 
 **Relevancia**: "Almacen mataro 3.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
@@ -900,7 +928,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H31 · Almacen terrassa.jpg](capturas/anexo/H31.jpg)
+Figura A6, imagen (d): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H31.jpg)
 
 **Relevancia**: "Almacen terrassa.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
@@ -926,7 +954,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H32 · Almacen terrassa 3.jpg](capturas/anexo/H32.jpg)
+Figura A6, imagen (e): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H32.jpg)
 
 **Relevancia**: "Almacen terrassa 3.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
@@ -952,7 +980,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H33 · Almacen terrassa 4.jpg](capturas/anexo/H33.jpg)
+Figura A6, imagen (f): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H33.jpg)
 
 **Relevancia**: "Almacen terrassa 4.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
@@ -978,7 +1006,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H34 · Mercancia terrassa.jpg](capturas/anexo/H34.jpg)
+Figura A6, imagen (g): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H34.jpg)
 
 **Relevancia**: "Mercancia terrassa.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
@@ -1004,7 +1032,7 @@ _Autopsy, papelera de la cuenta John (`RECYCLER\...-1003`) > Text > Extracted Te
 
 **Contenido**
 
-![H35 · fiesta Jorge.jpg](capturas/anexo/H35.jpg)
+Figura A6, imagen (h): [ver figura](capturas/laminas/A6.png) · [captura original](capturas/anexo/H35.jpg)
 
 **Relevancia**: "fiesta Jorge.jpg". Copiada al disco el 2013-06-19 02:11:24 UTC y borrada fuera de la papelera antes de las 02:11:42; el equipo se apagó a las 02:11:46. Recuperada siguiendo sus *data runs* en la MFT. No existe ninguna otra copia en el disco. La carpeta original no se puede determinar porque su entrada MFT (15704) se reutilizó.
 
