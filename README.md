@@ -23,7 +23,7 @@ Cada integrante sube sus capturas y notas de trabajo a su carpeta. Lo definitivo
 |---------|-----------|
 | [cadena-custodia.md](cadena-custodia.md) | Identificación de la evidencia, verificación de los hashes y registro de acciones |
 | [respuestas.md](respuestas.md) | Parte 1: respuestas a las preguntas, con herramientas y capturas |
-| _(pendiente)_ | Parte 2: informe pericial (5 páginas como máximo) |
+| [informe-pericial.md](informe-pericial.md) · [PDF](informe-pericial.pdf) | Parte 2: informe pericial (cuerpo de 5 páginas como máximo, con los anexos 1 a 3) |
 | [anexo-hallazgos.md](anexo-hallazgos.md) | Índice y fichas de los hallazgos (anexo del informe) |
 | [capturas/](capturas/) | Capturas organizadas por pregunta |
 
