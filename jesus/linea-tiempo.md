@@ -5,7 +5,7 @@ Todas las horas en UTC. Fuentes: análisis de Jesús (Autopsy y WRR) y línea de
 Hay tres tipos de fecha y conviene no mezclarlos:
 
 - **Real**: tomada con el reloj del equipo en hora (hasta el 25/04/2013 02:08).
-- **Atrasada**: el reloj marcaba 28 días menos. Las marcas del "28/03/2013" entre las 02:08 y las 05:00 son en realidad del 25/04/2013.
+- **Atrasada**: el reloj marcaba 28 días menos. Las marcas que el propio equipo generó con fecha "28/03/2013" desde las 02:08 hasta las 03:10:52 (la última de la franja) son en realidad del 25/04/2013. Las de las 04:07 y 04:54 son fechas heredadas de origen externo, no de esta franja.
 - **Adelantada**: fechas posteriores a la adquisición de la imagen (25/04/2013 03:13:51). Solo sirven para ordenar los hechos.
 
 Las fechas "Modificado" de los ficheros copiados se conservan del soporte de origen: dicen cuándo se editó el fichero fuera del equipo, no cuándo llegó.
